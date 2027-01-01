@@ -25,8 +25,8 @@ const zoneName = z => data.zones.find(x => x.id === z).name;
 const nextPending = () => { const f = data.places.filter(p => !store.has('visited', p.id)), u = Math.max(0, ...data.places.filter(p => store.has('visited', p.id)).map(p => p.order)); return f.find(p => p.order > u) || f[0]; };
 
 function toast(t, accion) {
-  const el = $('.toast'); el.innerHTML = `<span>${esc(t)}</span>${accion ? `<button type="button" data-play="${accion.play}" class="t-btn">${esc(accion.texto)}</button>` : ''}`;
-  el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), accion ? 9000 : 3400);
+  const el = $('.toast'); el.innerHTML = `<span>${esc(t)}</span>${accion ? `<button type="button" ${accion.play ? `data-play="${accion.play}"` : 'data-recargar'} class="t-btn">${esc(accion.texto)}</button>` : ''}`;
+  el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), accion ? accion.play ? 9000 : 30000 : 3400);
 }
 const nav = p => ({ google: `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`, apple: `https://maps.apple.com/?daddr=${p.lat},${p.lon}&dirflg=w`, osm: `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}` });
 const away = p => me ? `A unos ${km(metres(me, [p.lat, p.lon]))} en línea recta de tu última ubicación. ` : '';
@@ -220,6 +220,7 @@ const applySize = () => document.documentElement.style.setProperty('--escala', s
 document.addEventListener('click', ev => {
   const t = ev.target.closest('button,a,[data-para]'); if (!t) return; const s = t.dataset;
   if (s.play) { audio.toggle(P(s.play)); }
+  else if ('recargar' in s) location.reload();
   else if ('toggle' in s) audio.toggle(audio.place);
   else if ('stop' in s) audio.stop();
   else if (s.skip) audio.skip(+s.skip);
@@ -258,5 +259,9 @@ matchMedia('(min-width:960px)').addEventListener('change', () => data && route()
     M = createMap(d, b, (p, x) => { if (p) { M.select(p.id, false); card(p); M.reveal(p.id); } else { M.select(null); card(null, x); } });
   } catch (e) { console.error(e); main.innerHTML = '<div class="page"><h1>No se ha podido cargar la ruta</h1><p>Comprueba la conexión y vuelve a abrir la página. Si la has abierto haciendo doble clic en el archivo, sigue los pasos del README: necesita un pequeño servidor local.</p></div>'; return; }
   addEventListener('hashchange', route); route();
-  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => { /* vista previa sin modo offline */ });
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    // Si ya había una versión y llega otra, lo avisa
+    const habia = navigator.serviceWorker.controller; if (habia) navigator.serviceWorker.addEventListener('controllerchange', () => toast('Hay una versión nueva', { texto: 'Actualizar' }), { once: true });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); })).catch(() => { /* vista previa sin modo offline */ });
+  }
 })();
