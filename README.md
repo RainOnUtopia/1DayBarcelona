@@ -60,8 +60,10 @@ Todo está en `data/route-data.json`. Cada parada tiene `intro`, `narration`, `h
 Después de un cambio, sube el número de `V` en `sw.js` para que los móviles reciban la versión nueva.
 
 ## Ruta y coordenadas
-- **Coordenadas:** de los artículos de Viquipèdia (API de Wikimedia), comprobadas por su cercanía a la línea de ruta. Passeig de Gràcia y Moll de la Fusta son puntos sobre la calle según OpenStreetMap. Cada parada indica su origen.
-- **Línea de ruta:** itinerario a pie calculado una sola vez con OSRM el 1 de enero de 2027, guardado en el archivo. Son 10,5 km, por calles reales. No tiene en cuenta obras ni cortes.
+- **Coordenadas:** de los artículos de Viquipèdia (API de Wikimedia), comprobadas por su cercanía a la línea de ruta. Passeig de Gràcia, la fachada de la catedral y Moll de la Fusta son puntos sobre la calle según OpenStreetMap. Cada parada indica su origen.
+- **Línea de ruta:** itinerario a pie calculado una sola vez con OSRM el 1 de enero de 2027, guardado en el archivo. Son 9,3 km por calles reales. No tiene en cuenta obras ni cortes.
+- **Orden:** empieza en la salida de la estación de Passeig de Gràcia (Aragó). Se calcularon las distancias a pie entre todas las paradas y el orden óptimo exacto: 9.294 m. El orden elegido suma 9.306 m, porque mantiene juntas las tres casas de la «manzana de la discordia». El orden anterior sumaba 10,6 km desde la estación.
+- **Atajos:** saltarse La Pedrera o el Port Vell ahorra 1 km en cada caso.
 - La aplicación no consulta ningún servicio de rutas.
 
 ## Correcciones sobre el material inicial
@@ -70,7 +72,7 @@ Después de un cambio, sube el número de `V` en `sw.js` para que los móviles r
 - **Catedral:** no hay acuerdo sobre el número de gárgolas, así que no se da una cifra. El elefante y el unicornio sí están confirmados.
 - **Sagrada Família:** las tortugas están confirmadas en fuentes oficiales; los camaleones, no.
 - **Cascada:** es de Josep Fontserè. Gaudí fue ayudante.
-- **Distancia:** 10,5 km en lugar de unos 9 km.
+- **Distancia:** 9,3 km.
 
 ## Comprobaciones
     node --test tests/datos.test.mjs

@@ -3,7 +3,7 @@
  "subtitle": "Barcelona histórica: del Modernisme al Mediterráneo",
  "language": "es",
  "updated": "2027-01-01",
- "total_distance_m": 10459,
+ "total_distance_m": 9306,
  "visit_minutes": 270,
  "zones": [
   {
@@ -43,27 +43,27 @@
  },
  "route_order": [
   "passeig_gracia",
+  "la_pedrera",
   "casa_batllo",
   "casa_amatller",
   "casa_lleo_morera",
-  "la_pedrera",
   "placa_catalunya",
   "canaletes",
+  "boqueria",
   "liceu",
   "miro_mosaic",
-  "boqueria",
-  "catedral",
+  "sant_felip_neri",
   "casa_ardiaca",
-  "pont_bisbe",
+  "catedral",
   "placa_rei",
   "temple_august",
-  "sant_felip_neri",
+  "pont_bisbe",
   "port_vell",
   "santa_maria_mar",
   "fossar_moreres",
   "ciutadella",
-  "cascada",
   "mamut",
+  "cascada",
   "arc_triomphe",
   "triangle_friki",
   "sagrada_familia"
@@ -110,19 +110,19 @@
    "category": "avenue",
    "kind": "plaza",
    "zone": "eixample",
-   "address": "Passeig de Gràcia, a la altura de Consell de Cent",
-   "lat": 41.390866,
-   "lon": 2.166099,
+   "address": "Passeig de Gràcia con Aragó, a la salida de la estación de tren",
+   "lat": 41.3919,
+   "lon": 2.16515,
    "coordinates_source": "OpenStreetMap vía OSRM (punto sobre la calle), 2027-01-01",
    "visit_minutes": 20,
    "audio_minutes": 1.0,
-   "next_leg_m": 209,
+   "next_leg_m": 501,
    "tagline": "De camino entre huertos a escaparate de la burguesía",
    "intro": "Hace dos siglos esto era un camino entre huertas. Hoy es el paseo de las casas más presumidas de Barcelona. Mirad hacia arriba, pero también al suelo.",
    "narration": [
     "Bienvenidos. Aquí no había ciudad: solo huertas y un camino hacia la villa de Gràcia. Barcelona vivía apretada dentro de sus murallas, y en 1827 se abrió este paseo para salir a respirar.",
     "En 1854 empezaron a caer las murallas. El ingeniero Ildefons Cerdà dibujó entonces una ciudad nueva, con calles rectas y manzanas de esquinas cortadas. Los ricos corrieron a estrenarla y cada familia quiso una fachada más llamativa que la del vecino.",
-    "Dos pistas para presumir. Los bancos blancos con farola no son de Gaudí, sino de Pere Falqués. Lo que sí es de Gaudí lo estáis pisando: losetas hexagonales con un pulpo, una caracola y una estrella de mar. Para ver cada dibujo entero hay que juntar varias."
+    "Dos pistas para presumir. Los bancos blancos con farola no son de Gaudí, sino de Pere Falqués. Lo que sí es de Gaudí lo estáis pisando: losetas hexagonales con un pulpo, una caracola y una estrella de mar. Ahora subimos hasta La Pedrera. A la vuelta pararemos en la Casa Batlló y sus vecinas: así bajamos el paseo una sola vez."
    ],
    "history": [
     {
@@ -170,7 +170,7 @@
    "legends": [],
    "doubts": [],
    "practical": {
-    "access": "Aceras anchas y llanas. Mucho tránsito de peatones y bicicletas en los cruces.",
+    "access": "Salida del tren: la de Passeig de Gràcia con Aragó, frente a la Casa Batlló. Aceras anchas y llanas. Mucho tránsito de peatones y bicicletas en los cruces.",
     "hours": "Espacio público, siempre abierto.",
     "url": "",
     "verified": "2027-01-01"
@@ -195,6 +195,121 @@
      "accessed": "2027-01-01"
     }
    ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La montaña rusa del paseo",
+     "where": "Entre las calles Aragó y Rosselló",
+     "text": "Aquí, entre tiendas de lujo, hubo una montaña rusa. En 1853 abrieron los Camps Elisis, un parque de atracciones con teatro, salón de baile y jardines. Desapareció hacia 1873, cuando la ciudad nueva necesitó el terreno.",
+     "source": {
+      "title": "Remembering the Camps Elisis",
+      "author": "Ajuntament de Barcelona",
+      "url": "https://barcelona.cat/infobarcelona/en/remembering-the-camps-elisis_1260567.html"
+     }
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/la_pedrera.jpg",
+    "thumb": "fotos/la_pedrera-s.jpg",
+    "w": 1200,
+    "h": 935,
+    "position": "50% 50%",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg"
+   },
+   "detail_photos": [],
+   "id": "la_pedrera",
+   "order": 2,
+   "name": "Casa Milà, «La Pedrera»",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, 92",
+   "lat": 41.39527778,
+   "lon": 2.16166667,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 1.0,
+   "next_leg_m": 536,
+   "tagline": "Una cantera en medio de la ciudad",
+   "intro": "Los vecinos se burlaron de ella y la llamaron «la cantera». Hoy es una de las casas más queridas de la ciudad.",
+   "narration": [
+    "Recorred la fachada con la mirada y buscad una línea recta. Cuesta. La encargaron Pere Milà y Roser Segimon, que querían vivir en la planta principal y alquilar el resto. A los barceloneses les pareció un montón de rocas, y de ahí el mote: La Pedrera.",
+    "Tiene truco. Esa piedra tan pesada no sostiene la casa: el peso lo aguantan pilares interiores. Por eso las ventanas son enormes. El hierro de los balcones, retorcido como algas, lleva la mano de Josep Maria Jujol.",
+    "Desde la acera de enfrente se ven las chimeneas. ¿Guerreros con casco? Eso vemos todos, aunque Gaudí nunca lo dijo. Ahora bajamos por el paseo hacia la manzana de casas más famosa de la ciudad."
+   ],
+   "history": [
+    {
+     "date": "1906",
+     "text": "Comienzan las obras por encargo de Pere Milà y Roser Segimon."
+    },
+    {
+     "date": "1910-1912",
+     "text": "Finalización. Las fuentes difieren según la fase que se tome como cierre."
+    },
+    {
+     "date": "1987",
+     "text": "Se abre al público."
+    },
+    {
+     "date": "2013",
+     "text": "Pasa a manos de la Fundació Catalunya-La Pedrera."
+    }
+   ],
+   "curiosities": [
+    "«Pedrera» significa cantera en catalán: fue un apodo burlón antes de ser el nombre oficioso.",
+    "El edificio tenía unas veinte viviendas de alquiler, además del piso de los propietarios.",
+    "El constructor, Josep Bayó, había trabajado antes en la Casa Batlló.",
+    "Las losas hexagonales del paseo decoraban sus cocinas."
+   ],
+   "look_for": [
+    {
+     "title": "La ola",
+     "text": "La fachada entera ondula; síguela sin parpadear de una calle a la otra."
+    },
+    {
+     "title": "Las algas de hierro",
+     "text": "Barandillas de hierro forjado, todas distintas."
+    },
+    {
+     "title": "Los cascos",
+     "text": "Chimeneas y salidas de escalera en la azotea, visibles desde la acera de enfrente."
+    }
+   ],
+   "interpretations": [
+    "Las chimeneas suelen describirse como guerreros con casco. Es una impresión muy extendida, no una explicación documentada del autor."
+   ],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Fachada visible desde la acera. Es el punto más alto del paseo: si vais justos de fuerzas, se puede dejar para otro día y ahorrar 1 km.",
+    "hours": "Visita interior de pago. Consulta la web oficial.",
+    "url": "https://www.lapedrera.com/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Gaudí/BCN, guía de historia urbana",
+     "author": "MUHBA, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/museuhistoria/sites/default/files/activitats_pdf/2024-02/Gaudi%20%28CAT%29.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Modernisme: cronología",
+     "author": "Patrimoni Cultural, Generalitat de Catalunya",
+     "url": "https://patrimoni.gencat.cat/en/cronology/modernisme?page=2",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Milà",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Casa_Milà",
+     "accessed": "2027-01-01"
+    }
+   ],
    "on_the_way": []
   },
   {
@@ -210,7 +325,7 @@
    },
    "detail_photos": [],
    "id": "casa_batllo",
-   "order": 2,
+   "order": 3,
    "name": "Casa Batlló",
    "category": "architecture",
    "kind": "casa",
@@ -330,7 +445,7 @@
    },
    "detail_photos": [],
    "id": "casa_amatller",
-   "order": 3,
+   "order": 4,
    "name": "Casa Amatller",
    "category": "architecture",
    "kind": "casa",
@@ -439,7 +554,7 @@
    },
    "detail_photos": [],
    "id": "casa_lleo_morera",
-   "order": 4,
+   "order": 5,
    "name": "Casa Lleó i Morera",
    "category": "architecture",
    "kind": "casa",
@@ -450,7 +565,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
    "audio_minutes": 1.0,
-   "next_leg_m": 599,
+   "next_leg_m": 637,
    "tagline": "Leones, moreras y cuatro damas modernas",
    "intro": "De las tres casas famosas de la manzana, solo esta ganó el premio del Ayuntamiento. Años después, alguien destrozó sus esculturas a golpes.",
    "narration": [
@@ -520,121 +635,6 @@
      "title": "Casa Lleó i Morera",
      "author": "Viquipèdia (enciclopedia colaborativa)",
      "url": "https://ca.wikipedia.org/wiki/Casa_Lleó_i_Morera",
-     "accessed": "2027-01-01"
-    }
-   ],
-   "on_the_way": [
-    {
-     "kind": "historia",
-     "title": "La montaña rusa del paseo",
-     "where": "Entre las calles Aragó y Rosselló",
-     "text": "Aquí, entre tiendas de lujo, hubo una montaña rusa. En 1853 abrieron los Camps Elisis, un parque de atracciones con teatro, salón de baile y jardines. Desapareció hacia 1873, cuando la ciudad nueva necesitó el terreno.",
-     "source": {
-      "title": "Remembering the Camps Elisis",
-      "author": "Ajuntament de Barcelona",
-      "url": "https://barcelona.cat/infobarcelona/en/remembering-the-camps-elisis_1260567.html"
-     }
-    }
-   ]
-  },
-  {
-   "photo": {
-    "file": "fotos/la_pedrera.jpg",
-    "thumb": "fotos/la_pedrera-s.jpg",
-    "w": 1200,
-    "h": 935,
-    "position": "50% 50%",
-    "author": "Thomas Ledl",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg"
-   },
-   "detail_photos": [],
-   "id": "la_pedrera",
-   "order": 5,
-   "name": "Casa Milà, «La Pedrera»",
-   "category": "architecture",
-   "kind": "casa",
-   "zone": "eixample",
-   "address": "Passeig de Gràcia, 92",
-   "lat": 41.39527778,
-   "lon": 2.16166667,
-   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 5,
-   "audio_minutes": 1.0,
-   "next_leg_m": 1236,
-   "tagline": "Una cantera en medio de la ciudad",
-   "intro": "Los vecinos se burlaron de ella y la llamaron «la cantera». Hoy es una de las casas más queridas de la ciudad.",
-   "narration": [
-    "Recorred la fachada con la mirada y buscad una línea recta. Cuesta. La encargaron Pere Milà y Roser Segimon, que querían vivir en la planta principal y alquilar el resto. A los barceloneses les pareció un montón de rocas, y de ahí el mote: La Pedrera.",
-    "Tiene truco. Esa piedra tan pesada no sostiene la casa: el peso lo aguantan pilares interiores. Por eso las ventanas son enormes. El hierro de los balcones, retorcido como algas, lleva la mano de Josep Maria Jujol.",
-    "Desde la acera de enfrente se ven las chimeneas. ¿Guerreros con casco? Eso vemos todos, aunque Gaudí nunca lo dijo. Ahora volvemos a bajar por el paseo hasta Plaça de Catalunya."
-   ],
-   "history": [
-    {
-     "date": "1906",
-     "text": "Comienzan las obras por encargo de Pere Milà y Roser Segimon."
-    },
-    {
-     "date": "1910-1912",
-     "text": "Finalización. Las fuentes difieren según la fase que se tome como cierre."
-    },
-    {
-     "date": "1987",
-     "text": "Se abre al público."
-    },
-    {
-     "date": "2013",
-     "text": "Pasa a manos de la Fundació Catalunya-La Pedrera."
-    }
-   ],
-   "curiosities": [
-    "«Pedrera» significa cantera en catalán: fue un apodo burlón antes de ser el nombre oficioso.",
-    "El edificio tenía unas veinte viviendas de alquiler, además del piso de los propietarios.",
-    "El constructor, Josep Bayó, había trabajado antes en la Casa Batlló.",
-    "Las losas hexagonales del paseo decoraban sus cocinas."
-   ],
-   "look_for": [
-    {
-     "title": "La ola",
-     "text": "La fachada entera ondula; síguela sin parpadear de una calle a la otra."
-    },
-    {
-     "title": "Las algas de hierro",
-     "text": "Barandillas de hierro forjado, todas distintas."
-    },
-    {
-     "title": "Los cascos",
-     "text": "Chimeneas y salidas de escalera en la azotea, visibles desde la acera de enfrente."
-    }
-   ],
-   "interpretations": [
-    "Las chimeneas suelen describirse como guerreros con casco. Es una impresión muy extendida, no una explicación documentada del autor."
-   ],
-   "legends": [],
-   "doubts": [],
-   "practical": {
-    "access": "Fachada visible desde la acera. Es el punto más alto del paseo: si vais justos de fuerzas, se puede dejar para otro día y ahorrar unos 1,2 km de ida y vuelta.",
-    "hours": "Visita interior de pago. Consulta la web oficial.",
-    "url": "https://www.lapedrera.com/",
-    "verified": "2027-01-01"
-   },
-   "sources": [
-    {
-     "title": "Gaudí/BCN, guía de historia urbana",
-     "author": "MUHBA, Ajuntament de Barcelona",
-     "url": "https://www.barcelona.cat/museuhistoria/sites/default/files/activitats_pdf/2024-02/Gaudi%20%28CAT%29.pdf",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Modernisme: cronología",
-     "author": "Patrimoni Cultural, Generalitat de Catalunya",
-     "url": "https://patrimoni.gencat.cat/en/cronology/modernisme?page=2",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Casa Milà",
-     "author": "Wikipedia en español",
-     "url": "https://es.wikipedia.org/wiki/Casa_Milà",
      "accessed": "2027-01-01"
     }
    ],
@@ -794,7 +794,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
    "audio_minutes": 1.0,
-   "next_leg_m": 637,
+   "next_leg_m": 443,
    "tagline": "Un sorbo que promete el regreso",
    "intro": "Una fuente pequeña con una gran promesa: quien bebe de ella vuelve a Barcelona. También es donde se celebran los títulos del Barça.",
    "narration": [
@@ -898,6 +898,127 @@
   },
   {
    "photo": {
+    "file": "fotos/boqueria.jpg",
+    "thumb": "fotos/boqueria-s.jpg",
+    "w": 1200,
+    "h": 678,
+    "position": "50% 50%",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg"
+   },
+   "detail_photos": [],
+   "id": "boqueria",
+   "order": 8,
+   "name": "Mercat de la Boqueria",
+   "category": "market",
+   "kind": "barrio",
+   "zone": "rambla",
+   "address": "La Rambla, 91",
+   "lat": 41.381796,
+   "lon": 2.171549,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 1.0,
+   "next_leg_m": 328,
+   "tagline": "Ocho siglos de puestos y un convento quemado",
+   "intro": "Ya se vendía carne aquí hace 800 años, a las puertas de la muralla. El mercado ocupa el solar de un convento que ardió.",
+   "narration": [
+    "Hay vendedores documentados en esta zona desde 1217. Se ponían fuera de la muralla, junto a una puerta por la que pasaba todo el mundo. Buen ojo para el negocio.",
+    "Donde ahora están los puestos había un convento de San José, incendiado en las revueltas de 1835. Por eso el nombre oficial es Mercat de Sant Josep. Dicen las crónicas que, al poner la primera piedra, dejaron encima monedas de oro para atraer la riqueza.",
+    "Si entráis, jugad a buscar las viejas columnas de la plaza, medio escondidas entre la fruta. Y caminad hasta el fondo: cuanto más lejos de La Rambla, más mercado de barrio."
+   ],
+   "history": [
+    {
+     "date": "1217",
+     "text": "Primeros documentos de vendedores en el Pla de la Boqueria."
+    },
+    {
+     "date": "1835",
+     "text": "Se incendia el convento de Sant Josep durante las revueltas del 25 de julio."
+    },
+    {
+     "date": "1840",
+     "text": "Primera piedra el 19 de marzo, día de San José."
+    },
+    {
+     "date": "1913-1914",
+     "text": "Arco de entrada y cubierta de hierro."
+    },
+    {
+     "date": "2001",
+     "text": "Concluye la última gran remodelación."
+    }
+   ],
+   "curiosities": [
+    "El mercado tiene más de 7.000 metros cuadrados.",
+    "La iluminación de gas llegó en la Navidad de 1871.",
+    "Entre los puestos quedan columnas jónicas de la plaza porticada original.",
+    "El origen del nombre «Boqueria» es discutido y no hay una explicación cerrada."
+   ],
+   "look_for": [
+    {
+     "title": "El arco",
+     "text": "Vidrio de colores, hierro y el escudo antiguo de la ciudad colgando."
+    },
+    {
+     "title": "Las columnas",
+     "text": "Piedra de estilo jónico, medio ocultas a ambos lados del mercado."
+    },
+    {
+     "title": "Las cinco naves",
+     "text": "Mira el techo desde el centro y cuéntalas."
+    }
+   ],
+   "interpretations": [],
+   "legends": [
+    "Sobre el nombre circulan varias historias, como la de los «badocs», los papanatas que miraban boquiabiertos. Los estudios la consideran poco verosímil."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "Pasillos estrechos y muy llenos a mediodía. Con carrito o silla de ruedas, mejor a primera hora.",
+    "hours": "Cierra los domingos y festivos por norma general. Consulta la web oficial.",
+    "url": "https://www.boqueria.barcelona/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Mercat de Sant Josep, Boqueria",
+     "author": "Mercats Municipals, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/mercats/ca/mercat-de-sant-josep-boqueria",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "La història del mercat de la Boqueria",
+     "author": "Betevé",
+     "url": "https://beteve.cat/mercat-boqueria-historia/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Itinerari 3: la Boqueria",
+     "author": "Universitat de Barcelona, Serveis Lingüístics",
+     "url": "https://www.ub.edu/sl/bil/itineraris/itinerari03.htm",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La tienda de macarrones",
+     "where": "La Rambla, 83",
+     "text": "La pastelería con mosaicos y vidrieras nació como tienda de pasta. En 1902 su dueño, Jaume Figueras, encargó la decoración a un pintor de escenarios de teatro. Se nota: parece un decorado para vender fideos.",
+     "source": {
+      "title": "Antiga Casa Figueras",
+      "author": "Ruta del Modernisme de Barcelona",
+      "url": "https://rutadelmodernisme.com/?p=885"
+     },
+     "lat": 41.38153,
+     "lon": 2.17267
+    }
+   ]
+  },
+  {
+   "photo": {
     "file": "fotos/liceu_b.jpg",
     "thumb": "fotos/liceu_b-s.jpg",
     "w": 960,
@@ -921,7 +1042,7 @@
     }
    ],
    "id": "liceu",
-   "order": 8,
+   "order": 9,
    "name": "Gran Teatre del Liceu",
    "category": "theatre",
    "kind": "barrio",
@@ -1035,7 +1156,7 @@
    },
    "detail_photos": [],
    "id": "miro_mosaic",
-   "order": 9,
+   "order": 10,
    "name": "Mosaico de Miró, Pla de l'Os",
    "category": "art",
    "kind": "arte",
@@ -1046,7 +1167,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
    "audio_minutes": 1.0,
-   "next_leg_m": 240,
+   "next_leg_m": 394,
    "tagline": "Una obra de arte hecha para pisarla",
    "intro": "Miles de personas pisan cada día un Joan Miró sin saberlo. A él le encantaba la idea.",
    "narration": [
@@ -1131,127 +1252,6 @@
    ],
    "on_the_way": [
     {
-     "kind": "historia",
-     "title": "La tienda de macarrones",
-     "where": "La Rambla, 83",
-     "text": "La pastelería con mosaicos y vidrieras nació como tienda de pasta. En 1902 su dueño, Jaume Figueras, encargó la decoración a un pintor de escenarios de teatro. Se nota: parece un decorado para vender fideos.",
-     "source": {
-      "title": "Antiga Casa Figueras",
-      "author": "Ruta del Modernisme de Barcelona",
-      "url": "https://rutadelmodernisme.com/?p=885"
-     },
-     "lat": 41.38153,
-     "lon": 2.17267
-    }
-   ]
-  },
-  {
-   "photo": {
-    "file": "fotos/boqueria.jpg",
-    "thumb": "fotos/boqueria-s.jpg",
-    "w": 1200,
-    "h": 678,
-    "position": "50% 50%",
-    "author": "Didier Descouens",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg"
-   },
-   "detail_photos": [],
-   "id": "boqueria",
-   "order": 10,
-   "name": "Mercat de la Boqueria",
-   "category": "market",
-   "kind": "barrio",
-   "zone": "rambla",
-   "address": "La Rambla, 91",
-   "lat": 41.381796,
-   "lon": 2.171549,
-   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 10,
-   "audio_minutes": 1.0,
-   "next_leg_m": 620,
-   "tagline": "Ocho siglos de puestos y un convento quemado",
-   "intro": "Ya se vendía carne aquí hace 800 años, a las puertas de la muralla. El mercado ocupa el solar de un convento que ardió.",
-   "narration": [
-    "Hay vendedores documentados en esta zona desde 1217. Se ponían fuera de la muralla, junto a una puerta por la que pasaba todo el mundo. Buen ojo para el negocio.",
-    "Donde ahora están los puestos había un convento de San José, incendiado en las revueltas de 1835. Por eso el nombre oficial es Mercat de Sant Josep. Dicen las crónicas que, al poner la primera piedra, dejaron encima monedas de oro para atraer la riqueza.",
-    "Si entráis, jugad a buscar las viejas columnas de la plaza, medio escondidas entre la fruta. Y caminad hasta el fondo: cuanto más lejos de La Rambla, más mercado de barrio."
-   ],
-   "history": [
-    {
-     "date": "1217",
-     "text": "Primeros documentos de vendedores en el Pla de la Boqueria."
-    },
-    {
-     "date": "1835",
-     "text": "Se incendia el convento de Sant Josep durante las revueltas del 25 de julio."
-    },
-    {
-     "date": "1840",
-     "text": "Primera piedra el 19 de marzo, día de San José."
-    },
-    {
-     "date": "1913-1914",
-     "text": "Arco de entrada y cubierta de hierro."
-    },
-    {
-     "date": "2001",
-     "text": "Concluye la última gran remodelación."
-    }
-   ],
-   "curiosities": [
-    "El mercado tiene más de 7.000 metros cuadrados.",
-    "La iluminación de gas llegó en la Navidad de 1871.",
-    "Entre los puestos quedan columnas jónicas de la plaza porticada original.",
-    "El origen del nombre «Boqueria» es discutido y no hay una explicación cerrada."
-   ],
-   "look_for": [
-    {
-     "title": "El arco",
-     "text": "Vidrio de colores, hierro y el escudo antiguo de la ciudad colgando."
-    },
-    {
-     "title": "Las columnas",
-     "text": "Piedra de estilo jónico, medio ocultas a ambos lados del mercado."
-    },
-    {
-     "title": "Las cinco naves",
-     "text": "Mira el techo desde el centro y cuéntalas."
-    }
-   ],
-   "interpretations": [],
-   "legends": [
-    "Sobre el nombre circulan varias historias, como la de los «badocs», los papanatas que miraban boquiabiertos. Los estudios la consideran poco verosímil."
-   ],
-   "doubts": [],
-   "practical": {
-    "access": "Pasillos estrechos y muy llenos a mediodía. Con carrito o silla de ruedas, mejor a primera hora.",
-    "hours": "Cierra los domingos y festivos por norma general. Consulta la web oficial.",
-    "url": "https://www.boqueria.barcelona/",
-    "verified": "2027-01-01"
-   },
-   "sources": [
-    {
-     "title": "Mercat de Sant Josep, Boqueria",
-     "author": "Mercats Municipals, Ajuntament de Barcelona",
-     "url": "https://ajuntament.barcelona.cat/mercats/ca/mercat-de-sant-josep-boqueria",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "La història del mercat de la Boqueria",
-     "author": "Betevé",
-     "url": "https://beteve.cat/mercat-boqueria-historia/",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Itinerari 3: la Boqueria",
-     "author": "Universitat de Barcelona, Serveis Lingüístics",
-     "url": "https://www.ub.edu/sl/bil/itineraris/itinerari03.htm",
-     "accessed": "2027-01-01"
-    }
-   ],
-   "on_the_way": [
-    {
      "kind": "leyenda",
      "title": "El gigante y el pino",
      "where": "Plaça del Pi",
@@ -1277,6 +1277,17 @@
     },
     {
      "kind": "leyenda",
+     "title": "La rosa envenenada",
+     "where": "Carrer de l'Arc de Sant Ramon del Call, 8, a un minuto del camino",
+     "text": "En esta casa del antiguo barrio judío vivía un alquimista con su hija. Un joven despechado le compró un veneno escondido en una rosa, sin decirle para quién era. Al día siguiente, el alquimista encontró a su hija muerta con la flor en la mano. Maldijo la casa y se marchó.",
+     "source": {
+      "title": "Myths and Legends of Barcelona",
+      "author": "Barcelona Lowdown",
+      "url": "https://barcelonalowdown.com/?p=12335"
+     }
+    },
+    {
+     "kind": "leyenda",
      "title": "La cuesta de Santa Eulàlia",
      "where": "Baixada de Santa Eulàlia",
      "text": "Según la leyenda, a Eulàlia la metieron en un barril lleno de cristales y la echaron a rodar por esta cuesta trece veces, una por cada año de su edad. Buscad su imagen en una hornacina. Los historiadores dudan de que la santa existiera.",
@@ -1292,139 +1303,127 @@
   },
   {
    "photo": {
-    "file": "fotos/catedral.jpg",
-    "thumb": "fotos/catedral-s.jpg",
-    "w": 933,
-    "h": 1400,
-    "position": "50% 40%",
-    "author": "Fernando",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg"
+    "file": "fotos/sant_felip_neri.jpg",
+    "thumb": "fotos/sant_felip_neri-s.jpg",
+    "w": 960,
+    "h": 720,
+    "position": "50% 50%",
+    "author": "Manel Zaera",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Sant_Felip_Neri.jpg"
    },
    "detail_photos": [
     {
-     "file": "fotos/elefante.jpg",
-     "thumb": "fotos/elefante-s.jpg",
+     "file": "fotos/sant_felip_neri_b.jpg",
+     "thumb": "fotos/sant_felip_neri_b-s.jpg",
      "w": 960,
-     "h": 747,
+     "h": 640,
      "position": "50% 50%",
-     "author": "Pere López",
-     "license": "CC BY-SA 3.0",
-     "source": "https://commons.wikimedia.org/wiki/File:G%C3%A0rgola_elefant_absis_catedral_Barcelona.jpg",
-     "caption": "El elefante con un castillo en la espalda, en el ábside."
+     "author": "MarcelloScotti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Sant_Felip_Neri_-_Barcelona.jpg",
+     "caption": "Otra vista de la plaza."
     }
    ],
-   "id": "catedral",
+   "id": "sant_felip_neri",
    "order": 11,
-   "name": "Catedral de Barcelona",
-   "category": "church",
-   "kind": "templo",
+   "name": "Plaça de Sant Felip Neri",
+   "category": "square",
+   "kind": "memoria",
    "zone": "gotic",
-   "address": "Pla de la Seu",
-   "lat": 41.3839,
-   "lon": 2.1764,
+   "address": "Plaça de Sant Felip Neri",
+   "lat": 41.38336,
+   "lon": 2.17494,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 25,
-   "audio_minutes": 1.0,
-   "next_leg_m": 136,
-   "tagline": "Gótica por dentro, decimonónica por fuera",
-   "intro": "La fachada parece medieval y tiene poco más de un siglo. Lo viejo de verdad está dentro, junto a trece ocas con mucho carácter.",
+   "visit_minutes": 10,
+   "audio_minutes": 0.5,
+   "next_leg_m": 127,
+   "tagline": "Las paredes que recuerdan",
+   "intro": "Una plaza para bajar la voz. Los agujeros de la iglesia son de las bombas que cayeron el 30 de enero de 1938.",
    "narration": [
-    "La iglesia se empezó en 1298, pero la entrada fue una pared casi desnuda durante siglos. El dibujo de la fachada esperó desde 1408 hasta que un banquero, Manuel Girona, pagó las obras a finales del siglo XIX.",
-    "En el claustro viven trece ocas blancas. Recuerdan los trece años de Santa Eulàlia, la joven mártir enterrada en la cripta. Por Corpus hay otro espectáculo: un huevo vacío que baila sobre el chorro de la fuente sin caerse.",
-    "Fuera, en el lado de la calle dels Comtes, buscad las gárgolas: hay un unicornio y un elefante con un castillo en la espalda. La trompa es un recambio, por eso tiene otro color."
+    "Mirad la parte baja de la fachada. Son marcas de metralla. En plena Guerra Civil, la aviación italiana, aliada de Franco, bombardeó el centro. En la iglesia se refugiaban niños. Hubo un segundo ataque mientras los rescataban. Murieron 42 personas, la mayoría niños.",
+    "Durante la dictadura se dijo que los agujeros eran de fusilamientos. Era falso. Una placa de 2007 cuenta lo que pasó.",
+    "Varias fachadas de la plaza se trajeron de otros lugares después de la guerra. Y al lado hay una escuela: a la hora del recreo, esto se llena de voces de niños. Quizá sea la mejor respuesta."
    ],
    "history": [
     {
-     "date": "877",
-     "text": "El obispo Frodoí traslada las reliquias de Santa Eulàlia a la catedral."
+     "date": "1721-1752",
+     "text": "Se construye la iglesia barroca del oratorio."
     },
     {
-     "date": "1298",
-     "text": "Empieza la construcción gótica sobre la catedral románica."
+     "date": "30 de enero de 1938",
+     "text": "Bombardeo de la aviación italiana al servicio del bando franquista: 42 muertos."
     },
     {
-     "date": "1408",
-     "text": "Carlí dibuja una fachada que no se llega a construir."
+     "date": "Posguerra",
+     "text": "Se rehace la plaza con fachadas trasladadas de otros puntos de la ciudad."
     },
     {
-     "date": "1519",
-     "text": "Capítulo del Toisón de Oro convocado por Carlos V, en el coro."
-    },
-    {
-     "date": "1714",
-     "text": "Se destruye la campana Honorata tras el asedio."
-    },
-    {
-     "date": "1887-1913",
-     "text": "Se levantan la fachada y el cimborrio neogóticos, pagados por la familia Girona."
+     "date": "2007",
+     "text": "El Ayuntamiento coloca la placa en memoria de las víctimas."
     }
    ],
    "curiosities": [
-    "El elefante lleva un castillo en la espalda y su trompa es un añadido posterior.",
-    "Por Corpus se celebra «l'ou com balla»: un huevo vacío baila sobre el chorro de la fuente del claustro. El primer documento seguro es de 1636.",
-    "El huevo se sostiene por la forma en que el agua se pega a su superficie curva, el llamado efecto Coandă.",
-    "En las misericordias del coro abundan las escenas de juegos, danza y música, más que las religiosas."
+    "El Ayuntamiento fija en 42 el número de víctimas mortales. Según Betevé, 30 eran niños refugiados.",
+    "Un estudio arqueológico de 2021 analizó las marcas de la fachada como documento histórico.",
+    "Los bombardeos del 30 de enero causaron muchas más víctimas en el conjunto de la ciudad.",
+    "El Colegio de Abogados tuvo aquí su sede antes de pasar a la Casa de l'Ardiaca."
    ],
    "look_for": [
     {
-     "title": "El elefante y el unicornio",
-     "text": "Ábside, junto a la puerta de Sant Iu, en la calle dels Comtes."
+     "title": "Las marcas de metralla",
+     "text": "Parte baja de la fachada, a los lados de la puerta."
     },
     {
-     "title": "Las trece ocas",
-     "text": "Estanque del claustro. Cuéntalas: no siempre se dejan ver todas."
+     "title": "La placa",
+     "text": "En la pared, en catalán, con la fecha y el número de víctimas."
     },
     {
-     "title": "El coro",
-     "text": "Respaldos con los escudos pintados de los caballeros del Toisón de Oro."
-    },
-    {
-     "title": "La aguja",
-     "text": "Sobre el cimborrio hay una gran figura de Santa Elena con la cruz."
+     "title": "La fuente",
+     "text": "Octogonal, en el centro, bajo los árboles."
     }
    ],
-   "interpretations": [
-    "La Iglesia interpreta «l'ou com balla» como símbolo de la eucaristía. Otros autores ven en él un juego de agua o una imagen de la primavera."
-   ],
-   "legends": [
-    "Las trece ocas recuerdan, según la tradición, los trece años de Santa Eulàlia al morir mártir. La vida de la santa se conoce sobre todo por relatos devotos.",
-    "Se cuenta que el Cristo de Lepanto, en una capilla interior, se dobló para esquivar una bala de cañón en la batalla de 1571.",
-    "Cuentan que las gárgolas eran brujas. Escupían al paso de la procesión de Corpus, hasta que un castigo divino las convirtió en piedra. Por eso siguen escupiendo cada vez que llueve."
-   ],
+   "interpretations": [],
+   "legends": [],
    "doubts": [
-    "El número de gárgolas no está cerrado: una fuente habla de 160 y otra de más de 200. Por eso no damos una cifra exacta.",
-    "Algunos relatos sitúan el origen de «l'ou com balla» en 1440, pero los estudios recientes no han localizado ese documento."
+    "La versión de que los agujeros proceden de fusilamientos es falsa. Se difundió durante la dictadura.",
+    "La costumbre de Gaudí de acudir a este oratorio aparece en muchas biografías, pero no la hemos contrastado en una fuente primaria."
    ],
    "practical": {
-    "access": "Escalinata en la entrada principal. Consulta en la web el acceso adaptado. Lugar de culto: silencio y ropa adecuada.",
-    "hours": "Horarios distintos para culto y visita turística. Consulta la web oficial.",
-    "url": "https://catedralbcn.org/",
+    "access": "Plaza empedrada. Espacio de memoria junto a una escuela: no fotografiéis a los niños y evitad jugar junto a la fachada.",
+    "hours": "Espacio público.",
+    "url": "",
     "verified": "2027-01-01"
    },
    "sources": [
     {
-     "title": "Catedral de Barcelona",
-     "author": "Viquipèdia (enciclopedia colaborativa)",
-     "url": "https://ca.wikipedia.org/wiki/Catedral_de_Barcelona",
+     "title": "Plaça de Sant Felip Neri",
+     "author": "Memòria Democràtica, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/memoriademocratica/en/placa-memoria/plaza-de-sant-felip-neri",
      "accessed": "2027-01-01"
     },
     {
-     "title": "L'ou com balla",
-     "author": "Viquipèdia (enciclopedia colaborativa)",
-     "url": "https://ca.wikipedia.org/wiki/L'ou_com_balla",
+     "title": "Transcripción de la placa de 2007",
+     "author": "Historical Marker Database",
+     "url": "https://www.hmdb.org/m.asp?m=141206",
      "accessed": "2027-01-01"
     },
     {
-     "title": "Barcelona Cathedral (archivo fotográfico)",
-     "author": "University of Notre Dame",
-     "url": "https://curate.nd.edu/show/t148ff3991p",
+     "title": "Análisis arqueológico de la plaza de Sant Felip Neri",
+     "author": "Revista Quarhis, 2021 (UAB)",
+     "url": "https://ddd.uab.cat/pub/artpub/2021/284215/quahis_a2021n15p58.pdf",
      "accessed": "2027-01-01"
     },
     {
-     "title": "Myths and Legends of Barcelona",
-     "author": "Barcelona Lowdown",
-     "url": "https://barcelonalowdown.com/?p=12335",
+     "title": "La màgia de la plaça de Sant Felip Neri",
+     "author": "Betevé",
+     "url": "https://beteve.cat/cultura/sant-felip-neri-exposicio-pati-llimona/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Iglesia de San Felipe Neri (Barcelona)",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_(Barcelona)",
      "accessed": "2027-01-01"
     }
    ],
@@ -1466,7 +1465,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
    "audio_minutes": 0.5,
-   "next_leg_m": 137,
+   "next_leg_m": 84,
    "tagline": "Un buzón que se ríe de la justicia",
    "intro": "El buzón más irónico de Barcelona está en esta puerta: golondrinas, hiedra y una tortuga para explicar cómo funciona la justicia.",
    "narration": [
@@ -1565,100 +1564,139 @@
   },
   {
    "photo": {
-    "file": "fotos/pont_bisbe.jpg",
-    "thumb": "fotos/pont_bisbe-s.jpg",
-    "w": 1050,
+    "file": "fotos/catedral.jpg",
+    "thumb": "fotos/catedral-s.jpg",
+    "w": 933,
     "h": 1400,
     "position": "50% 40%",
-    "author": "Enfo",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:01_Carrer_del_Bisbe%2C_arc_neog%C3%B2tic_11set2012.jpg"
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg"
    },
-   "detail_photos": [],
-   "id": "pont_bisbe",
+   "detail_photos": [
+    {
+     "file": "fotos/elefante.jpg",
+     "thumb": "fotos/elefante-s.jpg",
+     "w": 960,
+     "h": 747,
+     "position": "50% 50%",
+     "author": "Pere López",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:G%C3%A0rgola_elefant_absis_catedral_Barcelona.jpg",
+     "caption": "El elefante con un castillo en la espalda, en el ábside."
+    }
+   ],
+   "id": "catedral",
    "order": 13,
-   "name": "Pont del Bisbe",
-   "category": "architecture",
-   "kind": "casa",
+   "name": "Catedral de Barcelona",
+   "category": "church",
+   "kind": "templo",
    "zone": "gotic",
-   "address": "Carrer del Bisbe",
-   "lat": 41.383204,
-   "lon": 2.176554,
-   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 5,
+   "address": "Pla de la Seu",
+   "lat": 41.38435,
+   "lon": 2.17595,
+   "coordinates_source": "OpenStreetMap vía OSRM (punto ante la fachada, Pla de la Seu), 2027-01-01",
+   "visit_minutes": 25,
    "audio_minutes": 1.0,
-   "next_leg_m": 191,
-   "tagline": "El puente medieval que nació en 1928",
-   "intro": "La postal más gótica del barrio es de 1928. Y debajo esconde una calavera que nadie sabe explicar.",
+   "next_leg_m": 151,
+   "tagline": "Gótica por dentro, decimonónica por fuera",
+   "intro": "La fachada parece medieval y tiene poco más de un siglo. Lo viejo de verdad está dentro, junto a trece ocas con mucho carácter.",
    "narration": [
-    "Ningún caballero pasó bajo este puente. Lo diseñó Joan Rubió i Bellver, discípulo de Gaudí, cuando la ciudad se arreglaba para la Exposición de 1929. Tenía un plan enorme para volver más gótico todo el barrio. Se lo rechazaron y solo se hizo esto.",
-    "Poneos justo debajo y mirad hacia arriba: hay una calavera atravesada por una daga. El arquitecto no dejó explicación, y las leyendas han hecho el resto.",
-    "Si alguien saca la daga, Barcelona se hunde. Si miras la calavera, mala suerte. Si pasas de espaldas, mirándola, y pides un deseo, se cumple. Se contradicen, así que elegid la que más os convenga."
+    "La iglesia se empezó en 1298, pero la entrada fue una pared casi desnuda durante siglos. El dibujo de la fachada esperó desde 1408 hasta que un banquero, Manuel Girona, pagó las obras a finales del siglo XIX.",
+    "En el claustro viven trece ocas blancas. Recuerdan los trece años de Santa Eulàlia, la joven mártir enterrada en la cripta. Por Corpus hay otro espectáculo: un huevo vacío que baila sobre el chorro de la fuente sin caerse.",
+    "Fuera, en el lado de la calle dels Comtes, buscad las gárgolas: hay un unicornio y un elefante con un castillo en la espalda. La trompa es un recambio, por eso tiene otro color."
    ],
    "history": [
     {
-     "date": "1928",
-     "text": "Se construye el puente según proyecto de Joan Rubió i Bellver."
+     "date": "877",
+     "text": "El obispo Frodoí traslada las reliquias de Santa Eulàlia a la catedral."
     },
     {
-     "date": "1929",
-     "text": "La Exposición Internacional impulsa la transformación del entorno de la catedral."
+     "date": "1298",
+     "text": "Empieza la construcción gótica sobre la catedral románica."
+    },
+    {
+     "date": "1408",
+     "text": "Carlí dibuja una fachada que no se llega a construir."
+    },
+    {
+     "date": "1519",
+     "text": "Capítulo del Toisón de Oro convocado por Carlos V, en el coro."
+    },
+    {
+     "date": "1714",
+     "text": "Se destruye la campana Honorata tras el asedio."
+    },
+    {
+     "date": "1887-1913",
+     "text": "Se levantan la fachada y el cimborrio neogóticos, pagados por la familia Girona."
     }
    ],
    "curiosities": [
-    "El barrio empezó a llamarse «Gótico» en el siglo XX.",
-    "El plan completo de Rubió i Bellver para el barrio nunca se aprobó.",
-    "Une el Palau de la Generalitat con las Cases dels Canonges.",
-    "En la misma calle, sobre una puerta lateral de la Generalitat, hay un Sant Jordi medieval de verdad, obra del escultor Pere Joan, del siglo XV."
+    "El elefante lleva un castillo en la espalda y su trompa es un añadido posterior.",
+    "Por Corpus se celebra «l'ou com balla»: un huevo vacío baila sobre el chorro de la fuente del claustro. El primer documento seguro es de 1636.",
+    "El huevo se sostiene por la forma en que el agua se pega a su superficie curva, el llamado efecto Coandă.",
+    "En las misericordias del coro abundan las escenas de juegos, danza y música, más que las religiosas."
    ],
    "look_for": [
     {
-     "title": "La calavera y la daga",
-     "text": "Justo debajo, en el centro del arco. Hay que mirar en vertical."
+     "title": "El elefante y el unicornio",
+     "text": "Ábside, junto a la puerta de Sant Iu, en la calle dels Comtes."
     },
     {
-     "title": "La tracería",
-     "text": "Piedra calada en la baranda y los ventanales del puente."
+     "title": "Las trece ocas",
+     "text": "Estanque del claustro. Cuéntalas: no siempre se dejan ver todas."
     },
     {
-     "title": "El Sant Jordi auténtico",
-     "text": "Medallón en la fachada antigua del Palau, unos metros hacia Plaça Sant Jaume."
+     "title": "El coro",
+     "text": "Respaldos con los escudos pintados de los caballeros del Toisón de Oro."
+    },
+    {
+     "title": "La aguja",
+     "text": "Sobre el cimborrio hay una gran figura de Santa Elena con la cruz."
     }
    ],
    "interpretations": [
-    "Una hipótesis ve en la calavera una burla del arquitecto a quienes rechazaron su proyecto. No está demostrada."
+    "La Iglesia interpreta «l'ou com balla» como símbolo de la eucaristía. Otros autores ven en él un juego de agua o una imagen de la primavera."
    ],
    "legends": [
-    "Si alguien retira la daga, la ciudad se vendrá abajo.",
-    "Mirar la calavera trae mala suerte, y tocar la tortuga de la Casa de l'Ardiaca la cura.",
-    "Pasar por debajo pidiendo un deseo hace que se cumpla."
+    "Las trece ocas recuerdan, según la tradición, los trece años de Santa Eulàlia al morir mártir. La vida de la santa se conoce sobre todo por relatos devotos.",
+    "Se cuenta que el Cristo de Lepanto, en una capilla interior, se dobló para esquivar una bala de cañón en la batalla de 1571.",
+    "Cuentan que las gárgolas eran brujas. Escupían al paso de la procesión de Corpus, hasta que un castigo divino las convirtió en piedra. Por eso siguen escupiendo cada vez que llueve."
    ],
    "doubts": [
-    "Son leyendas urbanas modernas: no pueden ser creencias medievales, porque el puente es de 1928."
+    "El número de gárgolas no está cerrado: una fuente habla de 160 y otra de más de 200. Por eso no damos una cifra exacta.",
+    "Algunos relatos sitúan el origen de «l'ou com balla» en 1440, pero los estudios recientes no han localizado ese documento."
    ],
    "practical": {
-    "access": "Calle peatonal, estrecha y muy concurrida. Apartaos a un lado para mirar hacia arriba.",
-    "hours": "Espacio público. El interior del puente no se visita.",
-    "url": "",
+    "access": "Escalinata en la entrada principal. Consulta en la web el acceso adaptado. Lugar de culto: silencio y ropa adecuada.",
+    "hours": "Horarios distintos para culto y visita turística. Consulta la web oficial.",
+    "url": "https://catedralbcn.org/",
     "verified": "2027-01-01"
    },
    "sources": [
     {
-     "title": "Artículos de Joan de Déu Domènech",
-     "author": "Barcelona Metròpolis, Ajuntament de Barcelona",
-     "url": "https://www.barcelona.cat/bcnmetropolis/2007-2017/en/author/joan-de-deu-domenech/",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "A Bone to Pick: Carrer del Bisbe",
-     "author": "Barcelona Metropolitan",
-     "url": "https://www.barcelona-metropolitan.com/features/history/a-bone-to-pick-carrer-del-bisbe/",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Carrer del Bisbe",
+     "title": "Catedral de Barcelona",
      "author": "Viquipèdia (enciclopedia colaborativa)",
-     "url": "https://ca.wikipedia.org/wiki/Carrer_del_Bisbe",
+     "url": "https://ca.wikipedia.org/wiki/Catedral_de_Barcelona",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "L'ou com balla",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/L'ou_com_balla",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Barcelona Cathedral (archivo fotográfico)",
+     "author": "University of Notre Dame",
+     "url": "https://curate.nd.edu/show/t148ff3991p",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Myths and Legends of Barcelona",
+     "author": "Barcelona Lowdown",
+     "url": "https://barcelonalowdown.com/?p=12335",
      "accessed": "2027-01-01"
     }
    ],
@@ -1820,7 +1858,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
    "audio_minutes": 0.5,
-   "next_leg_m": 231,
+   "next_leg_m": 122,
    "tagline": "Cuatro columnas de Roma en un patio",
    "intro": "Cuatro columnas romanas de nueve metros, escondidas en un patio. Durante siglos hubo quien las tuvo dentro de casa.",
    "narration": [
@@ -1927,143 +1965,104 @@
   },
   {
    "photo": {
-    "file": "fotos/sant_felip_neri.jpg",
-    "thumb": "fotos/sant_felip_neri-s.jpg",
-    "w": 960,
-    "h": 720,
-    "position": "50% 50%",
-    "author": "Manel Zaera",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Sant_Felip_Neri.jpg"
+    "file": "fotos/pont_bisbe.jpg",
+    "thumb": "fotos/pont_bisbe-s.jpg",
+    "w": 1050,
+    "h": 1400,
+    "position": "50% 40%",
+    "author": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Carrer_del_Bisbe%2C_arc_neog%C3%B2tic_11set2012.jpg"
    },
-   "detail_photos": [
-    {
-     "file": "fotos/sant_felip_neri_b.jpg",
-     "thumb": "fotos/sant_felip_neri_b-s.jpg",
-     "w": 960,
-     "h": 640,
-     "position": "50% 50%",
-     "author": "MarcelloScotti",
-     "license": "CC BY-SA 4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Sant_Felip_Neri_-_Barcelona.jpg",
-     "caption": "Otra vista de la plaza."
-    }
-   ],
-   "id": "sant_felip_neri",
+   "detail_photos": [],
+   "id": "pont_bisbe",
    "order": 16,
-   "name": "Plaça de Sant Felip Neri",
-   "category": "square",
-   "kind": "memoria",
+   "name": "Pont del Bisbe",
+   "category": "architecture",
+   "kind": "casa",
    "zone": "gotic",
-   "address": "Plaça de Sant Felip Neri",
-   "lat": 41.38336,
-   "lon": 2.17494,
+   "address": "Carrer del Bisbe",
+   "lat": 41.383204,
+   "lon": 2.176554,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 10,
-   "audio_minutes": 0.5,
-   "next_leg_m": 969,
-   "tagline": "Las paredes que recuerdan",
-   "intro": "Una plaza para bajar la voz. Los agujeros de la iglesia son de las bombas que cayeron el 30 de enero de 1938.",
+   "visit_minutes": 5,
+   "audio_minutes": 1.0,
+   "next_leg_m": 874,
+   "tagline": "El puente medieval que nació en 1928",
+   "intro": "La postal más gótica del barrio es de 1928. Y debajo esconde una calavera que nadie sabe explicar.",
    "narration": [
-    "Mirad la parte baja de la fachada. Son marcas de metralla. En plena Guerra Civil, la aviación italiana, aliada de Franco, bombardeó el centro. En la iglesia se refugiaban niños. Hubo un segundo ataque mientras los rescataban. Murieron 42 personas, la mayoría niños.",
-    "Durante la dictadura se dijo que los agujeros eran de fusilamientos. Era falso. Una placa de 2007 cuenta lo que pasó.",
-    "Varias fachadas de la plaza se trajeron de otros lugares después de la guerra. Y al lado hay una escuela: a la hora del recreo, esto se llena de voces de niños. Quizá sea la mejor respuesta."
+    "Ningún caballero pasó bajo este puente. Lo diseñó Joan Rubió i Bellver, discípulo de Gaudí, cuando la ciudad se arreglaba para la Exposición de 1929. Tenía un plan enorme para volver más gótico todo el barrio. Se lo rechazaron y solo se hizo esto.",
+    "Poneos justo debajo y mirad hacia arriba: hay una calavera atravesada por una daga. El arquitecto no dejó explicación, y las leyendas han hecho el resto.",
+    "Si alguien saca la daga, Barcelona se hunde. Si miras la calavera, mala suerte. Si pasas de espaldas, mirándola, y pides un deseo, se cumple. Se contradicen, así que elegid la que más os convenga."
    ],
    "history": [
     {
-     "date": "1721-1752",
-     "text": "Se construye la iglesia barroca del oratorio."
+     "date": "1928",
+     "text": "Se construye el puente según proyecto de Joan Rubió i Bellver."
     },
     {
-     "date": "30 de enero de 1938",
-     "text": "Bombardeo de la aviación italiana al servicio del bando franquista: 42 muertos."
-    },
-    {
-     "date": "Posguerra",
-     "text": "Se rehace la plaza con fachadas trasladadas de otros puntos de la ciudad."
-    },
-    {
-     "date": "2007",
-     "text": "El Ayuntamiento coloca la placa en memoria de las víctimas."
+     "date": "1929",
+     "text": "La Exposición Internacional impulsa la transformación del entorno de la catedral."
     }
    ],
    "curiosities": [
-    "El Ayuntamiento fija en 42 el número de víctimas mortales. Según Betevé, 30 eran niños refugiados.",
-    "Un estudio arqueológico de 2021 analizó las marcas de la fachada como documento histórico.",
-    "Los bombardeos del 30 de enero causaron muchas más víctimas en el conjunto de la ciudad.",
-    "El Colegio de Abogados tuvo aquí su sede antes de pasar a la Casa de l'Ardiaca."
+    "El barrio empezó a llamarse «Gótico» en el siglo XX.",
+    "El plan completo de Rubió i Bellver para el barrio nunca se aprobó.",
+    "Une el Palau de la Generalitat con las Cases dels Canonges.",
+    "En la misma calle, sobre una puerta lateral de la Generalitat, hay un Sant Jordi medieval de verdad, obra del escultor Pere Joan, del siglo XV."
    ],
    "look_for": [
     {
-     "title": "Las marcas de metralla",
-     "text": "Parte baja de la fachada, a los lados de la puerta."
+     "title": "La calavera y la daga",
+     "text": "Justo debajo, en el centro del arco. Hay que mirar en vertical."
     },
     {
-     "title": "La placa",
-     "text": "En la pared, en catalán, con la fecha y el número de víctimas."
+     "title": "La tracería",
+     "text": "Piedra calada en la baranda y los ventanales del puente."
     },
     {
-     "title": "La fuente",
-     "text": "Octogonal, en el centro, bajo los árboles."
+     "title": "El Sant Jordi auténtico",
+     "text": "Medallón en la fachada antigua del Palau, unos metros hacia Plaça Sant Jaume."
     }
    ],
-   "interpretations": [],
-   "legends": [],
+   "interpretations": [
+    "Una hipótesis ve en la calavera una burla del arquitecto a quienes rechazaron su proyecto. No está demostrada."
+   ],
+   "legends": [
+    "Si alguien retira la daga, la ciudad se vendrá abajo.",
+    "Mirar la calavera trae mala suerte, y tocar la tortuga de la Casa de l'Ardiaca la cura.",
+    "Pasar por debajo pidiendo un deseo hace que se cumpla."
+   ],
    "doubts": [
-    "La versión de que los agujeros proceden de fusilamientos es falsa. Se difundió durante la dictadura.",
-    "La costumbre de Gaudí de acudir a este oratorio aparece en muchas biografías, pero no la hemos contrastado en una fuente primaria."
+    "Son leyendas urbanas modernas: no pueden ser creencias medievales, porque el puente es de 1928."
    ],
    "practical": {
-    "access": "Plaza empedrada. Espacio de memoria junto a una escuela: no fotografiéis a los niños y evitad jugar junto a la fachada.",
-    "hours": "Espacio público.",
+    "access": "Calle peatonal, estrecha y muy concurrida. Apartaos a un lado para mirar hacia arriba.",
+    "hours": "Espacio público. El interior del puente no se visita.",
     "url": "",
     "verified": "2027-01-01"
    },
    "sources": [
     {
-     "title": "Plaça de Sant Felip Neri",
-     "author": "Memòria Democràtica, Ajuntament de Barcelona",
-     "url": "https://ajuntament.barcelona.cat/memoriademocratica/en/placa-memoria/plaza-de-sant-felip-neri",
+     "title": "Artículos de Joan de Déu Domènech",
+     "author": "Barcelona Metròpolis, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/bcnmetropolis/2007-2017/en/author/joan-de-deu-domenech/",
      "accessed": "2027-01-01"
     },
     {
-     "title": "Transcripción de la placa de 2007",
-     "author": "Historical Marker Database",
-     "url": "https://www.hmdb.org/m.asp?m=141206",
+     "title": "A Bone to Pick: Carrer del Bisbe",
+     "author": "Barcelona Metropolitan",
+     "url": "https://www.barcelona-metropolitan.com/features/history/a-bone-to-pick-carrer-del-bisbe/",
      "accessed": "2027-01-01"
     },
     {
-     "title": "Análisis arqueológico de la plaza de Sant Felip Neri",
-     "author": "Revista Quarhis, 2021 (UAB)",
-     "url": "https://ddd.uab.cat/pub/artpub/2021/284215/quahis_a2021n15p58.pdf",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "La màgia de la plaça de Sant Felip Neri",
-     "author": "Betevé",
-     "url": "https://beteve.cat/cultura/sant-felip-neri-exposicio-pati-llimona/",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Iglesia de San Felipe Neri (Barcelona)",
-     "author": "Wikipedia en español",
-     "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_(Barcelona)",
+     "title": "Carrer del Bisbe",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Carrer_del_Bisbe",
      "accessed": "2027-01-01"
     }
    ],
-   "on_the_way": [
-    {
-     "kind": "leyenda",
-     "title": "La rosa envenenada",
-     "where": "Carrer de l'Arc de Sant Ramon del Call, 8",
-     "text": "En esta casa del antiguo barrio judío vivía un alquimista con su hija. Un joven despechado le compró un veneno escondido en una rosa, sin decirle para quién era. Al día siguiente, el alquimista encontró a su hija muerta con la flor en la mano. Maldijo la casa y se marchó.",
-     "source": {
-      "title": "Myths and Legends of Barcelona",
-      "author": "Barcelona Lowdown",
-      "url": "https://barcelonalowdown.com/?p=12335"
-     }
-    }
-   ]
+   "on_the_way": []
   },
   {
    "photo": {
@@ -2153,7 +2152,7 @@
    "legends": [],
    "doubts": [],
    "practical": {
-    "access": "Paseo ancho y llano, con desniveles entre terrazas. Poca sombra en verano. Cuidado junto al borde del agua, sobre todo con niños.",
+    "access": "Paseo ancho y llano, con desniveles entre terrazas. Si vais cansados, id directamente del puente del Bisbe a Santa Maria del Mar y ahorraréis 1 km. Poca sombra en verano. Cuidado junto al borde del agua, sobre todo con niños.",
     "hours": "Espacio público.",
     "url": "https://portvellbcn.cat/",
     "verified": "2027-01-01"
@@ -2514,7 +2513,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 15,
    "audio_minutes": 0.5,
-   "next_leg_m": 291,
+   "next_leg_m": 143,
    "tagline": "De fortaleza odiada a jardín de todos",
    "intro": "El parque más familiar de la ciudad nació como una fortaleza para vigilarla. Los barceloneses la derribaron en cuanto pudieron.",
    "narration": [
@@ -2603,6 +2602,109 @@
   },
   {
    "photo": {
+    "file": "fotos/mamut.jpg",
+    "thumb": "fotos/mamut-s.jpg",
+    "w": 1200,
+    "h": 795,
+    "position": "50% 50%",
+    "author": "Selbymay",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mammoth_sculpture.JPG"
+   },
+   "detail_photos": [],
+   "id": "mamut",
+   "order": 21,
+   "name": "Mamut de la Ciutadella",
+   "category": "sculpture",
+   "kind": "arte",
+   "zone": "ciutadella",
+   "address": "Parc de la Ciutadella",
+   "lat": 41.38908,
+   "lon": 2.18721,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 0.5,
+   "next_leg_m": 164,
+   "tagline": "El único superviviente de una manada imaginaria",
+   "intro": "Iba a ser el primero de doce animales prehistóricos a tamaño real. Se quedó solo.",
+   "narration": [
+    "Mide más de cinco metros y es de hormigón, un material modernísimo cuando se inauguró, en 1907. Casi todas las familias de Barcelona tienen una foto en esa trompa.",
+    "La idea fue de unos científicos que querían llenar el parque de animales extinguidos. El más entusiasta era Norbert Font i Sagué, geólogo, sacerdote y explorador de cuevas. Murió joven, en 1910, y el proyecto se paró. Se cuenta que el siguiente habría sido un diplodocus.",
+    "Para los pequeños: el mamut no era un dinosaurio, sino un pariente del elefante. Cuando apareció, los dinosaurios llevaban muchísimos millones de años desaparecidos."
+   ],
+   "history": [
+    {
+     "date": "1906",
+     "text": "Se crea la Junta Municipal de Ciencias Naturales."
+    },
+    {
+     "date": "12 de diciembre de 1907",
+     "text": "Inauguración del mamut, obra de Miquel Dalmau."
+    },
+    {
+     "date": "1910",
+     "text": "Muere Norbert Font i Sagué y el proyecto se abandona."
+    },
+    {
+     "date": "1981 y 1998",
+     "text": "Restauraciones."
+    }
+   ],
+   "curiosities": [
+    "Estaban previstas doce esculturas de animales extinguidos.",
+    "Es de hormigón armado pintado, no de piedra como se suele decir.",
+    "El proyecto se inspiraba en parques de Londres y Stellingen, cerca de Hamburgo.",
+    "La primera partida fue de 15.000 pesetas del presupuesto de 1907."
+   ],
+   "look_for": [
+    {
+     "title": "La trompa",
+     "text": "Curva y baja: es el asiento más fotografiado del parque."
+    },
+    {
+     "title": "Los colmillos",
+     "text": "Síguelos con la vista: casi cierran un círculo."
+    },
+    {
+     "title": "El pelaje",
+     "text": "Textura modelada en el hormigón."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [
+    "El material inicial lo describía como un mamut de piedra. Las fuentes coinciden en que es de hormigón armado."
+   ],
+   "practical": {
+    "access": "Zona de tierra llana. Subirse a otras partes que no sean la trompa puede ser peligroso y daña la escultura.",
+    "hours": "Mismo horario que el parque.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Estudio sobre el mamut y las colecciones de la Junta de Ciències Naturals",
+     "author": "Repositorio CORE",
+     "url": "https://core.ac.uk/download/39042373.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El mamut de la Ciutadella",
+     "author": "Betevé",
+     "url": "https://beteve.cat/va-passar-aqui/el-mamut-de-la-ciutadella/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Mamut (escultura)",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Mamut_(escultura)",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "on_the_way": []
+  },
+  {
+   "photo": {
     "file": "fotos/cascada.jpg",
     "thumb": "fotos/cascada-s.jpg",
     "w": 1200,
@@ -2614,7 +2716,7 @@
    },
    "detail_photos": [],
    "id": "cascada",
-   "order": 21,
+   "order": 22,
    "name": "Cascada Monumental",
    "category": "monument",
    "kind": "arte",
@@ -2625,7 +2727,7 @@
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
    "audio_minutes": 0.5,
-   "next_leg_m": 164,
+   "next_leg_m": 727,
    "tagline": "Una fuente exagerada y un becario llamado Gaudí",
    "intro": "Venus, grifos y un carro dorado. Muchas guías dicen que es de Gaudí, pero él solo era el ayudante.",
    "narration": [
@@ -2712,109 +2814,6 @@
      "title": "Parc de la Ciutadella",
      "author": "Gran Enciclopèdia Catalana",
      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/parc-de-la-ciutadella",
-     "accessed": "2027-01-01"
-    }
-   ],
-   "on_the_way": []
-  },
-  {
-   "photo": {
-    "file": "fotos/mamut.jpg",
-    "thumb": "fotos/mamut-s.jpg",
-    "w": 1200,
-    "h": 795,
-    "position": "50% 50%",
-    "author": "Selbymay",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mammoth_sculpture.JPG"
-   },
-   "detail_photos": [],
-   "id": "mamut",
-   "order": 22,
-   "name": "Mamut de la Ciutadella",
-   "category": "sculpture",
-   "kind": "arte",
-   "zone": "ciutadella",
-   "address": "Parc de la Ciutadella",
-   "lat": 41.38908,
-   "lon": 2.18721,
-   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
-   "visit_minutes": 5,
-   "audio_minutes": 0.5,
-   "next_leg_m": 725,
-   "tagline": "El único superviviente de una manada imaginaria",
-   "intro": "Iba a ser el primero de doce animales prehistóricos a tamaño real. Se quedó solo.",
-   "narration": [
-    "Mide más de cinco metros y es de hormigón, un material modernísimo cuando se inauguró, en 1907. Casi todas las familias de Barcelona tienen una foto en esa trompa.",
-    "La idea fue de unos científicos que querían llenar el parque de animales extinguidos. El más entusiasta era Norbert Font i Sagué, geólogo, sacerdote y explorador de cuevas. Murió joven, en 1910, y el proyecto se paró. Se cuenta que el siguiente habría sido un diplodocus.",
-    "Para los pequeños: el mamut no era un dinosaurio, sino un pariente del elefante. Cuando apareció, los dinosaurios llevaban muchísimos millones de años desaparecidos."
-   ],
-   "history": [
-    {
-     "date": "1906",
-     "text": "Se crea la Junta Municipal de Ciencias Naturales."
-    },
-    {
-     "date": "12 de diciembre de 1907",
-     "text": "Inauguración del mamut, obra de Miquel Dalmau."
-    },
-    {
-     "date": "1910",
-     "text": "Muere Norbert Font i Sagué y el proyecto se abandona."
-    },
-    {
-     "date": "1981 y 1998",
-     "text": "Restauraciones."
-    }
-   ],
-   "curiosities": [
-    "Estaban previstas doce esculturas de animales extinguidos.",
-    "Es de hormigón armado pintado, no de piedra como se suele decir.",
-    "El proyecto se inspiraba en parques de Londres y Stellingen, cerca de Hamburgo.",
-    "La primera partida fue de 15.000 pesetas del presupuesto de 1907."
-   ],
-   "look_for": [
-    {
-     "title": "La trompa",
-     "text": "Curva y baja: es el asiento más fotografiado del parque."
-    },
-    {
-     "title": "Los colmillos",
-     "text": "Síguelos con la vista: casi cierran un círculo."
-    },
-    {
-     "title": "El pelaje",
-     "text": "Textura modelada en el hormigón."
-    }
-   ],
-   "interpretations": [],
-   "legends": [],
-   "doubts": [
-    "El material inicial lo describía como un mamut de piedra. Las fuentes coinciden en que es de hormigón armado."
-   ],
-   "practical": {
-    "access": "Zona de tierra llana. Subirse a otras partes que no sean la trompa puede ser peligroso y daña la escultura.",
-    "hours": "Mismo horario que el parque.",
-    "url": "",
-    "verified": "2027-01-01"
-   },
-   "sources": [
-    {
-     "title": "Estudio sobre el mamut y las colecciones de la Junta de Ciències Naturals",
-     "author": "Repositorio CORE",
-     "url": "https://core.ac.uk/download/39042373.pdf",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "El mamut de la Ciutadella",
-     "author": "Betevé",
-     "url": "https://beteve.cat/va-passar-aqui/el-mamut-de-la-ciutadella/",
-     "accessed": "2027-01-01"
-    },
-    {
-     "title": "Mamut (escultura)",
-     "author": "Viquipèdia (enciclopedia colaborativa)",
-     "url": "https://ca.wikipedia.org/wiki/Mamut_(escultura)",
      "accessed": "2027-01-01"
     }
    ],
@@ -3183,7 +3182,7 @@
     "«Perfecto» no es la palabra para el cuadrado de números: filas, columnas y diagonales suman 33, pero no cumple las reglas de un cuadrado mágico clásico."
    ],
    "practical": {
-    "access": "Aceras muy concurridas alrededor. Cuidado al cruzar mientras hacéis fotos. Lugar de culto: hombros cubiertos para entrar.",
+    "access": "Para volver al tren, el metro L2 va directo de Sagrada Família a Passeig de Gràcia. Aceras muy concurridas alrededor. Cuidado al cruzar mientras hacéis fotos. Lugar de culto: hombros cubiertos para entrar.",
     "hours": "Entrada con reserva previa, que suele agotarse. Compra solo en la web oficial.",
     "url": "https://sagradafamilia.org/",
     "verified": "2027-01-01"
@@ -3233,7 +3232,7 @@
   },
   {
    "name": "Plaça de Sant Jaume",
-   "near": "placa_rei",
+   "near": "pont_bisbe",
    "lat": 41.3825,
    "lon": 2.1769,
    "text": "El Ayuntamiento y la Generalitat, frente a frente, cerca de donde estuvo el foro romano."
@@ -3257,6 +3256,6 @@
   "type": "peatonal",
   "source": "OSRM (perfil a pie) de routing.openstreetmap.de sobre datos de OpenStreetMap",
   "computed": "2027-01-01",
-  "line": [[41.39087,2.1661],[41.39106,2.16587],[41.39114,2.16577],[41.39122,2.16567],[41.39166,2.16513],[41.39183,2.16491],[41.39187,2.16497],[41.39191,2.16491],[41.39196,2.16498],[41.39194,2.165],[41.39193,2.16501],[41.3919,2.16502],[41.39189,2.16503],[41.39188,2.16505],[41.39186,2.16506],[41.39185,2.16508],[41.39184,2.16506],[41.39183,2.16508],[41.39182,2.16508],[41.39181,2.16509],[41.39179,2.16506],[41.39177,2.16504],[41.39177,2.16503],[41.39175,2.165],[41.39174,2.16499],[41.39172,2.16501],[41.39171,2.16502],[41.3917,2.16504],[41.39168,2.16506],[41.3917,2.16504],[41.39171,2.16502],[41.39172,2.16501],[41.39174,2.16499],[41.39175,2.165],[41.39177,2.16503],[41.39177,2.16504],[41.39179,2.16506],[41.39181,2.16509],[41.39182,2.16508],[41.39183,2.16508],[41.39184,2.16506],[41.39185,2.16508],[41.39186,2.16506],[41.39188,2.16505],[41.39189,2.16503],[41.3919,2.16502],[41.39193,2.16501],[41.39194,2.165],[41.39196,2.16498],[41.39191,2.16491],[41.39187,2.16497],[41.39183,2.16491],[41.39166,2.16513],[41.39159,2.16521],[41.39129,2.16559],[41.39166,2.16513],[41.39183,2.16491],[41.39189,2.16483],[41.39193,2.16478],[41.39195,2.16475],[41.39197,2.16472],[41.39202,2.16465],[41.39209,2.16457],[41.39216,2.16448],[41.39231,2.16429],[41.39282,2.16367],[41.39288,2.16374],[41.393,2.16389],[41.39311,2.16404],[41.39313,2.16406],[41.39316,2.16409],[41.39319,2.16411],[41.39324,2.16404],[41.39327,2.16401],[41.39329,2.16397],[41.39333,2.1639],[41.39401,2.16306],[41.39407,2.163],[41.3941,2.16297],[41.39413,2.16294],[41.39417,2.16288],[41.3942,2.16284],[41.39445,2.16252],[41.39491,2.16194],[41.39495,2.16191],[41.39497,2.16189],[41.39498,2.16188],[41.39501,2.16184],[41.39504,2.1618],[41.39505,2.16178],[41.39522,2.16158],[41.39505,2.16178],[41.39504,2.1618],[41.39501,2.16184],[41.39498,2.16188],[41.39497,2.16189],[41.39495,2.16191],[41.39491,2.16194],[41.39445,2.16252],[41.3942,2.16284],[41.39417,2.16288],[41.39413,2.16294],[41.3941,2.16297],[41.39407,2.163],[41.39401,2.16306],[41.39333,2.1639],[41.39329,2.16397],[41.39327,2.16401],[41.39324,2.16404],[41.39319,2.16411],[41.39316,2.16409],[41.39313,2.16406],[41.39311,2.16404],[41.393,2.16389],[41.39288,2.16374],[41.39282,2.16367],[41.39231,2.16429],[41.39216,2.16448],[41.39209,2.16457],[41.39202,2.16465],[41.39197,2.16472],[41.39195,2.16475],[41.39193,2.16478],[41.39189,2.16483],[41.39183,2.16491],[41.39166,2.16513],[41.39122,2.16567],[41.39114,2.16577],[41.39106,2.16587],[41.39034,2.16672],[41.39029,2.16677],[41.39027,2.1668],[41.39024,2.16684],[41.39019,2.16689],[41.39017,2.16697],[41.3895,2.16777],[41.38938,2.16781],[41.38935,2.16783],[41.38934,2.16784],[41.38932,2.16786],[41.38929,2.16789],[41.38927,2.16791],[41.38924,2.16794],[41.38917,2.16804],[41.38915,2.16807],[41.38911,2.16811],[41.38908,2.16816],[41.38906,2.16817],[41.38905,2.16819],[41.38902,2.1684],[41.3884,2.16918],[41.38824,2.16937],[41.38806,2.16959],[41.38795,2.16973],[41.38791,2.16975],[41.38786,2.16979],[41.3878,2.16984],[41.38776,2.16987],[41.38767,2.1701],[41.38748,2.17008],[41.38742,2.17008],[41.38728,2.17006],[41.38725,2.17006],[41.38701,2.17004],[41.38703,2.17008],[41.38701,2.17004],[41.38698,2.17004],[41.38676,2.17],[41.38673,2.17],[41.38659,2.16995],[41.38652,2.16993],[41.38651,2.16992],[41.38649,2.16991],[41.38629,2.1698],[41.38597,2.17006],[41.38596,2.17003],[41.38594,2.16998],[41.38591,2.16992],[41.38586,2.1698],[41.38572,2.16992],[41.38567,2.16996],[41.38563,2.17],[41.38551,2.1701],[41.3854,2.17017],[41.38531,2.17023],[41.38462,2.17065],[41.38452,2.17071],[41.3838,2.17118],[41.38375,2.17122],[41.38368,2.17126],[41.38302,2.17171],[41.38264,2.17201],[41.3821,2.17246],[41.38202,2.17253],[41.38197,2.17258],[41.3818,2.17272],[41.38167,2.17283],[41.38133,2.17313],[41.38126,2.17319],[41.38114,2.17329],[41.38108,2.17334],[41.38104,2.17326],[41.38103,2.17324],[41.38102,2.17325],[41.38096,2.17324],[41.38036,2.17377],[41.38096,2.17324],[41.38102,2.17325],[41.38103,2.17324],[41.38104,2.17326],[41.38108,2.17334],[41.38114,2.17329],[41.38116,2.17328],[41.38126,2.17319],[41.38133,2.17313],[41.38167,2.17283],[41.38164,2.17276],[41.38163,2.17272],[41.38162,2.17266],[41.38173,2.17255],[41.38172,2.17254],[41.38167,2.1724],[41.38167,2.17234],[41.38167,2.17232],[41.38193,2.17208],[41.38222,2.17183],[41.38223,2.17183],[41.3821,2.17154],[41.38207,2.17147],[41.38202,2.17137],[41.38207,2.17147],[41.3821,2.17154],[41.38223,2.17183],[41.38222,2.17183],[41.38193,2.17208],[41.38202,2.17228],[41.38203,2.17229],[41.38206,2.17236],[41.38207,2.17239],[41.3821,2.17246],[41.38202,2.17253],[41.38197,2.17258],[41.3818,2.17272],[41.38183,2.1728],[41.38183,2.17284],[41.38183,2.17288],[41.38183,2.17291],[41.38183,2.17299],[41.38184,2.17328],[41.38185,2.17342],[41.38192,2.17344],[41.38197,2.17347],[41.38223,2.17366],[41.38224,2.17366],[41.38239,2.17377],[41.38242,2.17389],[41.3824,2.17393],[41.38229,2.17423],[41.38238,2.17442],[41.38254,2.17474],[41.38277,2.17461],[41.38281,2.1748],[41.38289,2.17506],[41.38289,2.17511],[41.38302,2.17528],[41.38309,2.17538],[41.38318,2.17551],[41.3833,2.17565],[41.38349,2.17589],[41.38357,2.17598],[41.38358,2.176],[41.38343,2.1762],[41.38369,2.17651],[41.38369,2.17651],[41.38369,2.17651],[41.38343,2.1762],[41.38358,2.176],[41.38373,2.17578],[41.38385,2.17563],[41.38387,2.1756],[41.38398,2.17546],[41.384,2.17543],[41.38402,2.17545],[41.38398,2.1755],[41.38398,2.1755],[41.38398,2.1755],[41.38402,2.17545],[41.384,2.17543],[41.38398,2.17546],[41.38387,2.1756],[41.38385,2.17563],[41.38373,2.17578],[41.38358,2.176],[41.38343,2.1762],[41.3833,2.17641],[41.38326,2.17648],[41.3832,2.17655],[41.38326,2.17648],[41.3833,2.17641],[41.38343,2.1762],[41.38369,2.17651],[41.38359,2.17666],[41.38359,2.17689],[41.38383,2.17717],[41.38391,2.17706],[41.38393,2.17708],[41.38398,2.17715],[41.38404,2.17723],[41.3841,2.1773],[41.3841,2.1773],[41.38404,2.17723],[41.38398,2.17715],[41.38393,2.17708],[41.38391,2.17706],[41.38383,2.17717],[41.38359,2.17689],[41.38347,2.17703],[41.38338,2.17713],[41.38347,2.17703],[41.38359,2.17689],[41.38359,2.17666],[41.38369,2.17651],[41.38343,2.1762],[41.38358,2.176],[41.38373,2.17578],[41.38372,2.17576],[41.38366,2.17567],[41.38356,2.17552],[41.38358,2.17542],[41.38358,2.1754],[41.38355,2.17532],[41.38353,2.17519],[41.38352,2.17513],[41.38349,2.17511],[41.38346,2.17511],[41.38342,2.1751],[41.38339,2.17511],[41.38339,2.17511],[41.38337,2.17511],[41.38334,2.17513],[41.38332,2.17514],[41.3833,2.17516],[41.38309,2.17538],[41.38302,2.17528],[41.38294,2.17539],[41.38293,2.1754],[41.38277,2.17562],[41.3826,2.17588],[41.38259,2.17591],[41.38233,2.17626],[41.3823,2.17629],[41.38227,2.17631],[41.38215,2.17647],[41.38204,2.17664],[41.38205,2.17668],[41.38203,2.17671],[41.38199,2.17677],[41.38197,2.1768],[41.38177,2.1771],[41.38155,2.17742],[41.38145,2.17759],[41.38132,2.17778],[41.38108,2.17831],[41.38061,2.17803],[41.38037,2.1789],[41.38025,2.17924],[41.38007,2.17965],[41.38006,2.17967],[41.37984,2.18011],[41.37983,2.18013],[41.37967,2.18045],[41.37964,2.18049],[41.37961,2.18055],[41.3796,2.18059],[41.37958,2.18063],[41.37955,2.18068],[41.37955,2.1807],[41.37954,2.18072],[41.37953,2.18074],[41.37951,2.18077],[41.3795,2.1808],[41.37949,2.18082],[41.37947,2.18084],[41.37946,2.18086],[41.37944,2.1809],[41.37942,2.18094],[41.37941,2.18097],[41.3794,2.181],[41.37939,2.18102],[41.37934,2.18112],[41.37965,2.18136],[41.37968,2.18139],[41.37966,2.18143],[41.37963,2.18151],[41.37957,2.18164],[41.37956,2.18168],[41.37956,2.18172],[41.37956,2.18176],[41.37957,2.18179],[41.37959,2.18182],[41.37961,2.18183],[41.37964,2.18183],[41.37966,2.18182],[41.37968,2.18178],[41.37967,2.18175],[41.37966,2.18172],[41.37964,2.1817],[41.37962,2.18169],[41.37959,2.1817],[41.37957,2.1817],[41.37953,2.18172],[41.3795,2.18175],[41.37948,2.1818],[41.37942,2.18194],[41.37938,2.18203],[41.37937,2.18205],[41.3792,2.18193],[41.37919,2.18197],[41.37878,2.18164],[41.37919,2.18197],[41.37961,2.18231],[41.38024,2.18282],[41.38059,2.18311],[41.38068,2.18286],[41.3807,2.18285],[41.38073,2.18283],[41.38078,2.18281],[41.38084,2.18279],[41.38085,2.1828],[41.38092,2.18284],[41.38098,2.18288],[41.38103,2.18292],[41.38107,2.18278],[41.38111,2.18271],[41.38116,2.18266],[41.38121,2.18253],[41.38122,2.1825],[41.38124,2.18246],[41.38127,2.18245],[41.38129,2.18245],[41.38131,2.18245],[41.38136,2.1825],[41.38139,2.18248],[41.38142,2.18244],[41.38144,2.18242],[41.38146,2.1824],[41.38149,2.18238],[41.38151,2.18236],[41.38153,2.18234],[41.38156,2.18231],[41.38159,2.18228],[41.38159,2.18228],[41.3816,2.18227],[41.38161,2.18225],[41.38157,2.1822],[41.38157,2.18215],[41.38164,2.18201],[41.38179,2.18181],[41.38181,2.18175],[41.38186,2.18179],[41.38188,2.18181],[41.38205,2.18195],[41.38235,2.1822],[41.38239,2.18211],[41.38248,2.18218],[41.38254,2.18221],[41.38258,2.18221],[41.38259,2.18218],[41.38261,2.18213],[41.3827,2.18219],[41.38287,2.18232],[41.38302,2.18208],[41.38312,2.18192],[41.38319,2.18184],[41.38325,2.18189],[41.38335,2.18192],[41.38341,2.18203],[41.38343,2.18198],[41.38343,2.18197],[41.38344,2.18195],[41.38345,2.18193],[41.38347,2.18188],[41.38349,2.18185],[41.38347,2.18188],[41.38345,2.18193],[41.38344,2.18195],[41.38343,2.18197],[41.38343,2.18198],[41.38341,2.18203],[41.38343,2.18205],[41.38321,2.18252],[41.38355,2.18275],[41.38355,2.18271],[41.38361,2.18257],[41.38361,2.18257],[41.38355,2.18271],[41.38355,2.18275],[41.38373,2.18288],[41.38366,2.18309],[41.38368,2.18309],[41.38394,2.18324],[41.38396,2.18326],[41.38408,2.18334],[41.38425,2.18343],[41.38441,2.18351],[41.38454,2.1836],[41.38473,2.18372],[41.38475,2.18375],[41.38475,2.18376],[41.38502,2.18407],[41.38504,2.18422],[41.38518,2.1844],[41.38522,2.18445],[41.38526,2.1845],[41.38533,2.18461],[41.38538,2.18467],[41.38541,2.18471],[41.38549,2.18481],[41.38554,2.18488],[41.38559,2.18495],[41.38565,2.18502],[41.38569,2.18509],[41.38578,2.1852],[41.38581,2.18525],[41.38562,2.18551],[41.38566,2.18555],[41.38574,2.18566],[41.38578,2.18571],[41.38579,2.18572],[41.38582,2.18576],[41.38585,2.18577],[41.38588,2.1858],[41.3859,2.1858],[41.38595,2.18585],[41.38608,2.18604],[41.38622,2.18623],[41.38625,2.18627],[41.38637,2.18611],[41.38639,2.18614],[41.38656,2.18637],[41.38658,2.18638],[41.38659,2.1864],[41.38664,2.18647],[41.38669,2.18653],[41.38671,2.18656],[41.38673,2.18659],[41.38692,2.18685],[41.38697,2.18679],[41.387,2.18675],[41.38702,2.18676],[41.38705,2.18684],[41.3871,2.18679],[41.38711,2.1868],[41.38739,2.18657],[41.38771,2.18726],[41.38773,2.1873],[41.38786,2.18719],[41.38789,2.18718],[41.38791,2.18719],[41.38794,2.18721],[41.38797,2.18725],[41.3881,2.18753],[41.38816,2.18764],[41.38817,2.18763],[41.3882,2.1876],[41.38823,2.18767],[41.38824,2.18766],[41.38838,2.18755],[41.38841,2.18748],[41.38851,2.18749],[41.38857,2.18749],[41.38858,2.18749],[41.38868,2.18747],[41.38874,2.18742],[41.38877,2.18737],[41.38885,2.18723],[41.38889,2.18716],[41.38892,2.18713],[41.38897,2.18708],[41.38901,2.18706],[41.38903,2.18704],[41.38904,2.18699],[41.38905,2.18685],[41.38906,2.18682],[41.38906,2.18681],[41.38908,2.18677],[41.38916,2.18673],[41.38949,2.187],[41.38954,2.18698],[41.38967,2.18698],[41.38967,2.18685],[41.3897,2.18683],[41.3899,2.18683],[41.38998,2.18674],[41.39001,2.18667],[41.39002,2.1866],[41.39002,2.18659],[41.39002,2.1866],[41.39001,2.18667],[41.38998,2.18674],[41.3899,2.18683],[41.3897,2.18683],[41.38967,2.18685],[41.38967,2.18698],[41.38954,2.18698],[41.38949,2.187],[41.38916,2.18673],[41.38908,2.18677],[41.38906,2.18681],[41.38906,2.18682],[41.38908,2.18683],[41.38906,2.18689],[41.38906,2.18697],[41.38903,2.18705],[41.38901,2.18707],[41.38903,2.18705],[41.38906,2.18697],[41.38906,2.18689],[41.38908,2.18683],[41.38906,2.18682],[41.38906,2.18681],[41.38908,2.18677],[41.38916,2.18673],[41.38931,2.18643],[41.38931,2.18619],[41.3893,2.18594],[41.38935,2.18585],[41.38946,2.1856],[41.38948,2.18559],[41.3895,2.18555],[41.3896,2.1854],[41.38962,2.18538],[41.38975,2.18521],[41.38977,2.18518],[41.3898,2.18514],[41.38983,2.18511],[41.38983,2.1851],[41.38991,2.185],[41.38977,2.1848],[41.38979,2.18478],[41.38982,2.18473],[41.38987,2.18466],[41.38989,2.18464],[41.3899,2.18461],[41.38995,2.18455],[41.38997,2.18453],[41.38992,2.18446],[41.38988,2.18441],[41.38985,2.18437],[41.38984,2.18435],[41.38993,2.18424],[41.3904,2.18359],[41.39041,2.18358],[41.39041,2.18332],[41.39046,2.18326],[41.3905,2.18319],[41.3902,2.18277],[41.39016,2.18272],[41.39016,2.18269],[41.39017,2.18268],[41.39026,2.18256],[41.39051,2.18224],[41.39047,2.18218],[41.39044,2.18215],[41.39044,2.18213],[41.39041,2.18206],[41.39039,2.18204],[41.39019,2.18177],[41.39051,2.18136],[41.39057,2.18128],[41.39069,2.18112],[41.391,2.18071],[41.39101,2.18068],[41.39107,2.18061],[41.39111,2.18056],[41.39112,2.18055],[41.39124,2.18039],[41.39128,2.18034],[41.39131,2.18031],[41.39133,2.18029],[41.39136,2.18025],[41.39138,2.18022],[41.3914,2.18023],[41.39143,2.18024],[41.39145,2.18024],[41.39148,2.18022],[41.3915,2.1802],[41.39152,2.18016],[41.39154,2.18011],[41.39157,2.18012],[41.39157,2.1801],[41.39157,2.18005],[41.39157,2.18],[41.39157,2.17998],[41.39158,2.17993],[41.3916,2.1799],[41.39158,2.17993],[41.39157,2.17998],[41.39157,2.18],[41.39157,2.18005],[41.39157,2.1801],[41.39157,2.18012],[41.3916,2.18012],[41.3916,2.18017],[41.39167,2.18017],[41.39165,2.1803],[41.39166,2.18042],[41.39171,2.18049],[41.3918,2.18061],[41.39204,2.18093],[41.39217,2.18112],[41.39221,2.18116],[41.39224,2.18117],[41.39226,2.18116],[41.39228,2.18113],[41.39236,2.18115],[41.39239,2.18117],[41.39241,2.18117],[41.39243,2.18115],[41.39246,2.18116],[41.39247,2.18114],[41.39267,2.1812],[41.39302,2.18131],[41.39359,2.18146],[41.39371,2.1815],[41.39374,2.1815],[41.3938,2.18152],[41.39399,2.18157],[41.39405,2.1816],[41.39408,2.18161],[41.39415,2.18163],[41.39424,2.18166],[41.39427,2.18167],[41.39431,2.18163],[41.39521,2.1819],[41.39528,2.18192],[41.39618,2.18219],[41.3962,2.1822],[41.39623,2.18221],[41.3963,2.18223],[41.39638,2.18225],[41.39638,2.18225],[41.39655,2.1823],[41.39656,2.1823],[41.39659,2.18231],[41.39664,2.18233],[41.39669,2.18234],[41.3967,2.18233],[41.39672,2.18229],[41.39675,2.18231],[41.39776,2.18261],[41.39784,2.18264],[41.39797,2.18247],[41.39803,2.18238],[41.39808,2.18231],[41.39812,2.18227],[41.39819,2.18216],[41.39843,2.18183],[41.39861,2.18161],[41.39878,2.18139],[41.39887,2.18128],[41.39889,2.18125],[41.3989,2.18124],[41.39891,2.18123],[41.39892,2.18122],[41.39895,2.18118],[41.39898,2.18114],[41.39902,2.18108],[41.39908,2.18101],[41.39912,2.18096],[41.39914,2.18093],[41.39915,2.18092],[41.39916,2.1809],[41.39917,2.18089],[41.39918,2.18089],[41.39923,2.18081],[41.39927,2.18076],[41.39987,2.17999],[41.39994,2.1799],[41.39993,2.17988],[41.39994,2.17987],[41.39997,2.17983],[41.4,2.1798],[41.4,2.17979],[41.40002,2.17978],[41.40003,2.17978],[41.4001,2.17969],[41.40015,2.17961],[41.40029,2.1794],[41.40058,2.17902],[41.40065,2.17892],[41.40078,2.17875],[41.4008,2.17874],[41.40081,2.17873],[41.40084,2.17869],[41.40087,2.17866],[41.40089,2.17863],[41.40092,2.17861],[41.40108,2.17847],[41.4011,2.17844],[41.40118,2.17839],[41.40125,2.17831],[41.4013,2.17826],[41.40133,2.17823],[41.40138,2.17817],[41.40141,2.17812],[41.40151,2.17788],[41.40156,2.17786],[41.40161,2.17781],[41.40169,2.1777],[41.40172,2.17765],[41.40174,2.17762],[41.4018,2.17755],[41.40183,2.17757],[41.40201,2.17757],[41.40227,2.17722],[41.40255,2.17685],[41.40258,2.17689],[41.4026,2.17691],[41.40275,2.17672],[41.40279,2.17666],[41.40292,2.1765],[41.40346,2.17581],[41.4036,2.17563],[41.40362,2.1756],[41.40367,2.17554],[41.40371,2.17549],[41.40376,2.17542],[41.40379,2.17539],[41.40379,2.17539],[41.40383,2.17535],[41.40398,2.1752],[41.40396,2.17509],[41.40396,2.17506],[41.40392,2.17495],[41.40392,2.17495],[41.40393,2.17491],[41.40388,2.17481],[41.40385,2.17477],[41.40382,2.17465]]
+  "line": [[41.3919,2.16515],[41.39199,2.1652],[41.39204,2.16527],[41.39217,2.16513],[41.39217,2.16512],[41.39218,2.16511],[41.39219,2.16509],[41.39221,2.16507],[41.39222,2.16506],[41.39223,2.16504],[41.3923,2.16497],[41.39231,2.16496],[41.39242,2.16482],[41.39244,2.16483],[41.39249,2.16484],[41.39253,2.16478],[41.39255,2.16476],[41.39261,2.1647],[41.39265,2.16476],[41.39292,2.16441],[41.39307,2.16421],[41.39316,2.16409],[41.39319,2.16411],[41.39324,2.16404],[41.39327,2.16401],[41.39329,2.16397],[41.39333,2.1639],[41.39401,2.16306],[41.39407,2.163],[41.3941,2.16297],[41.39413,2.16294],[41.39417,2.16288],[41.3942,2.16284],[41.39445,2.16252],[41.39491,2.16194],[41.39495,2.16191],[41.39497,2.16189],[41.39498,2.16188],[41.39501,2.16184],[41.39504,2.1618],[41.39505,2.16178],[41.39522,2.16158],[41.39505,2.16178],[41.39504,2.1618],[41.39501,2.16184],[41.39498,2.16188],[41.39497,2.16189],[41.39495,2.16191],[41.39491,2.16194],[41.39445,2.16252],[41.3942,2.16284],[41.39417,2.16288],[41.39413,2.16294],[41.3941,2.16297],[41.39407,2.163],[41.39401,2.16306],[41.39333,2.1639],[41.39329,2.16397],[41.39327,2.16401],[41.39324,2.16404],[41.39319,2.16411],[41.39316,2.16409],[41.39307,2.16421],[41.39292,2.16441],[41.39265,2.16476],[41.39261,2.1647],[41.39255,2.16476],[41.39253,2.16478],[41.39249,2.16484],[41.39244,2.16483],[41.39242,2.16482],[41.39231,2.16496],[41.3923,2.16497],[41.39223,2.16504],[41.39222,2.16506],[41.39221,2.16507],[41.39219,2.16509],[41.39218,2.16511],[41.39217,2.16512],[41.39217,2.16513],[41.39204,2.16527],[41.39199,2.1652],[41.3919,2.16515],[41.39185,2.16508],[41.39184,2.16506],[41.39183,2.16508],[41.39182,2.16508],[41.39181,2.16509],[41.39179,2.16506],[41.39177,2.16504],[41.39177,2.16503],[41.39175,2.165],[41.39174,2.16499],[41.39172,2.16501],[41.39171,2.16502],[41.3917,2.16504],[41.39168,2.16506],[41.3917,2.16504],[41.39171,2.16502],[41.39172,2.16501],[41.39174,2.16499],[41.39175,2.165],[41.39177,2.16503],[41.39177,2.16504],[41.39179,2.16506],[41.39181,2.16509],[41.39182,2.16508],[41.39183,2.16508],[41.39184,2.16506],[41.39185,2.16508],[41.39186,2.16506],[41.39188,2.16505],[41.39189,2.16503],[41.3919,2.16502],[41.39193,2.16501],[41.39194,2.165],[41.39196,2.16498],[41.39191,2.16491],[41.39187,2.16497],[41.39183,2.16491],[41.39166,2.16513],[41.39159,2.16521],[41.39129,2.16559],[41.39122,2.16567],[41.39114,2.16577],[41.39106,2.16587],[41.39034,2.16672],[41.39029,2.16677],[41.39027,2.1668],[41.39024,2.16684],[41.39019,2.16689],[41.39017,2.16697],[41.3895,2.16777],[41.38938,2.16781],[41.38935,2.16783],[41.38934,2.16784],[41.38932,2.16786],[41.38929,2.16789],[41.38927,2.16791],[41.38924,2.16794],[41.38917,2.16804],[41.38915,2.16807],[41.38911,2.16811],[41.38908,2.16816],[41.38906,2.16817],[41.38905,2.16819],[41.38902,2.1684],[41.3884,2.16918],[41.38824,2.16937],[41.38806,2.16959],[41.38795,2.16973],[41.38791,2.16975],[41.38786,2.16979],[41.3878,2.16984],[41.38776,2.16987],[41.38767,2.1701],[41.38748,2.17008],[41.38742,2.17008],[41.38728,2.17006],[41.38725,2.17006],[41.38701,2.17004],[41.38703,2.17008],[41.38701,2.17004],[41.38698,2.17004],[41.38676,2.17],[41.38673,2.17],[41.38659,2.16995],[41.38652,2.16993],[41.38651,2.16992],[41.38649,2.16991],[41.38629,2.1698],[41.38597,2.17006],[41.38596,2.17003],[41.38594,2.16998],[41.38591,2.16992],[41.38586,2.1698],[41.38572,2.16992],[41.38567,2.16996],[41.38563,2.17],[41.38551,2.1701],[41.3854,2.17017],[41.38531,2.17023],[41.38462,2.17065],[41.38452,2.17071],[41.3838,2.17118],[41.38375,2.17122],[41.38368,2.17126],[41.38302,2.17171],[41.38264,2.17201],[41.3826,2.17194],[41.38259,2.17191],[41.38256,2.17186],[41.38241,2.17199],[41.3824,2.17197],[41.38234,2.17203],[41.38233,2.172],[41.38226,2.17189],[41.38223,2.17183],[41.3821,2.17154],[41.38207,2.17147],[41.38202,2.17137],[41.38207,2.17147],[41.3821,2.17154],[41.38223,2.17183],[41.38222,2.17183],[41.38193,2.17208],[41.38167,2.17232],[41.38167,2.17234],[41.38167,2.1724],[41.38172,2.17254],[41.38173,2.17255],[41.38162,2.17266],[41.38143,2.17282],[41.38126,2.17298],[41.38125,2.17295],[41.38121,2.17298],[41.38119,2.173],[41.38119,2.17305],[41.38101,2.1732],[41.38096,2.17324],[41.38036,2.17377],[41.38096,2.17324],[41.38102,2.17325],[41.38103,2.17324],[41.38104,2.17326],[41.38108,2.17334],[41.38114,2.17329],[41.38116,2.17328],[41.38114,2.17329],[41.38118,2.17337],[41.3812,2.17339],[41.38122,2.17343],[41.38123,2.17344],[41.38131,2.1735],[41.38138,2.17346],[41.38142,2.17344],[41.38149,2.17341],[41.38154,2.1734],[41.38164,2.17339],[41.38175,2.1734],[41.38185,2.17342],[41.38192,2.17344],[41.38197,2.17347],[41.38223,2.17366],[41.38224,2.17366],[41.38239,2.17377],[41.38242,2.17389],[41.3824,2.17393],[41.38229,2.17423],[41.38238,2.17442],[41.38254,2.17474],[41.38277,2.17461],[41.38281,2.1748],[41.38289,2.17506],[41.38289,2.17511],[41.38302,2.17528],[41.38309,2.17538],[41.3833,2.17516],[41.38332,2.17514],[41.38334,2.17513],[41.38337,2.17511],[41.38339,2.17511],[41.38339,2.17511],[41.38342,2.1751],[41.38346,2.17511],[41.38349,2.17511],[41.38352,2.17513],[41.38353,2.17519],[41.38355,2.17532],[41.38358,2.1754],[41.38358,2.17542],[41.38356,2.17552],[41.38366,2.17567],[41.38372,2.17576],[41.38373,2.17578],[41.38385,2.17563],[41.38387,2.1756],[41.38398,2.17546],[41.384,2.17543],[41.38402,2.17545],[41.38398,2.1755],[41.38398,2.1755],[41.38398,2.1755],[41.38396,2.17552],[41.38393,2.17558],[41.38398,2.17566],[41.38402,2.17572],[41.38406,2.17579],[41.38412,2.17588],[41.38419,2.17598],[41.38424,2.1759],[41.38429,2.17583],[41.3843,2.17584],[41.38432,2.17582],[41.38438,2.1759],[41.38444,2.17596],[41.38443,2.17624],[41.38442,2.17633],[41.38418,2.17668],[41.38413,2.17677],[41.38403,2.17691],[41.38397,2.17699],[41.38391,2.17706],[41.38393,2.17708],[41.38398,2.17715],[41.38404,2.17723],[41.3841,2.1773],[41.3841,2.1773],[41.38404,2.17723],[41.38398,2.17715],[41.38393,2.17708],[41.38391,2.17706],[41.38383,2.17717],[41.38359,2.17689],[41.38347,2.17703],[41.38338,2.17713],[41.38335,2.17716],[41.38329,2.17708],[41.38315,2.1769],[41.38301,2.17709],[41.38299,2.1771],[41.38291,2.17701],[41.38293,2.17698],[41.38311,2.17669],[41.3832,2.17655],[41.38311,2.17669],[41.38293,2.17698],[41.38291,2.17701],[41.38277,2.17723],[41.38268,2.17737],[41.38255,2.17754],[41.38245,2.17767],[41.38226,2.17789],[41.38197,2.17825],[41.38192,2.17823],[41.38177,2.17817],[41.38164,2.1781],[41.38138,2.1785],[41.38109,2.17892],[41.38093,2.1792],[41.38068,2.17958],[41.38065,2.17962],[41.38025,2.17924],[41.38007,2.17965],[41.38006,2.17967],[41.37984,2.18011],[41.37983,2.18013],[41.37967,2.18045],[41.37964,2.18049],[41.37961,2.18055],[41.3796,2.18059],[41.37958,2.18063],[41.37955,2.18068],[41.37955,2.1807],[41.37954,2.18072],[41.37953,2.18074],[41.37951,2.18077],[41.3795,2.1808],[41.37949,2.18082],[41.37947,2.18084],[41.37946,2.18086],[41.37944,2.1809],[41.37942,2.18094],[41.37941,2.18097],[41.3794,2.181],[41.37939,2.18102],[41.37934,2.18112],[41.37965,2.18136],[41.37968,2.18139],[41.37966,2.18143],[41.37963,2.18151],[41.37957,2.18164],[41.37956,2.18168],[41.37956,2.18172],[41.37956,2.18176],[41.37957,2.18179],[41.37959,2.18182],[41.37961,2.18183],[41.37964,2.18183],[41.37966,2.18182],[41.37968,2.18178],[41.37967,2.18175],[41.37966,2.18172],[41.37964,2.1817],[41.37962,2.18169],[41.37959,2.1817],[41.37957,2.1817],[41.37953,2.18172],[41.3795,2.18175],[41.37948,2.1818],[41.37942,2.18194],[41.37938,2.18203],[41.37937,2.18205],[41.3792,2.18193],[41.37919,2.18197],[41.37878,2.18164],[41.37919,2.18197],[41.37961,2.18231],[41.38024,2.18282],[41.38059,2.18311],[41.38068,2.18286],[41.3807,2.18285],[41.38073,2.18283],[41.38078,2.18281],[41.38084,2.18279],[41.38085,2.1828],[41.38092,2.18284],[41.38098,2.18288],[41.38103,2.18292],[41.38107,2.18278],[41.38111,2.18271],[41.38116,2.18266],[41.38121,2.18253],[41.38122,2.1825],[41.38124,2.18246],[41.38127,2.18245],[41.38129,2.18245],[41.38131,2.18245],[41.38136,2.1825],[41.38139,2.18248],[41.38142,2.18244],[41.38144,2.18242],[41.38146,2.1824],[41.38149,2.18238],[41.38151,2.18236],[41.38153,2.18234],[41.38156,2.18231],[41.38159,2.18228],[41.38159,2.18228],[41.3816,2.18227],[41.38161,2.18225],[41.38157,2.1822],[41.38157,2.18215],[41.38164,2.18201],[41.38179,2.18181],[41.38181,2.18175],[41.38186,2.18179],[41.38188,2.18181],[41.38205,2.18195],[41.38235,2.1822],[41.38239,2.18211],[41.38248,2.18218],[41.38254,2.18221],[41.38258,2.18221],[41.38259,2.18218],[41.38261,2.18213],[41.3827,2.18219],[41.38287,2.18232],[41.38302,2.18208],[41.38312,2.18192],[41.38319,2.18184],[41.38325,2.18189],[41.38335,2.18192],[41.38341,2.18203],[41.38343,2.18198],[41.38343,2.18197],[41.38344,2.18195],[41.38345,2.18193],[41.38347,2.18188],[41.38349,2.18185],[41.38347,2.18188],[41.38345,2.18193],[41.38344,2.18195],[41.38343,2.18197],[41.38343,2.18198],[41.38341,2.18203],[41.38343,2.18205],[41.38321,2.18252],[41.38355,2.18275],[41.38355,2.18271],[41.38361,2.18257],[41.38361,2.18257],[41.38355,2.18271],[41.38355,2.18275],[41.38373,2.18288],[41.38366,2.18309],[41.38368,2.18309],[41.38394,2.18324],[41.38396,2.18326],[41.38408,2.18334],[41.38425,2.18343],[41.38441,2.18351],[41.38454,2.1836],[41.38473,2.18372],[41.38475,2.18375],[41.38475,2.18376],[41.38502,2.18407],[41.38504,2.18422],[41.38518,2.1844],[41.38522,2.18445],[41.38526,2.1845],[41.38533,2.18461],[41.38538,2.18467],[41.38541,2.18471],[41.38549,2.18481],[41.38554,2.18488],[41.38559,2.18495],[41.38565,2.18502],[41.38569,2.18509],[41.38578,2.1852],[41.38581,2.18525],[41.38562,2.18551],[41.38566,2.18555],[41.38574,2.18566],[41.38578,2.18571],[41.38579,2.18572],[41.38582,2.18576],[41.38585,2.18577],[41.38588,2.1858],[41.3859,2.1858],[41.38595,2.18585],[41.38608,2.18604],[41.38622,2.18623],[41.38625,2.18627],[41.38637,2.18611],[41.38639,2.18614],[41.38656,2.18637],[41.38658,2.18638],[41.38659,2.1864],[41.38664,2.18647],[41.38669,2.18653],[41.38671,2.18656],[41.38673,2.18659],[41.38692,2.18685],[41.38697,2.18679],[41.387,2.18675],[41.38702,2.18676],[41.38705,2.18684],[41.3871,2.18679],[41.38711,2.1868],[41.38739,2.18657],[41.38771,2.18726],[41.38773,2.1873],[41.38786,2.18719],[41.38789,2.18718],[41.38791,2.18719],[41.38794,2.18721],[41.38797,2.18725],[41.3881,2.18753],[41.38816,2.18764],[41.38817,2.18763],[41.3882,2.1876],[41.38823,2.18767],[41.38824,2.18766],[41.38838,2.18755],[41.3884,2.18755],[41.38844,2.18754],[41.38849,2.18754],[41.38856,2.18754],[41.38859,2.18754],[41.38861,2.18756],[41.38861,2.18761],[41.38862,2.18762],[41.38864,2.18765],[41.38868,2.18756],[41.38871,2.1875],[41.38874,2.18745],[41.38876,2.18742],[41.3888,2.18737],[41.38887,2.18725],[41.38891,2.18717],[41.38897,2.1871],[41.38901,2.18707],[41.38903,2.18705],[41.38906,2.18697],[41.38906,2.18689],[41.38908,2.18683],[41.38906,2.18682],[41.38906,2.18681],[41.38908,2.18677],[41.38916,2.18673],[41.38949,2.187],[41.38954,2.18698],[41.38967,2.18698],[41.38967,2.18685],[41.3897,2.18683],[41.3899,2.18683],[41.38998,2.18674],[41.39001,2.18667],[41.39002,2.1866],[41.39002,2.18659],[41.39002,2.18646],[41.39001,2.18641],[41.38999,2.18635],[41.38991,2.18626],[41.38973,2.18626],[41.3897,2.18625],[41.38968,2.18623],[41.38968,2.18615],[41.38967,2.18611],[41.38965,2.1861],[41.38953,2.1861],[41.38948,2.1861],[41.38952,2.18603],[41.38964,2.18581],[41.3895,2.18565],[41.38946,2.1856],[41.38948,2.18559],[41.3895,2.18555],[41.3896,2.1854],[41.38962,2.18538],[41.38975,2.18521],[41.38977,2.18518],[41.3898,2.18514],[41.38983,2.18511],[41.38983,2.1851],[41.38991,2.185],[41.38977,2.1848],[41.38979,2.18478],[41.38982,2.18473],[41.38987,2.18466],[41.38989,2.18464],[41.3899,2.18461],[41.38995,2.18455],[41.38997,2.18453],[41.38992,2.18446],[41.38988,2.18441],[41.38985,2.18437],[41.38984,2.18435],[41.38993,2.18424],[41.3904,2.18359],[41.39041,2.18358],[41.39041,2.18332],[41.39046,2.18326],[41.3905,2.18319],[41.3902,2.18277],[41.39016,2.18272],[41.39016,2.18269],[41.39017,2.18268],[41.39026,2.18256],[41.39051,2.18224],[41.39047,2.18218],[41.39044,2.18215],[41.39044,2.18213],[41.39041,2.18206],[41.39039,2.18204],[41.39019,2.18177],[41.39051,2.18136],[41.39057,2.18128],[41.39069,2.18112],[41.391,2.18071],[41.39101,2.18068],[41.39107,2.18061],[41.39111,2.18056],[41.39112,2.18055],[41.39124,2.18039],[41.39128,2.18034],[41.39131,2.18031],[41.39133,2.18029],[41.39136,2.18025],[41.39138,2.18022],[41.3914,2.18023],[41.39143,2.18024],[41.39145,2.18024],[41.39148,2.18022],[41.3915,2.1802],[41.39152,2.18016],[41.39154,2.18011],[41.39157,2.18012],[41.39157,2.1801],[41.39157,2.18005],[41.39157,2.18],[41.39157,2.17998],[41.39158,2.17993],[41.3916,2.1799],[41.39158,2.17993],[41.39157,2.17998],[41.39157,2.18],[41.39157,2.18005],[41.39157,2.1801],[41.39157,2.18012],[41.3916,2.18012],[41.3916,2.18017],[41.39167,2.18017],[41.39165,2.1803],[41.39166,2.18042],[41.39171,2.18049],[41.3918,2.18061],[41.39204,2.18093],[41.39217,2.18112],[41.39221,2.18116],[41.39224,2.18117],[41.39226,2.18116],[41.39228,2.18113],[41.39236,2.18115],[41.39239,2.18117],[41.39241,2.18117],[41.39243,2.18115],[41.39246,2.18116],[41.39247,2.18114],[41.39267,2.1812],[41.39302,2.18131],[41.39359,2.18146],[41.39371,2.1815],[41.39374,2.1815],[41.3938,2.18152],[41.39399,2.18157],[41.39405,2.1816],[41.39408,2.18161],[41.39415,2.18163],[41.39424,2.18166],[41.39427,2.18167],[41.39431,2.18163],[41.39521,2.1819],[41.39528,2.18192],[41.39618,2.18219],[41.3962,2.1822],[41.39623,2.18221],[41.3963,2.18223],[41.39638,2.18225],[41.39638,2.18225],[41.39655,2.1823],[41.39656,2.1823],[41.39659,2.18231],[41.39664,2.18233],[41.39669,2.18234],[41.3967,2.18233],[41.39672,2.18229],[41.39675,2.18231],[41.39776,2.18261],[41.39784,2.18264],[41.39797,2.18247],[41.39803,2.18238],[41.39808,2.18231],[41.39812,2.18227],[41.39819,2.18216],[41.39843,2.18183],[41.39861,2.18161],[41.39878,2.18139],[41.39887,2.18128],[41.39889,2.18125],[41.3989,2.18124],[41.39891,2.18123],[41.39892,2.18122],[41.39895,2.18118],[41.39898,2.18114],[41.39902,2.18108],[41.39908,2.18101],[41.39912,2.18096],[41.39914,2.18093],[41.39915,2.18092],[41.39916,2.1809],[41.39917,2.18089],[41.39918,2.18089],[41.39923,2.18081],[41.39927,2.18076],[41.39987,2.17999],[41.39994,2.1799],[41.39993,2.17988],[41.39994,2.17987],[41.39997,2.17983],[41.4,2.1798],[41.4,2.17979],[41.40002,2.17978],[41.40003,2.17978],[41.4001,2.17969],[41.40015,2.17961],[41.40029,2.1794],[41.40058,2.17902],[41.40065,2.17892],[41.40078,2.17875],[41.4008,2.17874],[41.40081,2.17873],[41.40084,2.17869],[41.40087,2.17866],[41.40089,2.17863],[41.40092,2.17861],[41.40108,2.17847],[41.4011,2.17844],[41.40118,2.17839],[41.40125,2.17831],[41.4013,2.17826],[41.40133,2.17823],[41.40138,2.17817],[41.40141,2.17812],[41.40151,2.17788],[41.40156,2.17786],[41.40161,2.17781],[41.40169,2.1777],[41.40172,2.17765],[41.40174,2.17762],[41.4018,2.17755],[41.40183,2.17757],[41.40201,2.17757],[41.40227,2.17722],[41.40255,2.17685],[41.40258,2.17689],[41.4026,2.17691],[41.40275,2.17672],[41.40279,2.17666],[41.40292,2.1765],[41.40346,2.17581],[41.4036,2.17563],[41.40362,2.1756],[41.40367,2.17554],[41.40371,2.17549],[41.40376,2.17542],[41.40379,2.17539],[41.40379,2.17539],[41.40383,2.17535],[41.40398,2.1752],[41.40396,2.17509],[41.40396,2.17506],[41.40392,2.17495],[41.40392,2.17495],[41.40393,2.17491],[41.40388,2.17481],[41.40385,2.17477],[41.40382,2.17465]]
  }
 }
