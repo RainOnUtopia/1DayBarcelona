@@ -24,7 +24,7 @@ with sync_playwright() as p:
     ok("cada marcador abre la parada correcta", bien == 25)
     g.click("#btn-ubicacion"); g.wait_for_timeout(500); ok("ubicación bajo petición", g.locator(".yo").count() == 1 and "más cercana" in g.inner_text(".toast"))
     # Buscador y filtros
-    g.click(".tabs a[href='#paradas']"); g.fill("#q", "tortuga"); ok("buscador", 0 < g.locator(".parada").count() < 10)
+    g.click(".tabs a[href='#paradas']"); g.fill("#q", "tortuga"); ok("buscador", 0 < g.locator(".parada").count() < 12)
     g.fill("#q", ""); g.click("[data-kind=memoria]"); ok("filtro por categoría", g.locator(".parada").count() == 2); g.click("[data-kind=todas]")
     # Ficha, audio y progreso
     desborda = []
@@ -35,10 +35,13 @@ with sync_playwright() as p:
     g.goto(URL + "#parada-casa-batllo"); g.click(".acciones [data-play]"); g.wait_for_timeout(1300); ok("reproduce", g.locator(".player").is_visible() and g.evaluate("__dicho") >= 2)
     g.click("[data-toggle]"); d = g.evaluate("__dicho"); g.wait_for_timeout(700); ok("pausa", g.evaluate("__dicho") == d)
     g.click("[data-toggle]"); g.wait_for_timeout(700); ok("continúa", g.evaluate("__dicho") > d)
-    g.click(".leer p:nth-child(4)"); g.wait_for_timeout(200); ok("salta a un párrafo", "4 de" in g.inner_text(".player small"))
+    g.click(".leer p:nth-child(3)"); g.wait_for_timeout(200); ok("salta a un párrafo", "3 de" in g.inner_text(".player small"))
     g.click("[data-stop]"); ok("detiene", not g.locator(".player").is_visible())
     g.click("[data-visit]"); g.click("[data-fav]"); g.reload(); g.wait_for_selector("[data-visit]"); ok("guarda visitadas y favoritas", g.get_attribute("[data-visit]", "aria-pressed") == "true" and g.get_attribute("[data-fav]", "aria-pressed") == "true")
     g.goto(URL + "#audioguia"); g.wait_for_selector("[data-done]"); a = g.inner_text(".grande h2"); g.click("[data-done]"); ok("avanza a la siguiente parada", g.inner_text(".grande h2") != a)
+    g.goto(URL + "#parada-boqueria"); g.click("[data-modoleer]"); g.wait_for_selector(".lectura"); ok("modo lectura", g.locator(".trans").count() == 0 and g.locator(".paso").count() == 3 and "Boqueria" in g.inner_text(".grande h2"))
+    g.click("[data-play^='camino:']"); g.wait_for_timeout(500); ok("escucha el camino", "De camino" in g.inner_text(".player b") and g.locator(".paso.on").count() == 1); g.click("[data-stop]")
+    g.click("[data-modo=escuchar]"); ok("vuelve a escuchar", g.locator(".trans").count() == 1)
     g.click("#btn-ajustes"); g.click("[data-set=size][data-v='1.3']"); ok("tamaño de letra", g.evaluate("getComputedStyle(document.documentElement).fontSize") == "20.8px"); g.click("[data-cerrar]")
     ok("sin desbordes con letra muy grande", not g.evaluate("document.documentElement.scrollWidth>innerWidth"))
     # Sin conexión

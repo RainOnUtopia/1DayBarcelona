@@ -1,6 +1,6 @@
 # Barcelona, paso a paso
 
-Audioguía a pie por Barcelona: 25 paradas, de Passeig de Gràcia a la Sagrada Família. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
+Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 18 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
 
 **Abrir la audioguía:** https://rainonutopia.github.io/1DayBarcelona/ (disponible cuando GitHub Pages esté activado)
 
@@ -48,11 +48,14 @@ Después abre http://localhost:8000
 
 Las teselas de OpenStreetMap no se guardan a propósito: su política de uso prohíbe la descarga masiva. Si quisieras un callejero completo sin conexión, una alternativa legal es generar un archivo PMTiles de Barcelona con Protomaps y alojarlo junto a la aplicación. No está incluido.
 
+## Leer o escuchar
+En la pestaña «Guía» se elige entre «Escuchar» y «Leer». El texto es el mismo: alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
+
 ## La voz
 Usa la voz del propio dispositivo (Web Speech API). En «Ajustes» se cambian la voz y la velocidad. Si el móvil bloquea la pantalla, muchos navegadores cortan la lectura, así que la aplicación pide mantenerla encendida mientras suena. Se pausa por frases: al continuar, repite la frase en la que estaba.
 
 ## Cambiar el contenido
-Todo está en `data/route-data.json`. Cada parada tiene `intro`, `narration`, `history` (hechos), `interpretations`, `legends`, `doubts`, `look_for`, `practical`, `sources` y `photo`. Si una parada se queda sin `photo`, la aplicación muestra una ilustración.
+Todo está en `data/route-data.json`. Cada parada tiene `intro`, `narration`, `history` (hechos), `interpretations`, `legends`, `doubts`, `look_for`, `practical`, `sources`, `photo` y `on_the_way` (historias de camino). Las cifras y los números romanos se escriben normales: `js/voz.js` los prepara para la voz. Si una parada se queda sin `photo`, la aplicación muestra una ilustración.
 
 Después de un cambio, sube el número de `V` en `sw.js` para que los móviles reciban la versión nueva.
 

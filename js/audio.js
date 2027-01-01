@@ -2,8 +2,8 @@
 // El texto se lee frase a frase: así «pausa» funciona igual en Android, iPhone y ordenador,
 // y se evita que Chrome corte las locuciones largas.
 import { store } from './store.js';
+import { frases } from './voz.js';
 const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
-const split = t => t.match(/[^.!?…]+[.!?…]+["»”)]*\s*|[^.!?…]+$/g) || [t];
 let queue = [], i = 0, token = 0, lock = null, timer = 0;
 export const audio = {
   supported: !!synth && 'SpeechSynthesisUtterance' in window,
@@ -14,7 +14,7 @@ export const audio = {
   play(place, para = 0) {
     if (!this.supported) return this.onerror('sin-voz');
     this.place = place;
-    queue = place.narration.flatMap((t, k) => split(t).map(s => ({ para: k, text: s.trim() }))).filter(q => q.text);
+    queue = place.narration.flatMap((t, k) => frases(t).map(s => ({ para: k, text: s.trim() }))).filter(q => q.text);
     i = Math.max(0, queue.findIndex(q => q.para === para));
     this.run();
   },

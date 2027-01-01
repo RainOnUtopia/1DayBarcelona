@@ -115,17 +115,14 @@
    "lon": 2.166099,
    "coordinates_source": "OpenStreetMap vía OSRM (punto sobre la calle), 2027-01-01",
    "visit_minutes": 20,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 209,
    "tagline": "De camino entre huertos a escaparate de la burguesía",
-   "intro": "Empezamos en la avenida que unía Barcelona con la villa de Gràcia. En menos de un siglo pasó de ser un camino rural a reunir, en unas pocas manzanas, las casas más ambiciosas del Modernisme. Aquí conviene mirar hacia arriba, pero también al suelo.",
+   "intro": "Hace dos siglos esto era un camino entre huertas. Hoy es el paseo de las casas más presumidas de Barcelona. Mirad hacia arriba, pero también al suelo.",
    "narration": [
-    "Bienvenidos. Antes de caminar, buscad un sitio tranquilo en la acera y mirad a los dos lados. Estáis en una avenida de cuarenta y dos metros de ancho. Hace doscientos años, aquí no había ciudad: había huertos, casas de campo y un camino, el antiguo camino de Jesús, que llevaba de Barcelona a la villa de Gràcia.",
-    "Barcelona estaba entonces encerrada dentro de sus murallas. En mil ochocientos veintisiete se inauguró aquí un paseo ancho y llano, y la gente salía de la ciudad para respirar. Había cafés, salas de baile, atracciones y teatros de verano. Los ricos lucían caballos y carruajes. Era, en cierto modo, el parque de ocio de la época.",
-    "Todo cambió cuando, en mil ochocientos cincuenta y cuatro, empezaron a derribarse las murallas. El ingeniero Ildefons Cerdà dibujó una ciudad nueva: una cuadrícula de manzanas de algo más de ciento trece metros de lado, con las esquinas cortadas en diagonal. Esos cortes se llaman chaflanes, y servían para ver mejor en los cruces. El plan se aprobó en medio de una fuerte polémica, porque el Ayuntamiento prefería otro proyecto.",
-    "Al principio, el paseo se llenó de casas bajas con jardín. Pero entre mil novecientos y mil novecientos catorce la burguesía industrial quiso algo más: pisos, prestigio y una fachada que nadie pudiera olvidar. Y contrató a los mejores. Gaudí, Domènech i Montaner y Puig i Cadafalch trabajaron aquí, casi puerta con puerta.",
-    "Fijaos ahora en los bancos blancos con una farola de hierro que se retuerce sobre ellos. Mucha gente los atribuye a Gaudí. No son suyos: los diseñó Pere Falqués en mil novecientos seis. Lo que sí nace de Gaudí está bajo vuestros pies: unas losas hexagonales con dibujos del mar. Hacen falta varias juntas para ver el pulpo, la caracola y la estrella.",
-    "Cuando estéis listos, subid unos metros. Os esperan tres casas muy distintas en una misma manzana."
+    "Bienvenidos. Aquí no había ciudad: solo huertas y un camino hacia la villa de Gràcia. Barcelona vivía apretada dentro de sus murallas, y en 1827 se abrió este paseo para salir a respirar.",
+    "En 1854 empezaron a caer las murallas. El ingeniero Ildefons Cerdà dibujó entonces una ciudad nueva, con calles rectas y manzanas de esquinas cortadas. Los ricos corrieron a estrenarla y cada familia quiso una fachada más llamativa que la del vecino.",
+    "Dos pistas para presumir. Los bancos blancos con farola no son de Gaudí, sino de Pere Falqués. Lo que sí es de Gaudí lo estáis pisando: losetas hexagonales con un pulpo, una caracola y una estrella de mar. Para ver cada dibujo entero hay que juntar varias."
    ],
    "history": [
     {
@@ -197,7 +194,8 @@
      "url": "https://elbornculturaimemoria.barcelona.cat/wp-content/uploads/2017/03/BR_FER-MERCATS_FER-CIUTAT_CAT.pdf",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -222,17 +220,14 @@
    "lon": 2.16492,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 99,
    "tagline": "La casa que Gaudí se negó a derribar",
-   "intro": "No es un edificio nuevo, sino una reforma radical. Entre 1904 y 1906 Gaudí convirtió una casa corriente de 1877 en una fachada que parece viva: huesos, antifaces, escamas y miles de fragmentos de color que cambian con la luz.",
+   "intro": "Gaudí no la construyó desde cero: disfrazó una casa corriente de 1877. Le puso huesos, antifaces, escamas y una piel que cambia con la luz.",
    "narration": [
-    "Alejaos un poco de la fachada, mejor hasta el otro lado del paseo, y dejad que la vista suba despacio. Debajo de esta piel de colores hay una casa normal, construida en mil ochocientos setenta y siete por Emili Sala.",
-    "Josep Batlló, empresario textil, la compró a principios del siglo veinte. Se llegó a plantear derribarla, pero Gaudí propuso otra cosa: transformarla por completo sin tirarla abajo. Entre mil novecientos cuatro y mil novecientos seis cambió la fachada, redistribuyó el interior, amplió el patio de luces y añadió una cubierta que no se parecía a ninguna otra.",
-    "Empezad por abajo. En la primera planta, la piedra parece blanda, casi como arcilla, y las columnas delgadas recuerdan a huesos. Por eso la llamaron la casa de los huesos. También le pusieron otro mote, la casa de los bostezos, por esas grandes aberturas ovaladas.",
-    "Subid un poco más. Los balcones parecen antifaces, con dos huecos para los ojos. Y toda la pared central está cubierta de vidrio y cerámica. No es un color plano: cambia según la hora, el sol o la lluvia. Si volvéis por la tarde, no será la misma casa.",
-    "Arriba del todo, el tejado se curva como el lomo de un animal, con piezas de cerámica que parecen escamas. A un lado se levanta una torre con una cruz de cuatro brazos.",
-    "Aquí llega la pregunta inevitable: ¿es un dragón? Muchos ven a Sant Jordi clavando su lanza en la bestia, y los huesos serían las víctimas. Es una lectura preciosa y muy extendida. Pero es una interpretación, no una explicación demostrada de Gaudí. Otros ven un carnaval, con máscaras y confeti. Elegid la vuestra: la casa aguanta las dos."
+    "Cruzad a la otra acera para verla bien. Debajo de esos colores hay una casa normal y corriente. Su dueño, Josep Batlló, llegó a pensar en derribarla. Gaudí le propuso algo mejor: transformarla entera, entre 1904 y 1906.",
+    "Abajo, las columnas parecen huesos. En el centro, los balcones parecen antifaces. Y arriba, el tejado se curva como el lomo de un animal con escamas. Los vecinos la llamaron la casa de los huesos y también la casa de los bostezos.",
+    "¿Es un dragón vencido por Sant Jordi, con la torre como lanza? ¿O una fiesta de Carnaval, con máscaras y confeti? Gaudí no lo dejó explicado. Votad en familia: la casa aguanta las dos versiones."
    ],
    "history": [
     {
@@ -319,7 +314,8 @@
      "url": "https://www.lapedrera.com/en/work-antoni-gaudi/casa-batllo/",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -344,17 +340,14 @@
    "lon": 2.165009,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 46,
    "tagline": "Un palacio gótico para un chocolatero",
-   "intro": "Pegada a la Casa Batlló, pero de otro mundo. Josep Puig i Cadafalch la reformó entre 1898 y 1900 para Antoni Amatller, fabricante de chocolate. Mezcló gótico catalán con un remate escalonado propio de los Países Bajos.",
+   "intro": "El palacio de un chocolatero, con tejado en escalera como las casas de los Países Bajos. Fue la que encendió la competición de esta manzana.",
    "narration": [
-    "No hace falta caminar: solo girad la cabeza. Justo al lado de las curvas de Gaudí está esta fachada plana que termina en escalones, como una casa de Ámsterdam perdida en el Mediterráneo.",
-    "Su dueño, Antoni Amatller, fabricaba chocolate. También coleccionaba arte y era un fotógrafo aficionado muy serio. En mil ochocientos noventa y ocho compró un edificio sin gracia y encargó la reforma a un arquitecto joven, Josep Puig i Cadafalch. Entre las peticiones había una poco habitual: un taller de fotografía en la azotea.",
-    "Puig i Cadafalch imaginó un palacio gótico dentro de una casa urbana. La planta baja es de piedra, con puertas de arco apuntado. Por encima, la pared está cubierta de esgrafiados, esos dibujos hechos rascando una capa de yeso, muy típicos de Cataluña. Y arriba, el remate escalonado cubierto de cerámica de colores.",
-    "Ahora acercaos a las puertas con paciencia. El escultor Eusebi Arnau llenó la piedra de pequeñas historias. Junto a la entrada está Sant Jordi peleando con el dragón. Y hay alusiones al propietario: a su apellido, a su oficio, a sus aficiones. Amatller suena a almendro, ametller en catalán, así que buscad ramas de almendro.",
-    "Cuando se terminó, en mil novecientos, la Casa Batlló que veis al lado todavía no existía. Esta fue la primera gran reforma modernista de la manzana, la que encendió la competición. Seis años después, Gaudí respondió con su dragón, o con su carnaval.",
-    "La hija de Amatller, Teresa, vivió aquí hasta mil novecientos sesenta. Gracias a ella existe el instituto de historia del arte que todavía ocupa la casa. Un final generoso para una fortuna hecha de cacao."
+    "Solo hay que girar la cabeza. Antoni Amatller hacía chocolate, coleccionaba arte y era un apasionado de la fotografía. Al arquitecto Josep Puig i Cadafalch le pidió un capricho: un estudio de fotos en la azotea.",
+    "Puig i Cadafalch le dio un palacio gótico coronado por un remate escalonado. Se terminó en 1900, antes que la casa de al lado. Gaudí llegó después, así que fue él quien tuvo que contestar.",
+    "Acercaos a las puertas. El escultor Eusebi Arnau escondió allí un Sant Jordi con su dragón y varias bromas sobre el dueño. Amatller suena a almendro en catalán: buscad las ramas."
    ],
    "history": [
     {
@@ -430,7 +423,8 @@
      "url": "https://ca.wikipedia.org/wiki/Casa_Amatller",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -455,17 +449,14 @@
    "lon": 2.165528,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 599,
    "tagline": "Leones, moreras y cuatro damas modernas",
-   "intro": "En la esquina de la manzana, Lluís Domènech i Montaner reunió a más de cuarenta artistas y artesanos. El resultado ganó el premio municipal de arquitectura. Después llegó una mutilación que todavía duele: unas esculturas rotas a golpes en la acera.",
+   "intro": "De las tres casas famosas de la manzana, solo esta ganó el premio del Ayuntamiento. Años después, alguien destrozó sus esculturas a golpes.",
    "narration": [
-    "Estamos en el chaflán. Mirad cómo el templete de arriba, ligero y redondo, marca la esquina como si fuera la proa de un barco. Es un truco: las dos fachadas son desiguales, y el arquitecto colocó la tribuna y la torre en el ángulo para que no se notara.",
-    "El encargo lo hizo una mujer, Francesca Morera, en mil novecientos dos. Había heredado el edificio de su tío y quiso transformarlo. Murió en mil novecientos cuatro, antes de verlo acabado, y su hijo Albert Lleó i Morera terminó la obra y le dio nombre.",
-    "El nombre está escrito en la piedra, pero en forma de jeroglífico. Lleó significa león, y morera es el árbol de las moras. Buscad leones y flores de morera en la decoración.",
-    "Domènech i Montaner no trabajaba solo. Reunió a escultores, mosaiquistas, vidrieros, ebanistas y ceramistas: más de cuarenta personas. Ese espíritu de equipo es una de las claves del Modernisme. En mil novecientos seis el Ayuntamiento le dio el premio al mejor edificio. De las tres casas famosas de la manzana, fue la única que lo ganó.",
-    "Buscad ahora a las cuatro damas de los balcones laterales del primer piso. Llevan en las manos los inventos más modernos de su tiempo: la fotografía, la electricidad, el fonógrafo y el teléfono. Es como si hoy esculpiéramos a alguien con un móvil.",
-    "Y una historia triste. En mil novecientos cuarenta y tres, al reformar la tienda de la planta baja, las esculturas modernistas de Eusebi Arnau se destruyeron a golpes de pico en esta misma acera. El portero salvó las cabezas y, tiempo después, las vendió a Salvador Dalí, que las colocó en su museo de Figueres. Lo que hoy veis abajo es, en parte, recuperación."
+    "La encargó una mujer, Francesca Morera, en 1902. Murió antes de verla acabada y su hijo, Albert Lleó i Morera, le dio el nombre. Está escrito en la fachada como un jeroglífico: leones por Lleó y flores de morera por Morera.",
+    "Buscad a las cuatro damas del primer piso. Llevan en las manos lo último en tecnología de 1905: la fotografía, la electricidad, el fonógrafo y el teléfono. Hoy llevarían un móvil.",
+    "En 1943, al reformar la tienda de abajo, las esculturas de la entrada acabaron hechas pedazos en la acera. El portero salvó las cabezas y se las vendió a Salvador Dalí. Siguen en su museo de Figueres."
    ],
    "history": [
     {
@@ -531,6 +522,19 @@
      "url": "https://ca.wikipedia.org/wiki/Casa_Lleó_i_Morera",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La montaña rusa del paseo",
+     "where": "Entre las calles Aragó y Rosselló",
+     "text": "Aquí, entre tiendas de lujo, hubo una montaña rusa. En 1853 abrieron los Camps Elisis, un parque de atracciones con teatro, salón de baile y jardines. Desapareció hacia 1873, cuando la ciudad nueva necesitó el terreno.",
+     "source": {
+      "title": "Remembering the Camps Elisis",
+      "author": "Ajuntament de Barcelona",
+      "url": "https://barcelona.cat/infobarcelona/en/remembering-the-camps-elisis_1260567.html"
+     }
+    }
    ]
   },
   {
@@ -556,18 +560,14 @@
    "lon": 2.16166667,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 1236,
    "tagline": "Una cantera en medio de la ciudad",
-   "intro": "Fue la última casa que Gaudí construyó antes de dedicarse por completo a la Sagrada Família. Su fachada ondula como un acantilado, los balcones parecen algas y el apodo, «la cantera», empezó siendo una burla.",
+   "intro": "Los vecinos se burlaron de ella y la llamaron «la cantera». Hoy es una de las casas más queridas de la ciudad.",
    "narration": [
-    "Hemos subido unos seiscientos metros por el paseo y aquí está, ocupando toda la esquina: una masa de piedra que parece moverse. Recorredla con la mirada de un lado a otro. Cuesta encontrar una línea recta.",
-    "La encargaron Pere Milà y Roser Segimon, un matrimonio acomodado que quería vivir en la planta principal y alquilar el resto. Las obras empezaron en mil novecientos seis. Las fuentes dan fechas de final distintas, entre mil novecientos diez y mil novecientos doce, según qué se considere terminado.",
-    "A los vecinos les pareció un montón de rocas. La llamaron La Pedrera, que en catalán quiere decir la cantera. El mote era una broma cruel, pero el tiempo le dio la vuelta: hoy es el nombre que todo el mundo usa con cariño.",
-    "Mirad los balcones. El hierro está retorcido como algas o como chatarra enredada, y ninguno es igual al de al lado. Ahí se nota la mano de Josep Maria Jujol, uno de los colaboradores más creativos de Gaudí.",
-    "La fachada, aunque parezca pesadísima, no sostiene el edificio como un muro tradicional. El peso lo aguanta una estructura de pilares en el interior. Por eso las ventanas pueden ser tan grandes y la distribución de cada piso puede cambiar.",
-    "Desde la acera de enfrente podréis ver alguna de las chimeneas de la azotea, que parecen guerreros con casco. Nadie ha demostrado que Gaudí pensara en soldados; es lo que nuestros ojos ven.",
-    "Ahora toca volver a bajar por el paseo hasta Plaça de Catalunya. Son algo más de mil doscientos metros, todo recto y en ligera bajada. Aprovechad la otra acera y mirad las fachadas que no salen en las postales."
+    "Recorred la fachada con la mirada y buscad una línea recta. Cuesta. La encargaron Pere Milà y Roser Segimon, que querían vivir en la planta principal y alquilar el resto. A los barceloneses les pareció un montón de rocas, y de ahí el mote: La Pedrera.",
+    "Tiene truco. Esa piedra tan pesada no sostiene la casa: el peso lo aguantan pilares interiores. Por eso las ventanas son enormes. El hierro de los balcones, retorcido como algas, lleva la mano de Josep Maria Jujol.",
+    "Desde la acera de enfrente se ven las chimeneas. ¿Guerreros con casco? Eso vemos todos, aunque Gaudí nunca lo dijo. Ahora volvemos a bajar por el paseo hasta Plaça de Catalunya."
    ],
    "history": [
     {
@@ -637,6 +637,19 @@
      "url": "https://es.wikipedia.org/wiki/Casa_Milà",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La noche de los Beatles",
+     "where": "Cruce con la Gran Via",
+     "text": "En el hotel Avenida Palace, junto a este cruce, durmieron los Beatles en julio de 1965. Venían a dar su único concierto en Barcelona. Cerca del final de la ruta pasaremos por el sitio donde tocaron.",
+     "source": {
+      "title": "La suite dels Beatles",
+      "author": "betevé",
+      "url": "https://beteve.cat/va-passar-aqui/va-passar-aqui-la-suite-dels-beatles/"
+     }
+    }
    ]
   },
   {
@@ -662,18 +675,14 @@
    "lon": 2.170079,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 224,
    "tagline": "La bisagra entre dos ciudades",
-   "intro": "Aquí se encuentran la Barcelona de las murallas y la Barcelona del ensanche. Curiosamente, Cerdà no había previsto una gran plaza en este punto: primero la ocupó la gente, con cafés, teatros y barracas de feria, y después llegó el urbanismo.",
+   "intro": "La plaza que no estaba en el plano. La gente la ocupó con cafés, circos y barracas, y los urbanistas tuvieron que ponerse al día.",
    "narration": [
-    "Situaos en el centro de la plaza, lejos del tráfico. Hacia el mar empieza la ciudad antigua, con calles estrechas. Hacia la montaña, el Eixample, con sus calles rectas. Estáis justo en la bisagra.",
-    "Hasta mediados del siglo diecinueve, esto era una explanada fuera de las murallas, frente a una de las puertas principales. Llegaban caminos de los pueblos cercanos y se montaban mercados al aire libre.",
-    "Cuando cayeron las murallas, el plan de Ildefons Cerdà no preveía aquí una gran plaza. Él imaginaba el centro de la nueva ciudad en otro lugar, en Glòries. Pero la gente decidió antes que los planos. Se instalaron cafés, teatros, un circo y barracas de feria. Era un solar edificable, y a la vez el lugar donde todo el mundo quería estar.",
-    "Costó décadas ordenarlo. La primera urbanización empezó en mil novecientos dos. La forma actual llegó con la Exposición Internacional de mil novecientos veintinueve, entre proyectos discutidos, cambios de arquitecto y dimisiones. Alfonso Trece la inauguró en mil novecientos veintisiete, cuando las obras aún no habían terminado.",
-    "Para decorarla se convocó en mil novecientos veintisiete un concurso de escultura. Por eso, si paseáis por el borde, encontraréis un pequeño museo al aire libre. Buscad La diosa, de Josep Clarà, una figura de mujer arrodillada junto al agua, serena y pensativa. Y buscad el Pastor, de Pau Gargallo. Muchísima gente pasa al lado cada día sin verlos.",
-    "También es una plaza de celebraciones y protestas. En dos mil once acogió la acampada de los indignados.",
-    "Cuando terminéis, caminad hacia el lado del mar. Veréis el comienzo de La Rambla y, a la derecha, una fuente pequeña de hierro. Parece poca cosa, pero guarda una promesa."
+    "Estáis en la bisagra de Barcelona. Hacia el mar, la ciudad vieja y sus callejones. Hacia la montaña, el Eixample y sus calles rectas.",
+    "Cerdà quería el centro en otro sitio, en Glòries. Pero cuando cayeron las murallas la gente no esperó: montó aquí cafés, teatros y hasta un circo. Poner orden costó décadas. El rey Alfonso XIII inauguró la plaza en 1927 con las obras sin terminar.",
+    "Casi nadie se fija, pero esto es un museo al aire libre. Buscad La diosa, de Josep Clarà, arrodillada junto al agua, y el Pastor, de Pau Gargallo."
    ],
    "history": [
     {
@@ -744,6 +753,21 @@
      "url": "https://en.wikipedia.org/wiki/Sculptures_in_Plaça_de_Catalunya",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "El atraco de las 37 horas",
+     "where": "Plaça de Catalunya, 23, esquina con La Rambla",
+     "text": "Este edificio, hoy una tienda de ropa, era el Banco Central. El 23 de mayo de 1981, unos atracadores se encerraron dentro con más de 200 rehenes. España, tres meses después del golpe de Estado del 23-F, contuvo la respiración durante 37 horas.",
+     "source": {
+      "title": "La Barcelona de los años 80 en 5 vídeos",
+      "author": "Time Out Barcelona",
+      "url": "https://www.timeout.es/barcelona/es/blog/la-barcelona-de-los-anyos-80-en-5-videos-082916"
+     },
+     "lat": 41.38561,
+     "lon": 2.17038
+    }
    ]
   },
   {
@@ -769,18 +793,14 @@
    "lon": 2.17014,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 637,
    "tagline": "Un sorbo que promete el regreso",
-   "intro": "Cuatro grifos, un escudo y una farola. Esta fuente de hierro de finales del siglo XIX es punto de encuentro, lugar de celebración del Barça y protagonista de la promesa más querida de La Rambla.",
+   "intro": "Una fuente pequeña con una gran promesa: quien bebe de ella vuelve a Barcelona. También es donde se celebran los títulos del Barça.",
    "narration": [
-    "Acercaos a la fuente. Es de hierro colado, con cuatro grifos y una farola de cuatro luces encima. Si os fijáis en la parte baja, encontraréis un detalle encantador: una pequeña pila pensada para los perros.",
-    "El nombre es mucho más viejo que la fuente. En el siglo dieciséis había por aquí otra, donde el agua caía por unas canaletas a un abrevadero. Esa agua venía de las minas de Collserola, entraba en la ciudad por el Portal de l'Àngel y corría por un canal de cerámica sobre la muralla.",
-    "En mil ochocientos cuarenta y tres se derribó el edificio donde estaba, y la fuente pasó a La Rambla. La que veis hoy es de finales de siglo, un modelo del arquitecto municipal Pere Falqués. Sí, el mismo de los bancos con farola del Passeig de Gràcia.",
-    "Ahora, el fútbol. Si el Barça gana un título, la gente viene aquí. ¿Por qué precisamente a una fuente? La explicación está en la pared de enfrente, y en un mundo sin móviles. En los años treinta estaba aquí la redacción de un periódico llamado La Rambla. Cuando acababan los partidos, apuntaba los resultados en una pizarra. Los aficionados venían a enterarse y, si había victoria, la celebraban en el sitio.",
-    "El periódico desapareció. La costumbre se quedó.",
-    "Y llegamos a la promesa. Dice la tradición que quien bebe de Canaletes vuelve a Barcelona. Hay versiones más atrevidas: que el agua embruja y ya no te deja marchar. Es una leyenda, por supuesto. Pero si queréis beber, hacedlo con una sonrisa y dejad sitio al siguiente.",
-    "Desde aquí, seguid La Rambla en dirección al mar, siempre por el paseo central."
+    "Tiene cuatro grifos, una farola y, abajo del todo, una pila para los perros. El nombre es mucho más viejo que la fuente: viene de unas canaletas que ya traían agua aquí en el siglo XVI.",
+    "¿Por qué se celebran aquí las victorias del Barça? Porque no había móviles. En los años treinta, el periódico La Rambla tenía enfrente su redacción y escribía los resultados en una pizarra. La gente venía a mirar y, si tocaba, a cantar. El periódico cerró; la costumbre, no.",
+    "Dicen que quien bebe de Canaletes vuelve. Otros cuentan que el agua embruja y ya no te deja marchar. Si bebéis, que sea bajo vuestra responsabilidad."
    ],
    "history": [
     {
@@ -822,7 +842,8 @@
    ],
    "interpretations": [],
    "legends": [
-    "«Quien bebe de Canaletes, vuelve a Barcelona.» Otra versión dice que el agua embruja a quien la prueba y le impide marcharse. Es tradición popular, recogida por muchos cronistas."
+    "«Quien bebe de Canaletes, vuelve a Barcelona.» Otra versión dice que el agua embruja a quien la prueba y le impide marcharse. Es tradición popular, recogida por muchos cronistas.",
+    "En el siglo XIX corría la voz de que un fantasma con capa negra se aparecía junto a la fuente y asustaba a las muchachas que venían por agua. Los vecinos montaron guardia, y el fantasma no volvió."
    ],
    "doubts": [
     "La fecha de la fuente aparece como 1889 o 1892 según la fuente: la primera corresponde al diseño del modelo y la segunda a la instalación."
@@ -851,6 +872,27 @@
      "author": "OldBCN",
      "url": "https://oldbcn.com/en/tourism/landmarks/canaletes-fountain",
      "accessed": "2027-01-01"
+    },
+    {
+     "title": "Myths and Legends of Barcelona",
+     "author": "Barcelona Lowdown",
+     "url": "https://barcelonalowdown.com/?p=12335",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La virreina plantada",
+     "where": "La Rambla, 99",
+     "text": "El Palau de la Virreina debe su nombre a Maria Fiveller. Su prometido la dejó plantada, y el tío de él, antiguo virrey del Perú y mucho mayor, pidió su mano sin consultarla. Él murió pronto. Ella siguió viviendo aquí, y el palacio tomó su nombre.",
+     "source": {
+      "title": "La trista vida de la virreina",
+      "author": "betevé",
+      "url": "https://beteve.cat/va-passar-aqui/virreina-trista-vida/"
+     },
+     "lat": 41.38236,
+     "lon": 2.17159
     }
    ]
   },
@@ -889,19 +931,14 @@
    "lon": 2.17361111,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 109,
    "tagline": "Dos incendios, una bomba y una ópera pendiente",
-   "intro": "La fachada es discreta y engaña. Detrás hay una de las grandes salas de ópera de Europa, que ha renacido dos veces de sus cenizas y que vivió uno de los atentados más graves de la Barcelona del siglo XIX.",
+   "intro": "Detrás de esta fachada tan discreta hay un teatro de ópera que ha ardido dos veces, sobrevivió a una bomba y carga con fama de maldito.",
    "narration": [
-    "Deteneos en el paseo, frente a la fachada. Parece modesta, ¿verdad? Detrás hay un teatro enorme, que durante un siglo fue el de mayor aforo de Europa.",
-    "Se inauguró el cuatro de abril de mil ochocientos cuarenta y siete. No lo pagó un rey, como en otras ciudades, sino una sociedad de particulares que vendía palcos y butacas en propiedad. Tener sitio en el Liceu era una manera de decir quién eras.",
-    "En mil ochocientos sesenta y uno ardió. Lo reconstruyeron en un año.",
-    "Y el siete de noviembre de mil ochocientos noventa y tres llegó la noche más oscura. Se inauguraba la temporada con Guillermo Tell, de Rossini. Durante el segundo acto, el anarquista Santiago Salvador lanzó dos bombas al patio de butacas. Solo estalló una. Murieron veinte personas.",
-    "Para entenderlo hay que mirar fuera del teatro. Barcelona era una ciudad de fábricas, con jornadas durísimas y una enorme distancia entre ricos y pobres. Poco antes habían ejecutado a otro anarquista, Paulí Pallàs, y Salvador quiso vengarlo. Nada de eso justifica la matanza, pero explica por qué eligió precisamente este edificio: el símbolo de la burguesía.",
-    "Un siglo después, el treinta y uno de enero de mil novecientos noventa y cuatro, unas soldaduras en el escenario provocaron otro incendio. La sala quedó destruida. La ciudad decidió levantarla de nuevo, con el mismo aspecto pero con técnica moderna.",
-    "Reabrió el siete de octubre de mil novecientos noventa y nueve con Turandot, de Puccini, justo la ópera que tocaba en la temporada del incendio. Como si alguien hubiera dicho: por dónde íbamos.",
-    "Ahora retroceded unos pasos hacia el centro del paseo. La siguiente parada está en el suelo."
+    "Se inauguró en 1847 y no lo pagó ningún rey, sino los propios vecinos ricos, que compraban su palco. Tener sitio en el Liceu decía quién eras. En 1861 ardió y lo levantaron de nuevo en un año.",
+    "La peor noche fue la del 7 de noviembre de 1893. En plena ópera, el anarquista Santiago Salvador lanzó dos bombas al patio de butacas. Solo estalló una. Murieron veinte personas.",
+    "En 1994 unas soldaduras provocaron otro incendio y la sala quedó destruida. Reabrió en 1999 con Turandot, la ópera que estaba programada cuando ardió. Como quien dice: ¿por dónde íbamos?"
    ],
    "history": [
     {
@@ -945,7 +982,8 @@
     "El atentado suele leerse como un ataque al símbolo de la burguesía industrial en un momento de fuerte conflicto social."
    ],
    "legends": [
-    "A raíz de tantas desgracias se habla de una «maldición del Liceu». Es un relato popular sin base documental."
+    "A raíz de tantas desgracias se habla de una «maldición del Liceu». Es un relato popular sin base documental.",
+    "La «maldición del Liceu»: aquí hubo un convento, quemado en 1835. Se dice que quienes quedaron enterrados debajo no perdonan que les pusieran un teatro encima. No tiene base documental."
    ],
    "doubts": [
     "El número de víctimas de 1893 varía según la obra: la Gran Enciclopèdia Catalana da veinte muertos; otras elevan la cifra contando fallecidos posteriores."
@@ -974,8 +1012,15 @@
      "author": "Wikipedia en inglés",
      "url": "https://en.wikipedia.org/wiki/Liceu",
      "accessed": "2027-01-01"
+    },
+    {
+     "title": "Myths and Legends of Barcelona",
+     "author": "Barcelona Lowdown",
+     "url": "https://barcelonalowdown.com/?p=12335",
+     "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -1000,18 +1045,14 @@
    "lon": 2.17328333,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 240,
    "tagline": "Una obra de arte hecha para pisarla",
-   "intro": "Miles de personas caminan cada día sobre un Joan Miró sin darse cuenta. El artista lo quiso así: un saludo a quienes llegaban a la ciudad desde el mar, sin vallas ni vitrinas, gastándose con los pasos.",
+   "intro": "Miles de personas pisan cada día un Joan Miró sin saberlo. A él le encantaba la idea.",
    "narration": [
-    "Mirad al suelo. Ese gran círculo de colores es una obra de Joan Miró. Y podéis pisarla. De hecho, debéis: el artista quería que cumpliera la misión de cualquier pavimento.",
-    "La idea nació en mil novecientos sesenta y ocho. El Ayuntamiento le pidió un mural para el aeropuerto, y Miró se entusiasmó tanto que propuso tres obras para dar la bienvenida a los visitantes: una para quien llega por aire, otra para quien llega por tierra y esta, para quien llega por mar y sube La Rambla desde el puerto.",
-    "La del aeropuerto existe. La de tierra, una escultura gigantesca, no llegó a hacerse como estaba prevista. Y esta se colocó a finales de mil novecientos setenta y seis, con el ceramista Joan Gardy Artigas al frente de la ejecución.",
-    "Se cuenta una anécdota muy buena. Miró estaba mirando a la gente pasar cuando un albañil se paró y le dijo que las losas estaban mal puestas. Y él respondió que no se imaginaba lo que le había costado convencer a los operarios para que las colocaran de forma irregular.",
-    "Buscad la pieza firmada, cerca del borde. Es un pequeño juego para quien tenga paciencia.",
-    "Ahora levantad la vista. En la esquina hay una casa con sombrillas, abanicos y un dragón de metal que sujeta un farol. Es la Casa Bruno Cuadros, o casa de los paraguas. Era una tienda de paraguas, y el arquitecto Josep Vilaseca la redecoró entre mil ochocientos ochenta y tres y mil ochocientos ochenta y cinco, cuando Europa estaba fascinada por Japón. Apuntad su nombre: más tarde veremos su obra más famosa, el Arc de Triomf.",
-    "Este lugar también guarda un recuerdo doloroso. Aquí se detuvo la furgoneta del atentado del diecisiete de agosto de dos mil diecisiete. Si veis flores, ya sabéis por qué. Guardad un momento de silencio y seguimos."
+    "Mirad al suelo. Este círculo de colores es de Joan Miró, y pisarlo está permitido. Es su saludo a quienes llegaban en barco y subían por La Rambla. Para los que llegan en avión hizo un mural en el aeropuerto.",
+    "Se cuenta que un albañil se paró aquí y le dijo que las losas estaban mal puestas. Miró le contestó que no sabía lo que le había costado convencer a los obreros para que las pusieran así. Una de las piezas lleva su firma: a ver quién la encuentra.",
+    "Arriba, en la esquina, un dragón sujeta un farol entre paraguas y abanicos. Era una tienda de paraguas. Este lugar también guarda un recuerdo triste: aquí terminó el atentado del 17 de agosto de 2017."
    ],
    "history": [
     {
@@ -1087,6 +1128,21 @@
      "url": "https://ca.wikipedia.org/wiki/Casa_Bruno_Cuadros",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La tienda de macarrones",
+     "where": "La Rambla, 83",
+     "text": "La pastelería con mosaicos y vidrieras nació como tienda de pasta. En 1902 su dueño, Jaume Figueras, encargó la decoración a un pintor de escenarios de teatro. Se nota: parece un decorado para vender fideos.",
+     "source": {
+      "title": "Antiga Casa Figueras",
+      "author": "Ruta del Modernisme de Barcelona",
+      "url": "https://rutadelmodernisme.com/?p=885"
+     },
+     "lat": 41.38153,
+     "lon": 2.17267
+    }
    ]
   },
   {
@@ -1112,19 +1168,14 @@
    "lon": 2.171549,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 620,
    "tagline": "Ocho siglos de puestos y un convento quemado",
-   "intro": "Antes que edificio fue costumbre: ya se vendía carne aquí en el siglo XIII, a las puertas de la muralla. El mercado actual ocupa el solar de un convento incendiado en 1835 y estrenó su cubierta metálica en 1914.",
+   "intro": "Ya se vendía carne aquí hace 800 años, a las puertas de la muralla. El mercado ocupa el solar de un convento que ardió.",
    "narration": [
-    "Estáis ante el mercado más famoso de la ciudad. Su nombre oficial es Mercat de Sant Josep, pero nadie lo llama así. Mirad el arco de la entrada, con sus cristales de colores y el escudo colgado en el centro.",
-    "La historia empieza mucho antes que ese arco. Los primeros documentos sobre vendedores en esta zona son de mil doscientos diecisiete. Campesinos y carniceros montaban sus mesas fuera de la muralla, delante de una puerta. Fuera había espacio, y por esa puerta pasaba todo el mundo.",
-    "Durante siglos fue un mercado de quita y pon en medio de La Rambla. Aquí, donde están los puestos, había un convento de carmelitas descalzos dedicado a San José.",
-    "En el verano de mil ochocientos treinta y cinco la ciudad estalló y ardieron varios conventos. Este fue uno de ellos. Un año después, los puestos se trasladaron al solar. Y el diecinueve de marzo de mil ochocientos cuarenta, día de San José, se colocó la primera piedra del mercado. Dicen las crónicas que pusieron monedas de oro sobre ella, para atraer la riqueza.",
-    "Se había pensado como una plaza elegante con columnas. Algunas siguen ahí, medio escondidas entre los puestos, de estilo jónico. Si entráis, jugad a encontrarlas.",
-    "La cubierta metálica es muy posterior, de mil novecientos catorce. Cinco naves de hierro sin paredes, para que corra el aire.",
-    "Un consejo: los puestos de la entrada viven sobre todo del turismo. Los del fondo y los laterales conservan más vida de barrio. Entrad con calma, no toquéis el género y pedid permiso antes de hacer fotos a las personas.",
-    "Al salir, cruzad La Rambla. Vamos a entrar en la ciudad más antigua."
+    "Hay vendedores documentados en esta zona desde 1217. Se ponían fuera de la muralla, junto a una puerta por la que pasaba todo el mundo. Buen ojo para el negocio.",
+    "Donde ahora están los puestos había un convento de San José, incendiado en las revueltas de 1835. Por eso el nombre oficial es Mercat de Sant Josep. Dicen las crónicas que, al poner la primera piedra, dejaron encima monedas de oro para atraer la riqueza.",
+    "Si entráis, jugad a buscar las viejas columnas de la plaza, medio escondidas entre la fruta. Y caminad hasta el fondo: cuanto más lejos de La Rambla, más mercado de barrio."
    ],
    "history": [
     {
@@ -1198,6 +1249,45 @@
      "url": "https://www.ub.edu/sl/bil/itineraris/itinerari03.htm",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "leyenda",
+     "title": "El gigante y el pino",
+     "where": "Plaça del Pi",
+     "text": "Un gigante cojo volvía del bosque cargado de leña, y los guardias de la muralla quisieron cobrarle impuestos. Se enfadó tanto que arrancó un pino y lo lanzó por encima del muro. El árbol cayó aquí y echó raíces. Dicen que por eso siempre se ha plantado un pino en la plaza.",
+     "source": {
+      "title": "Gothic Legends",
+      "author": "Barcelona Metropolitan",
+      "url": "https://barcelona-metropolitan.com/features/history/gothic-legends"
+     },
+     "lat": 41.38243,
+     "lon": 2.173665
+    },
+    {
+     "kind": "leyenda",
+     "title": "El diablo y el escalón cien",
+     "where": "Campanario de Santa Maria del Pi",
+     "text": "El maestro de obras no lograba acabar el campanario, y el diablo le ofreció ayuda. A cambio se llevaría su alma cuando pusiera el escalón número cien. El maestro aceptó, construyó noventa y nueve y se paró. Murió de viejo, y otros terminaron la torre.",
+     "source": {
+      "title": "Gothic Legends",
+      "author": "Barcelona Metropolitan",
+      "url": "https://barcelona-metropolitan.com/features/history/gothic-legends"
+     }
+    },
+    {
+     "kind": "leyenda",
+     "title": "La cuesta de Santa Eulàlia",
+     "where": "Baixada de Santa Eulàlia",
+     "text": "Según la leyenda, a Eulàlia la metieron en un barril lleno de cristales y la echaron a rodar por esta cuesta trece veces, una por cada año de su edad. Buscad su imagen en una hornacina. Los historiadores dudan de que la santa existiera.",
+     "source": {
+      "title": "Les tretze tortures de Santa Eulàlia",
+      "author": "betevé",
+      "url": "https://beteve.cat/va-passar-aqui/santa-eulalia-antiga-patrona-barcelona/"
+     },
+     "lat": 41.38325,
+     "lon": 2.17535
+    }
    ]
   },
   {
@@ -1235,18 +1325,14 @@
    "lon": 2.1764,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 25,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 136,
    "tagline": "Gótica por dentro, decimonónica por fuera",
-   "intro": "La nave se empezó en 1298, pero la fachada que todos fotografían tiene poco más de un siglo. Dentro hay un claustro con trece ocas, un coro donde se reunieron reyes y una colección de gárgolas con elefante incluido.",
+   "intro": "La fachada parece medieval y tiene poco más de un siglo. Lo viejo de verdad está dentro, junto a trece ocas con mucho carácter.",
    "narration": [
-    "Mirad la fachada con sus agujas y sus santos. Parece la parte más medieval del edificio y es la más nueva. La catedral se empezó en mil doscientos noventa y ocho, pero durante más de cuatrocientos años la entrada principal fue una pared casi desnuda.",
-    "El dibujo existía: lo trazó un maestro francés, conocido como Carlí, en mil cuatrocientos ocho. Nadie lo construyó hasta que, en el siglo diecinueve, el banquero Manuel Girona decidió pagarlo. Las obras empezaron en mil ochocientos ochenta y siete. El cimborrio, la gran aguja central, no se terminó hasta los primeros años del siglo veinte.",
-    "Si entráis, buscad el coro, en medio de la nave. En mil quinientos diecinueve, el emperador Carlos Quinto reunió aquí a la orden del Toisón de Oro. Los escudos de los caballeros siguen pintados en los respaldos.",
-    "Debajo del altar mayor está la cripta de Santa Eulàlia, la joven mártir que da nombre a la catedral. Según la tradición tenía trece años. Por eso en el claustro viven trece ocas blancas, ruidosas y muy conscientes de su importancia.",
-    "Salid por el lado de la calle dels Comtes y mirad hacia arriba. Las gárgolas son desagües: escupen lejos el agua de lluvia para que no estropee la piedra. Las más antiguas están junto a la puerta de Sant Iu. Hay un unicornio, un caballero armado y un elefante que lleva un castillo en la espalda. La trompa es una reparación, por eso tiene otro color.",
-    "Una última historia. En la torre del reloj hubo una campana llamada Honorata, que llamaba a la población a defenderse durante el asedio de mil setecientos catorce. Tras la derrota, las autoridades borbónicas la destruyeron. La Honorata que hoy da los cuartos es otra, que heredó el nombre.",
-    "Recordad que es un lugar de culto: voz baja y hombros cubiertos."
+    "La iglesia se empezó en 1298, pero la entrada fue una pared casi desnuda durante siglos. El dibujo de la fachada esperó desde 1408 hasta que un banquero, Manuel Girona, pagó las obras a finales del siglo XIX.",
+    "En el claustro viven trece ocas blancas. Recuerdan los trece años de Santa Eulàlia, la joven mártir enterrada en la cripta. Por Corpus hay otro espectáculo: un huevo vacío que baila sobre el chorro de la fuente sin caerse.",
+    "Fuera, en el lado de la calle dels Comtes, buscad las gárgolas: hay un unicornio y un elefante con un castillo en la espalda. La trompa es un recambio, por eso tiene otro color."
    ],
    "history": [
     {
@@ -1278,8 +1364,7 @@
     "El elefante lleva un castillo en la espalda y su trompa es un añadido posterior.",
     "Por Corpus se celebra «l'ou com balla»: un huevo vacío baila sobre el chorro de la fuente del claustro. El primer documento seguro es de 1636.",
     "El huevo se sostiene por la forma en que el agua se pega a su superficie curva, el llamado efecto Coandă.",
-    "En las misericordias del coro abundan las escenas de juegos, danza y música, más que las religiosas.",
-    "El claustro tiene gárgolas del siglo XV con los símbolos de los cuatro evangelistas en las esquinas."
+    "En las misericordias del coro abundan las escenas de juegos, danza y música, más que las religiosas."
    ],
    "look_for": [
     {
@@ -1304,7 +1389,8 @@
    ],
    "legends": [
     "Las trece ocas recuerdan, según la tradición, los trece años de Santa Eulàlia al morir mártir. La vida de la santa se conoce sobre todo por relatos devotos.",
-    "Se cuenta que el Cristo de Lepanto, en una capilla interior, se dobló para esquivar una bala de cañón en la batalla de 1571."
+    "Se cuenta que el Cristo de Lepanto, en una capilla interior, se dobló para esquivar una bala de cañón en la batalla de 1571.",
+    "Cuentan que las gárgolas eran brujas. Escupían al paso de la procesión de Corpus, hasta que un castigo divino las convirtió en piedra. Por eso siguen escupiendo cada vez que llueve."
    ],
    "doubts": [
     "El número de gárgolas no está cerrado: una fuente habla de 160 y otra de más de 200. Por eso no damos una cifra exacta.",
@@ -1334,8 +1420,15 @@
      "author": "University of Notre Dame",
      "url": "https://curate.nd.edu/show/t148ff3991p",
      "accessed": "2027-01-01"
+    },
+    {
+     "title": "Myths and Legends of Barcelona",
+     "author": "Barcelona Lowdown",
+     "url": "https://barcelonalowdown.com/?p=12335",
+     "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -1372,19 +1465,14 @@
    "lon": 2.175575,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 137,
    "tagline": "Un buzón que se ríe de la justicia",
-   "intro": "La antigua casa del arcediano se apoya sobre la muralla romana y hoy guarda el archivo histórico de la ciudad. En la puerta, un buzón de mármol con golondrinas, hiedra y una tortuga lanza una de las mejores ironías de Barcelona.",
+   "intro": "El buzón más irónico de Barcelona está en esta puerta: golondrinas, hiedra y una tortuga para explicar cómo funciona la justicia.",
    "narration": [
-    "Acercaos a la puerta y buscad, a un lado, un buzón de mármol. Es pequeño, pero merece un buen rato.",
-    "Este edificio fue la casa del arcediano, el ardiaca, uno de los cargos más importantes de la catedral. Se levantó hacia el siglo doce aprovechando la muralla romana. Es decir, debajo de la Edad Media hay un trozo de Roma.",
-    "En mil ochocientos noventa y cinco se instaló aquí el Colegio de Abogados. Encargaron las reformas a Lluís Domènech i Montaner, el arquitecto de la Casa Lleó i Morera. Y él, con la ayuda del escultor Alfons Juyol, les dejó este regalo envenenado.",
-    "Contad las golondrinas: son cinco, en pleno vuelo. Representan la rapidez que debería tener la justicia. Ahora mirad las hojas de hiedra: son siete, y se enredan como los trámites. Y abajo, sin ninguna prisa, avanza una tortuga. Así va la justicia de verdad.",
-    "Imaginad la cara de los abogados. Se cuenta que no les hizo ninguna gracia, pero el buzón se quedó.",
-    "Veréis la tortuga brillante, pulida por miles de manos. Una costumbre moderna dice que tocarla trae suerte, o que protege de la maldición de la calavera que veremos en el puente del Bisbe. Es una leyenda reciente, inventada seguramente para los paseos. Si la tocáis, que sea con cuidado: es una obra de arte.",
-    "Entrad en el patio si está abierto. Hay una fuente, una palmera muy alta plantada en mil ochocientos setenta y tres, y un silencio que no parece del centro. Por Corpus, el huevo también baila aquí.",
-    "El Ayuntamiento compró la casa hacia mil novecientos veinte y desde entonces es la sede del Archivo Histórico de la Ciudad. Aquí se guarda la memoria de las calles que estáis pisando."
+    "Buscad el buzón de mármol junto a la entrada. En 1895 se instaló aquí el Colegio de Abogados, y el arquitecto Domènech i Montaner les dejó este regalo.",
+    "Las cinco golondrinas son la justicia como debería ser: rápida. Las hojas de hiedra son los trámites que la enredan. Y la tortuga es la velocidad real. Se cuenta que a los abogados no les hizo ninguna gracia.",
+    "La tortuga brilla de tantas caricias: dicen que tocarla da suerte. Si el patio está abierto, entrad un momento. Hay una fuente, una palmera de 1873 y, sosteniendo la casa, la muralla romana."
    ],
    "history": [
     {
@@ -1472,7 +1560,8 @@
      "url": "https://ca.wikipedia.org/wiki/Casa_de_l'Ardiaca",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -1497,18 +1586,14 @@
    "lon": 2.176554,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 191,
    "tagline": "El puente medieval que nació en 1928",
-   "intro": "Es la postal más gótica del Gótico y tiene menos años que muchas abuelas. Lo diseñó Joan Rubió i Bellver, discípulo de Gaudí, para unir dos edificios oficiales. Debajo, casi escondida, hay una calavera con una daga.",
+   "intro": "La postal más gótica del barrio es de 1928. Y debajo esconde una calavera que nadie sabe explicar.",
    "narration": [
-    "Pocas calles de Barcelona se fotografían tanto como esta. Un puente de piedra calada cruza por encima de vuestras cabezas, como un encaje. Es fácil imaginar a un caballero pasando por debajo. Pero ningún caballero medieval lo vio.",
-    "El puente es de mil novecientos veintiocho. Lo diseñó Joan Rubió i Bellver, que había trabajado con Gaudí, para conectar el Palau de la Generalitat, a un lado, con las Cases dels Canonges, al otro.",
-    "Eran años de preparativos para la Exposición Internacional de mil novecientos veintinueve, y la ciudad quería enseñar un centro histórico impresionante. Se movieron edificios, se restauraron fachadas y se añadieron ventanas góticas donde no las había. Rubió i Bellver tenía un plan mucho más ambicioso para dar al barrio un aspecto más gótico. Se lo rechazaron. Solo se construyó este puente.",
-    "Eso no lo convierte en una mentira. Muchas piedras del barrio son auténticas, y otras son una manera de imaginar el pasado. Lo interesante es aprender a distinguirlas.",
-    "Ahora colocaos justo debajo del puente y mirad hacia arriba. En el centro hay una calavera atravesada por una daga. ¿Qué significa? No se sabe con certeza. El arquitecto no dejó una explicación conocida.",
-    "Y donde falta una explicación, crecen las leyendas. Una dice que, si alguien saca la daga, Barcelona se hundirá. Otra, que mirar la calavera trae mala suerte. Hay quien cuenta que era la venganza de Rubió por su proyecto rechazado. Y otros aseguran que, si pasas por debajo pidiendo un deseo, se cumple.",
-    "Como veis, las versiones se contradicen. Así que podéis elegir la que más os convenga. Y si alguien se ha quedado intranquilo, siempre puede volver a tocar la tortuga."
+    "Ningún caballero pasó bajo este puente. Lo diseñó Joan Rubió i Bellver, discípulo de Gaudí, cuando la ciudad se arreglaba para la Exposición de 1929. Tenía un plan enorme para volver más gótico todo el barrio. Se lo rechazaron y solo se hizo esto.",
+    "Poneos justo debajo y mirad hacia arriba: hay una calavera atravesada por una daga. El arquitecto no dejó explicación, y las leyendas han hecho el resto.",
+    "Si alguien saca la daga, Barcelona se hunde. Si miras la calavera, mala suerte. Si pasas de espaldas, mirándola, y pides un deseo, se cumple. Se contradicen, así que elegid la que más os convenga."
    ],
    "history": [
     {
@@ -1576,6 +1661,19 @@
      "url": "https://ca.wikipedia.org/wiki/Carrer_del_Bisbe",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "misterio",
+     "title": "Los arañazos de la catedral",
+     "where": "Lateral de la catedral, junto a la puerta de Sant Iu",
+     "text": "Fijaos en los surcos verticales de la piedra. Se dice que aquí afilaban sus espadas los soldados, o su hacha el verdugo. Lo malo es que esta piedra desafila. Quizá sean de los canteros que retocaban sus herramientas. Nadie lo sabe seguro.",
+     "source": {
+      "title": "El misteri dels «esmoladors» de la Catedral",
+      "author": "Nació Digital",
+      "url": "https://naciodigital.cat/societat/el-misteri-dels-esmoladors-de-la-catedral.html"
+     }
+    }
    ]
   },
   {
@@ -1601,18 +1699,14 @@
    "lon": 2.17744,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 108,
    "tagline": "El salón de los reyes y la ciudad de abajo",
-   "intro": "Una plaza casi cerrada, con una escalinata en la esquina y siglos de poder alrededor. Aquí vivieron los condes de Barcelona y los reyes de la Corona de Aragón. Bajo el suelo sigue la ciudad romana.",
+   "intro": "Reyes, inquisidores y hasta un verdugo han tenido casa en esta plaza. Debajo sigue intacta una ciudad romana.",
    "narration": [
-    "Entrad en la plaza y quedaos un momento en silencio. Está casi cerrada por los cuatro lados, y la voz suena distinta. Por eso se hacen conciertos aquí.",
-    "Esto fue, durante siglos, el centro del poder. El conjunto de la derecha y del fondo es el Palau Reial Major, residencia de los condes de Barcelona y de los reyes de la Corona de Aragón.",
-    "La gran sala se llama Saló del Tinell. La mandó construir Pere el Cerimoniós, y el maestro Guillem Carbonell la terminó en mil trescientos setenta. Seis arcos enormes sostienen un techo de madera sin una sola columna en medio. El nombre viene de un mueble, el tinell, una especie de aparador escalonado donde se exhibía la vajilla en los banquetes.",
-    "Habréis oído que los Reyes Católicos recibieron aquí a Cristóbal Colón al volver de su primer viaje, en mil cuatrocientos noventa y tres, y que subió por esta escalinata. La corte estaba en Barcelona y Colón vino. Pero el lugar exacto de la recepción no es seguro, así que tomadlo como tradición.",
-    "Después el palacio cambió de vida muchas veces. Hubo tribunales, estuvo la Inquisición, y en el siglo dieciocho unas monjas convirtieron el salón en iglesia. El Tinell quedó tapado y casi olvidado hasta que, en mil novecientos treinta y siete, se retiraron las paredes añadidas y volvió a aparecer.",
-    "Y ahora, lo mejor está debajo. En mil novecientos treinta y uno, al preparar los cimientos de la Casa Padellàs, salieron restos romanos. Hoy el museo de historia conserva bajo la plaza miles de metros de Barcino: calles, una tintorería, talleres y una bodega de vino.",
-    "Si hoy no tenéis tiempo de entrar, apuntadlo. Es una de las mejores visitas de la ciudad."
+    "Hablad un momento y escuchad cómo suena: la plaza está casi cerrada. Al fondo queda el palacio de los condes de Barcelona y los reyes de Aragón. Su gran sala, el Saló del Tinell, tiene seis arcos enormes y ni una columna en medio.",
+    "Muchas guías cuentan que los Reyes Católicos recibieron a Colón en esta escalinata, en 1493. La corte estaba en la ciudad, pero el lugar exacto no es seguro.",
+    "Entre la capilla y el museo hay un hueco estrechísimo con una puerta y una ventana. Dice la tradición que era la casa del verdugo. Nadie lo quería de vecino, así que, cuentan, lo metieron en la muralla: ni dentro ni fuera de la ciudad."
    ],
    "history": [
     {
@@ -1662,7 +1756,8 @@
    ],
    "interpretations": [],
    "legends": [
-    "La escena de Colón subiendo la escalinata para ver a los reyes se repite en muchas guías, pero no hay certeza de que la recepción fuera aquí."
+    "La escena de Colón subiendo la escalinata para ver a los reyes se repite en muchas guías, pero no hay certeza de que la recepción fuera aquí.",
+    "La casa del verdugo: un hueco mínimo entre la capilla de Santa Àgata y la Casa Padellàs. La tradición la da por su vivienda."
    ],
    "doubts": [
     "Parte del aspecto «medieval» es fruto de la restauración de Adolf Florensa en los años cuarenta, que añadió ventanales."
@@ -1691,8 +1786,15 @@
      "author": "MUHBA, Ajuntament de Barcelona",
      "url": "https://www.barcelona.cat/museuhistoria/es/patrimonios/los-espacios-del-museo",
      "accessed": "2027-01-01"
+    },
+    {
+     "title": "El veí més incòmode de la ciutat",
+     "author": "betevé",
+     "url": "https://beteve.cat/va-passar-aqui/va-passar-aqui-el-vei-mes-incomode-de-la-ciutat/",
+     "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -1717,19 +1819,14 @@
    "lon": 2.17719,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 231,
    "tagline": "Cuatro columnas de Roma en un patio",
-   "intro": "Detrás de una puerta corriente, en el punto más alto de la ciudad antigua, siguen en pie cuatro columnas de nueve metros. Pertenecían al gran templo del foro de Barcino, levantado hace unos dos mil años.",
+   "intro": "Cuatro columnas romanas de nueve metros, escondidas en un patio. Durante siglos hubo quien las tuvo dentro de casa.",
    "narration": [
-    "Buscad el número diez de la calle del Paradís. Antes de entrar, mirad al suelo, junto a la puerta. Hay una rueda de molino incrustada. Señala la cima del monte Tàber. Sí, estáis en lo alto de una montaña: mide unos dieciséis metros.",
-    "Puede dar risa, pero para los romanos era el sitio perfecto. A finales del siglo primero antes de Cristo fundaron aquí una colonia pequeña, Barcino, y en lo más alto pusieron el foro y su edificio más importante: este templo.",
-    "Entrad en el patio. Ahí están. Cuatro columnas de piedra, de unos nueve metros, con surcos verticales y capiteles de hojas de acanto, del tipo que llamamos corintio. El templo entero tenía seis columnas en la fachada y once en los lados, y se elevaba sobre una plataforma de tres metros. Se veía desde fuera de la ciudad.",
-    "Estaba dedicado al culto del emperador Augusto. Era religión y también propaganda: recordaba a todo el mundo quién mandaba.",
-    "¿Cómo han sobrevivido? Porque quedaron atrapadas. En la Edad Media se construyeron casas alrededor y las columnas se usaron como parte de las paredes. Durante siglos, alguien tuvo una columna romana en casa.",
-    "A finales del siglo diecinueve, el Centre Excursionista de Catalunya instaló aquí su sede y salieron a la luz tres columnas juntas. La cuarta había estado expuesta en la Plaça del Rei y más tarde se reunió con sus compañeras. El proyecto para dejarlas visibles lo hizo Domènech i Montaner.",
-    "Resulta bonito que las salvara precisamente un club de montañeros, en la montaña más pequeña de Barcelona.",
-    "Tocad con los ojos, no con las manos. Y pensad un segundo en todo lo que han visto pasar."
+    "Junto a la puerta hay una rueda de molino en el suelo. Marca la cima del monte Tàber, la montaña más modesta de Barcelona: unos 16 metros. Enhorabuena por la escalada.",
+    "Los romanos pusieron aquí arriba su templo principal, dedicado al emperador Augusto, hace unos 2.000 años. En la Edad Media se construyeron casas alrededor y las columnas quedaron atrapadas en las paredes. Gracias a eso siguen en pie.",
+    "Salieron a la luz cuando un club de excursionistas puso aquí su sede, a finales del siglo XIX. Tiene su gracia: unos montañeros, en la montaña más pequeña de la ciudad."
    ],
    "history": [
     {
@@ -1813,6 +1910,19 @@
      "url": "https://www.barcelonabusturistic.cat/en/columns-temple-augustus",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "leyenda",
+     "title": "La novena barca",
+     "where": "Mientras dejáis atrás la Barcelona romana",
+     "text": "¿Quién fundó la ciudad? Según el mito, Hércules. Navegaba con nueve barcas, una se perdió en la tormenta y apareció al pie de Montjuïc. El sitio le gustó tanto que lo llamó Barca Nona, la novena barca. Los romanos, más prácticos, la llamaron Barcino.",
+     "source": {
+      "title": "Hèrcules",
+      "author": "Gran Enciclopèdia Catalana",
+      "url": "https://www.enciclopedia.cat/EC-GEC-0032457"
+     }
+    }
    ]
   },
   {
@@ -1850,20 +1960,14 @@
    "lon": 2.17494,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 969,
    "tagline": "Las paredes que recuerdan",
-   "intro": "Una fuente, unos árboles y una iglesia barroca con la fachada herida. El 30 de enero de 1938 las bombas mataron aquí a cuarenta y dos personas, la mayoría niños. Es una plaza para bajar la voz.",
+   "intro": "Una plaza para bajar la voz. Los agujeros de la iglesia son de las bombas que cayeron el 30 de enero de 1938.",
    "narration": [
-    "Esta parada es diferente. Si vais con niños, podéis leer antes el texto y decidir cómo contarlo. Os propongo que apaguéis el ruido y miréis la fachada de la iglesia.",
-    "Veréis la piedra llena de agujeros, sobre todo en la parte baja. Son marcas de metralla.",
-    "El treinta de enero de mil novecientos treinta y ocho, en plena Guerra Civil, la aviación italiana, aliada de Franco, bombardeó el centro de Barcelona. Aquí había un refugio, en el edificio de la iglesia, con niños del barrio y niños evacuados de otros lugares.",
-    "Una bomba cayó sobre este punto. Mientras los equipos de rescate sacaban a las víctimas, hubo un segundo ataque. Murieron cuarenta y dos personas. La mayoría eran niños.",
-    "Durante la dictadura circuló otra explicación: que los agujeros eran de fusilamientos hechos aquí mismo. No es cierto. Son la huella de las bombas. En dos mil siete se colocó una placa que lo cuenta con claridad.",
-    "La plaza que veis hoy tampoco es exactamente la de entonces. Las explosiones destruyeron varios edificios. Después de la guerra se reconstruyó el entorno, y se trasladaron fachadas de otros lugares de la ciudad, como las antiguas casas de los gremios de caldereros y de zapateros.",
-    "La iglesia es del siglo dieciocho, de estilo barroco. Se dice que Antoni Gaudí venía a menudo a rezar a este oratorio, y que hacia aquí caminaba cuando lo atropelló un tranvía en mil novecientos veintiséis.",
-    "Al lado hay una escuela. Muchos días, a la hora del recreo, la plaza se llena de voces de niños. Quizá sea la mejor respuesta posible.",
-    "Quedaos el tiempo que necesitéis. No hay prisa."
+    "Mirad la parte baja de la fachada. Son marcas de metralla. En plena Guerra Civil, la aviación italiana, aliada de Franco, bombardeó el centro. En la iglesia se refugiaban niños. Hubo un segundo ataque mientras los rescataban. Murieron 42 personas, la mayoría niños.",
+    "Durante la dictadura se dijo que los agujeros eran de fusilamientos. Era falso. Una placa de 2007 cuenta lo que pasó.",
+    "Varias fachadas de la plaza se trajeron de otros lugares después de la guerra. Y al lado hay una escuela: a la hora del recreo, esto se llena de voces de niños. Quizá sea la mejor respuesta."
    ],
    "history": [
     {
@@ -1946,6 +2050,19 @@
      "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_(Barcelona)",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "leyenda",
+     "title": "La rosa envenenada",
+     "where": "Carrer de l'Arc de Sant Ramon del Call, 8",
+     "text": "En esta casa del antiguo barrio judío vivía un alquimista con su hija. Un joven despechado le compró un veneno escondido en una rosa, sin decirle para quién era. Al día siguiente, el alquimista encontró a su hija muerta con la flor en la mano. Maldijo la casa y se marchó.",
+     "source": {
+      "title": "Myths and Legends of Barcelona",
+      "author": "Barcelona Lowdown",
+      "url": "https://barcelonalowdown.com/?p=12335"
+     }
+    }
    ]
   },
   {
@@ -1983,19 +2100,14 @@
    "lon": 2.181638,
    "coordinates_source": "OpenStreetMap vía OSRM (punto sobre el Moll de la Fusta), 2027-01-01",
    "visit_minutes": 15,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 693,
    "tagline": "Cuando la ciudad volvió a mirar el mar",
-   "intro": "Durante siglos el puerto dio trabajo a la ciudad y la ciudad le dio la espalda. En este muelle se descargaba madera. En los años ochenta se convirtió en el primer paseo que devolvió el mar a los barceloneses.",
+   "intro": "Durante siglos Barcelona vivió junto al mar sin apenas verlo. Este paseo fue el primero en devolvérselo.",
    "narration": [
-    "Por fin, aire y horizonte. Buscad un banco o un trozo de sombra. Nos merecemos un descanso.",
-    "Este muelle se llama oficialmente Bosch i Alsina, pero todo el mundo dice Moll de la Fusta, el muelle de la madera. Era justo eso: el lugar donde se apilaban los troncos que llegaban en barco.",
-    "Barcelona ha vivido siempre del mar, y a la vez ha tardado mucho en verlo. Entre la ciudad y el agua hubo primero una muralla. Después, almacenes, vallas, vías de tren y coches. Se podía vivir a cinco minutos del puerto y no mirarlo casi nunca.",
-    "En los años ochenta eso empezó a cambiar. El puerto comercial se desplazaba hacia el sur, y en mil novecientos ochenta y dos la autoridad portuaria cedió este espacio. El arquitecto Manuel de Solà-Morales diseñó una solución con varios niveles: parte del tráfico quedó hundida y arriba apareció un paseo. Se inauguró en mil novecientos ochenta y siete, cinco años antes de los Juegos Olímpicos.",
-    "Después vinieron la pasarela de la Rambla de Mar, el acuario y el resto del Port Vell que conocéis.",
-    "Mirad hacia el final de La Rambla. Allí está el monumento a Colón, de mil ochocientos ochenta y ocho, con el brazo estirado. ¿Señala a América? No: América queda al otro lado. Hay muchas teorías, y ninguna definitiva. La más sencilla es que señala el mar, porque apuntar tierra adentro habría quedado muy raro.",
-    "Hacia el otro extremo del muelle veréis una gran cabeza de colores hecha con piezas de cerámica. Es de Roy Lichtenstein, uno de los nombres del pop art, y combina sus puntos de cómic con una técnica muy de aquí: el trencadís.",
-    "Respirad hondo. Lo siguiente es el barrio que construyó su propia catedral."
+    "Buscad un banco: toca descansar. Moll de la Fusta significa muelle de la madera, porque aquí se apilaban los troncos que llegaban en barco. Entre la ciudad y el agua hubo muralla, almacenes, vías y coches. El paseo se abrió en 1987.",
+    "Mirad la estatua de Colón, al final de La Rambla. ¿Señala América? No, América queda al otro lado. Hay muchas teorías. La más sencilla es que señala el mar, porque apuntar tierra adentro habría quedado raro.",
+    "En el otro extremo hay una gran cabeza de colores. Es de Roy Lichtenstein, que mezcló sus puntos de cómic con el trencadís, el mosaico de trozos rotos tan típico de aquí."
    ],
    "history": [
     {
@@ -2071,6 +2183,34 @@
      "url": "https://ca.wikipedia.org/wiki/Monument_a_Colom",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "La estación fantasma",
+     "where": "Final de Via Laietana, bajo el edificio de Correos",
+     "text": "Bajo esta calle hay una estación de metro cerrada. Correos funcionó de 1934 a 1972 y conserva en las paredes carteles de muebles y de yogures de entonces. Los trenes de la línea 4 la cruzan sin parar.",
+     "source": {
+      "title": "Viaje a la estación fantasma de Barcelona",
+      "author": "Ara",
+      "url": "https://es.ara.cat/sociedad/barcelona/viaje-estacion-fantasma-barcelona-congelada-tiempo_1_5535650.html"
+     },
+     "lat": 41.38194,
+     "lon": 2.18139
+    },
+    {
+     "kind": "historia",
+     "title": "La primera foto de España",
+     "where": "Pla de Palau",
+     "text": "El 10 de noviembre de 1839, Ramon Alabern subió una cámara a un terrado de esta plaza y fotografió la Llotja y los porches d'en Xifré. Después sortearon la imagen entre el público. Ganó el número 56, y nunca más se supo de ella.",
+     "source": {
+      "title": "La primera fotografia",
+      "author": "betevé",
+      "url": "https://beteve.cat/va-passar-aqui/va-passar-aqui-la-primera-fotografia/"
+     },
+     "lat": 41.38191,
+     "lon": 2.18305
+    }
    ]
   },
   {
@@ -2108,19 +2248,14 @@
    "lon": 2.18194,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 15,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 124,
    "tagline": "La iglesia que levantó un barrio",
-   "intro": "Se construyó en solo cincuenta y cuatro años, algo rarísimo en una iglesia medieval, y por eso es tan unitaria. La pagaron y la levantaron los vecinos de la Ribera, con los descargadores del puerto llevando piedra a la espalda.",
+   "intro": "La iglesia que levantó un barrio entero en solo 54 años, con los descargadores del puerto llevando la piedra a la espalda.",
    "narration": [
-    "Mirad la puerta principal antes de entrar. En las hojas y en los capiteles hay unas figuras pequeñas que cargan bultos. No son santos ni reyes. Son bastaixos, los descargadores del puerto.",
-    "En el siglo catorce este barrio, la Ribera, era el de los mercaderes, los marineros y los artesanos. Querían una iglesia propia, distinta de la catedral de los obispos y los reyes. La primera piedra se puso el veinticinco de marzo de mil trescientos veintinueve. Los maestros fueron Berenguer de Montagut y Ramon Despuig.",
-    "La última se colocó en noviembre de mil trescientos ochenta y tres. Cincuenta y cuatro años. Otras iglesias tardaban siglos y cambiaban de estilo a medio camino. Esta, no. Por eso, cuando entréis, todo parece pensado por la misma cabeza.",
-    "Los bastaixos llevaban la piedra desde la zona de Montjuïc y la playa hasta aquí. La tradición cuenta que lo hacían cargándola a la espalda, sin cobrar. La novela La catedral del mar los hizo famosos en todo el mundo.",
-    "Dentro, haced una cosa: poneos en el centro y mirad las columnas. Son delgadas, octogonales y están muy separadas. Casi no interrumpen la vista. Es el gótico catalán: no busca tanto la altura como el espacio, la sensación de una gran sala llena de aire.",
-    "Las desgracias también cuentan. El terremoto de mil cuatrocientos veintiocho destruyó el rosetón, que se rehízo en mil cuatrocientos cincuenta y nueve. Y en mil novecientos treinta y seis, al empezar la Guerra Civil, un incendio que según las crónicas duró once días acabó con el altar barroco y con casi toda la decoración.",
-    "Lo que quedó fue la piedra. Y quizá por eso hoy emociona tanto: no hay nada que distraiga.",
-    "Es un lugar de culto. Hablad bajo y, si hay una ceremonia, volved más tarde."
+    "Mirad la puerta. Esas figuritas cargadas con bultos son los bastaixos, los descargadores del puerto. Según la tradición trajeron la piedra desde Montjuïc sin cobrar. Mercaderes, marineros y artesanos pagaron el resto.",
+    "Se construyó entre 1329 y 1383, rapidísimo para la época. Por eso dentro todo parece pensado por la misma cabeza. Poneos en el centro: las columnas están tan separadas que casi no estorban.",
+    "En 1936 un incendio se llevó casi toda la decoración. Lo que emociona hoy es justo eso, la piedra sola. Y un detalle para futboleros: en una vidriera está el escudo del Barça, que ayudó a pagar la restauración en los años sesenta."
    ],
    "history": [
     {
@@ -2149,10 +2284,10 @@
     }
    ],
    "curiosities": [
+    "El escudo del FC Barcelona aparece en una vidriera: el club aportó dinero para restaurar las ventanas en los años sesenta.",
     "Una lápida junto a la puerta que da al Fossar recuerda la fecha de inicio de la obra.",
     "Antes hubo otra iglesia, Santa Maria de les Arenes, es decir, «de las arenas»: la playa estaba muy cerca.",
-    "Según la tradición, las reliquias de Santa Eulàlia se encontraron en esa iglesia en el año 877.",
-    "Está rodeada de calles estrechas, así que cuesta verla entera desde fuera."
+    "Según la tradición, las reliquias de Santa Eulàlia se encontraron en esa iglesia en el año 877."
    ],
    "look_for": [
     {
@@ -2176,7 +2311,8 @@
     "Se la llama «catedral del mar» o «catedral del pueblo» por el papel de los vecinos, aunque nunca ha sido sede de un obispo."
    ],
    "legends": [
-    "Se ha dicho que aquí estuvo enterrada Santa Eulàlia. Es tradición antigua: la necrópolis excavada no ha dado pruebas explícitas de culto cristiano."
+    "Se ha dicho que aquí estuvo enterrada Santa Eulàlia. Es tradición antigua: la necrópolis excavada no ha dado pruebas explícitas de culto cristiano.",
+    "La novia que volvió: una joven murió el día de su boda y pasó la noche en la iglesia, con sus joyas puestas. Dos ladrones le arrancaron los pendientes, y el dolor la despertó. Cuando llegó a casa, su familia la tomó por un fantasma y no le abrió. Un médico explicó después que había sufrido un ataque de catalepsia."
    ],
    "doubts": [],
    "practical": {
@@ -2209,6 +2345,31 @@
      "author": "Barcelona Bus Turístic",
      "url": "https://www.barcelonabusturistic.cat/en/basilica-de-santa-maria-del-mar",
      "accessed": "2027-01-01"
+    },
+    {
+     "title": "L'escut del Barça a la finestra de l'església",
+     "author": "Goethe-Institut Barcelona",
+     "url": "https://www.goethe.de/ins/es/ca/spr/unt/ver/kun/das-barca-wappen.html",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Myths and Legends of Barcelona",
+     "author": "Barcelona Lowdown",
+     "url": "https://barcelonalowdown.com/?p=12335",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "on_the_way": [
+    {
+     "kind": "misterio",
+     "title": "La cara que os vigila",
+     "where": "Esquina de Mirallers y Vigatans, a unos dos minutos",
+     "text": "En lo alto de una esquina asoma una cara de piedra con los ojos muy abiertos. Se dice que estas caras, las carasses, señalaban los burdeles en tiempos en que poca gente sabía leer. Otros ven un guiño a los fabricantes de espejos, los mirallers.",
+     "source": {
+      "title": "El significado detrás de las «carasses» de Barcelona",
+      "author": "Público",
+      "url": "https://www.publico.es/sociedad/significado-detras-carasses-barcelona.html"
+     }
     }
    ]
   },
@@ -2235,19 +2396,14 @@
    "lon": 2.182433,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 1.0,
    "next_leg_m": 796,
    "tagline": "Una llama sobre un antiguo cementerio",
-   "intro": "Pegada a Santa Maria del Mar, esta plaza de ladrillo rojo cubre el cementerio de la parroquia. Aquí se enterró a defensores de la ciudad caídos en el asedio de 1714, y una llama los recuerda desde 2001.",
+   "intro": "Un cementerio bajo una plaza roja. Aquí se enterró a defensores de la ciudad caídos en el asedio de 1714.",
    "narration": [
-    "Estáis sobre un antiguo cementerio. Fossar quiere decir eso, cementerio, y moreres son las moreras, los árboles que le dieron nombre.",
-    "Era el camposanto pequeño de Santa Maria del Mar. En mil setecientos catorce se convirtió en otra cosa.",
-    "Para entenderlo, hay que retroceder. Al morir sin hijos el rey Carlos Segundo, media Europa se peleó por el trono de España. Cataluña acabó apoyando al candidato de la casa de Austria, frente a Felipe Quinto, de la casa de Borbón. Cuando los aliados se retiraron, Barcelona decidió resistir sola.",
-    "El asedio duró más de un año. El once de septiembre de mil setecientos catorce llegó el asalto final, y la ciudad cayó. Muchos de los muertos se enterraron en el lugar más cercano al frente: este.",
-    "Después, el cementerio se cerró, se pavimentó y casi se olvidó. Lo rescató un poema. En el siglo diecinueve, el dramaturgo Frederic Soler, conocido como Pitarra, escribió sobre un sepulturero que se niega a enterrar aquí a un enemigo, aunque ese enemigo es su propio hijo.",
-    "Unos versos de ese poema están escritos en el muro bajo de granito rojo. Dicen, en catalán, que en el Fossar de les Moreres no se entierra a ningún traidor. Recordad que es literatura, no un documento de la época.",
-    "La plaza actual es de mil novecientos ochenta y nueve, obra de Carme Fiol. El suelo de ladrillo se hunde suavemente hacia el centro. Y el pebetero, esa columna curvada con la llama, se añadió en dos mil uno.",
-    "Cada once de septiembre, en la Diada, mucha gente trae flores. Para unos es un lugar político y para otros, sobre todo, un lugar de duelo. En cualquier caso, es una tumba. Tratadla con respeto."
+    "Fossar quiere decir cementerio, y moreres, moreras. Era el camposanto de Santa Maria del Mar.",
+    "A principios del siglo XVIII media Europa se peleaba por el trono de España. Barcelona apoyó al candidato de Austria frente a Felipe V y acabó resistiendo sola durante más de un año. Cayó el 11 de septiembre de 1714, y muchos muertos se enterraron aquí.",
+    "El lugar casi se olvidó hasta que un poema lo rescató en el siglo XIX. Cuenta que el sepulturero se negó a enterrar aquí a su propio hijo, porque había luchado con el enemigo. Es literatura, pero unos versos están grabados en el muro. Cada 11 de septiembre hay flores."
    ],
    "history": [
     {
@@ -2317,6 +2473,21 @@
      "url": "https://www.enciclopedia.cat/lart-gotic-a-catalunya/santa-maria-del-mar",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "Da la vuelta al mundo y vuelve al Born",
+     "where": "Passeig del Born y antiguo mercado",
+     "text": "Un born era el campo donde los caballeros se enfrentaban a lanzazos. Aquí se celebraban torneos y fiestas, y de ahí el dicho: «Roda el món i torna al Born». Dentro del mercado de hierro se ven las calles y casas derribadas después de 1714.",
+     "source": {
+      "title": "Passeig del Born",
+      "author": "Facaros & Pauls",
+      "url": "https://facarospauls.com/apps/barcelona-art-and-culture/326/passeig-del-born"
+     },
+     "lat": 41.385397,
+     "lon": 2.1841
+    }
    ]
   },
   {
@@ -2342,19 +2513,14 @@
    "lon": 2.18752,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 15,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 291,
    "tagline": "De fortaleza odiada a jardín de todos",
-   "intro": "Felipe V mandó construir aquí una ciudadela militar para controlar la ciudad derrotada. Siglo y medio después, los barceloneses la derribaron y plantaron un parque que en 1888 recibió la primera Exposición Universal de España.",
+   "intro": "El parque más familiar de la ciudad nació como una fortaleza para vigilarla. Los barceloneses la derribaron en cuanto pudieron.",
    "narration": [
-    "Es difícil imaginarlo entre árboles y patos, pero este parque nació de una derrota.",
-    "Después de mil setecientos catorce, el rey Felipe Quinto ordenó levantar aquí una fortaleza enorme. No estaba pensada para defender Barcelona, sino para vigilarla. Para hacer sitio se derribó una parte del barrio de la Ribera, con las casas de miles de personas. Si alguna vez entráis en el antiguo mercado del Born, muy cerca, veréis las calles de aquel barrio desaparecido.",
-    "Durante siglo y medio, la ciudadela fue el edificio más odiado de la ciudad. También sirvió de prisión.",
-    "En mil ochocientos sesenta y nueve, el general Prim la cedió a la ciudad, y los barceloneses se dieron prisa en derribarla. En su lugar se decidió hacer algo que Barcelona no tenía: un gran parque público. El proyecto fue de Josep Fontserè.",
-    "Cuando el parque aún estaba creciendo, llegó otra idea ambiciosa. En mil ochocientos ochenta y ocho, el alcalde Rius i Taulet organizó aquí la Exposición Universal. Europa vino a mirar. La exposición acabó con un déficit considerable, pero la ciudad se vio a sí misma como una capital moderna.",
-    "Casi todo lo que se construyó era provisional. Quedaron algunos edificios, como el castillo de los tres dragones, de Domènech i Montaner, hecho de ladrillo y hierro para ser el restaurante.",
-    "Y de la fortaleza también queda algo. Delante de vosotros está el antiguo arsenal, que hoy es el Parlamento de Cataluña. Un edificio militar, construido para someter a la ciudad, acabó convertido en la sede de su cámara.",
-    "Delante, en el estanque, hay una escultura de Josep Llimona titulada Desconsol, desconsuelo. Miradla un momento. Después, seguid el ruido del agua, si la hay, hacia la cascada."
+    "Tras la derrota de 1714, Felipe V levantó aquí una ciudadela enorme. No defendía Barcelona: la controlaba. Para hacerle sitio se arrasó una parte del barrio de la Ribera.",
+    "Fue el edificio más odiado de la ciudad durante siglo y medio. En 1869 el general Prim la devolvió, y en su lugar se plantó este parque. En 1888 acogió la primera Exposición Universal de España.",
+    "De la fortaleza queda el arsenal. Hoy es el Parlamento de Cataluña: un edificio hecho para someter a la ciudad acabó siendo la sede de su cámara. En el estanque de delante está Desconsol, de Josep Llimona."
    ],
    "history": [
     {
@@ -2432,7 +2598,8 @@
      "url": "https://es.wikipedia.org/wiki/Parque_de_la_Ciudadela",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -2457,19 +2624,14 @@
    "lon": 2.18659,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 164,
    "tagline": "Una fuente exagerada y un becario llamado Gaudí",
-   "intro": "Un arco de triunfo lleno de agua, con Venus en una concha y un carro dorado arriba. La proyectó Josep Fontserè, no Gaudí. Pero entre sus ayudantes había un estudiante de arquitectura que acabaría siendo muy famoso.",
+   "intro": "Venus, grifos y un carro dorado. Muchas guías dicen que es de Gaudí, pero él solo era el ayudante.",
    "narration": [
-    "Poneos delante, a cierta distancia, y dejad que os impresione. Está hecha para eso. Hay escaleras, rocas, monstruos, dioses y un carro dorado en lo más alto.",
-    "La diseñó Josep Fontserè, el autor del parque, y empezó a construirse en mil ochocientos setenta y cinco. Se inspiró en una fuente monumental de Marsella.",
-    "Muchas guías dicen que es de Gaudí. No es exacto. Gaudí era entonces un estudiante y trabajó como ayudante de Fontserè. Se le atribuyen el proyecto hidráulico, es decir, cómo hacer que el agua suba y caiga, la gruta artificial escondida detrás y algunos detalles decorativos. Hay, por ejemplo, unos medallones con lagartos que podrían ser suyos. Nada mal para un becario.",
-    "Se inauguró en mil ochocientos ochenta y uno, pero sin las esculturas. Y no gustó demasiado. La criticaron por grande, por recargada y porque no estaba alineada con ninguna avenida.",
-    "Vamos a recorrerla de abajo arriba. En la parte inferior, cuatro grifos, criaturas mitad águila y mitad león, obra de Rafael Atché, el mismo escultor de la estatua de Colón. En el centro, el nacimiento de Venus, con la diosa de pie sobre una concha, del taller de los hermanos Vallmitjana.",
-    "Y arriba, brillando, la Cuadriga de la Aurora, de Rossend Nobas: la diosa del amanecer en un carro tirado por caballos. Si os la encontráis con sol de frente, entenderéis la idea.",
-    "Puede que hoy la cascada no lleve agua. En los últimos años se ha detenido para ahorrar en épocas de sequía. Sin agua también tiene su gracia: se aprecian mejor las rocas y los detalles.",
-    "El siguiente personaje lleva más de un siglo esperando a los niños. Está a un par de minutos, y pesa bastante."
+    "La diseñó Josep Fontserè, el autor del parque. Entre sus ayudantes había un estudiante de arquitectura llamado Antoni Gaudí. Se le atribuye el sistema del agua y la gruta escondida detrás. Nada mal para un becario.",
+    "Cuando se inauguró, en 1881, llovieron las críticas: demasiado grande y demasiado recargada. Hoy hace falta paciencia para conseguir una foto sin gente.",
+    "Recorredla de abajo arriba: grifos mitad águila y mitad león, Venus de pie en su concha y, en lo más alto, la diosa del amanecer en su carro. Si no hay agua, suele ser para ahorrarla en épocas de sequía."
    ],
    "history": [
     {
@@ -2552,7 +2714,8 @@
      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/parc-de-la-ciutadella",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -2577,19 +2740,14 @@
    "lon": 2.18721,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 5,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 725,
    "tagline": "El único superviviente de una manada imaginaria",
-   "intro": "Mide más de cinco metros de alto y es de hormigón. Se inauguró en diciembre de 1907 como la primera pieza de un parque de animales prehistóricos a tamaño natural que nunca llegó a completarse.",
+   "intro": "Iba a ser el primero de doce animales prehistóricos a tamaño real. Se quedó solo.",
    "narration": [
-    "Aquí está el vecino más grande del parque. Acercaos a la trompa: casi todas las familias de Barcelona tienen una foto en este sitio.",
-    "Parece de piedra, pero es de hormigón armado, un material muy moderno cuando se hizo. Mide cinco metros y sesenta centímetros de alto, y siete y medio de largo. Lo realizó el escultor Miquel Dalmau y se inauguró el doce de diciembre de mil novecientos siete.",
-    "La idea no fue de un artista, sino de unos científicos. En la Junta de Ciencias Naturales de Barcelona había tres geólogos entusiastas: Jaume Almera, Artur Bofill y Norbert Font i Sagué. Este último era sacerdote, explorador de cuevas y un gran divulgador. Quería que la gente entendiera la prehistoria sin necesidad de abrir un libro.",
-    "Su plan era fabuloso: llenar el parque de animales extinguidos a tamaño real. Doce en total. En Londres y cerca de Hamburgo ya se habían hecho cosas parecidas. Imaginad pasear entre los árboles y encontraros un dinosaurio detrás de cada curva.",
-    "El mamut fue el primero. Y el último. Norbert Font i Sagué murió joven, en mil novecientos diez, y sin su energía el proyecto se detuvo. Se cuenta que el siguiente habría sido un diplodocus.",
-    "Así que este mamut es, en realidad, el superviviente de una manada que nunca existió.",
-    "Un dato para los más pequeños: los mamuts eran parientes muy cercanos de los elefantes. No eran dinosaurios, ni vivieron en su época. Los dinosaurios habían desaparecido muchísimos millones de años antes.",
-    "Haced la foto sentados en la trompa, si hay sitio, y dejad turno a los demás. Después salimos del parque hacia el norte, por un paseo muy ancho con palmeras."
+    "Mide más de cinco metros y es de hormigón, un material modernísimo cuando se inauguró, en 1907. Casi todas las familias de Barcelona tienen una foto en esa trompa.",
+    "La idea fue de unos científicos que querían llenar el parque de animales extinguidos. El más entusiasta era Norbert Font i Sagué, geólogo, sacerdote y explorador de cuevas. Murió joven, en 1910, y el proyecto se paró. Se cuenta que el siguiente habría sido un diplodocus.",
+    "Para los pequeños: el mamut no era un dinosaurio, sino un pariente del elefante. Cuando apareció, los dinosaurios llevaban muchísimos millones de años desaparecidos."
    ],
    "history": [
     {
@@ -2659,6 +2817,21 @@
      "url": "https://ca.wikipedia.org/wiki/Mamut_(escultura)",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "El castillo que nunca tuvo dragones",
+     "where": "Castell dels Tres Dragons, a unos 200 metros de la ruta",
+     "text": "Ese castillo de ladrillo fue el restaurante de la Exposición de 1888. El nombre es una broma: viene de una comedia de Pitarra que se burlaba de los caballeros medievales. Es el mismo autor del poema del Fossar.",
+     "source": {
+      "title": "El Castell dels Tres Dragons",
+      "author": "Gran Enciclopèdia Catalana",
+      "url": "https://www.enciclopedia.cat/EC-GEC-0016035"
+     },
+     "lat": 41.388069,
+     "lon": 2.183386
+    }
    ]
   },
   {
@@ -2684,19 +2857,14 @@
    "lon": 2.18056,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 10,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 88,
    "tagline": "Un arco que no celebra ninguna guerra",
-   "intro": "La mayoría de los arcos de triunfo presumen de batallas. Este daba la bienvenida. Josep Vilaseca lo construyó en ladrillo rojo como entrada a la Exposición Universal de 1888, con doce figuras aladas y una colonia de murciélagos de piedra.",
+   "intro": "Un arco de triunfo que no presume de ninguna batalla. Era la puerta de una fiesta: la Exposición Universal de 1888.",
    "narration": [
-    "Colocaos en el paseo, con el arco delante, y fijaos en el material. No es mármol ni granito. Es ladrillo, el ladrillo de las fábricas y las casas de Barcelona, colocado con una paciencia increíble.",
-    "Lo diseñó Josep Vilaseca. ¿Os suena? Es el arquitecto de la casa de los paraguas y el dragón, la de La Rambla. Era la puerta principal de la Exposición Universal de mil ochocientos ochenta y ocho. Antes se había propuesto una torre de más de doscientos metros, pero se optó por algo más razonable: treinta metros de altura.",
-    "Lo mejor es lo que no cuenta. No hay soldados ni batallas. Es un arco civil, dedicado al progreso, al trabajo y a los invitados.",
-    "Mirad el friso de este lado, el que da al parque. Lo hizo un joven Josep Llimona y representa la entrega de premios a los participantes. Ahora pasad por debajo y mirad el otro lado. Allí Josep Reynés esculpió a Barcelona como una dama coronada que abre los brazos para recibir a las naciones.",
-    "En los laterales están la agricultura, la industria y el comercio, y las artes y las ciencias.",
-    "Seguid buscando. En lo alto de las columnas hay doce figuras con alas que levantan coronas y trompetas. En el arco veréis los escudos de las provincias españolas de la época, con el de Barcelona más grande, en la clave. Y un poco más abajo, unos murciélagos de piedra, un animal ligado al rey Jaume Primero en la heráldica de la Corona de Aragón.",
-    "Se suele decir que es de estilo neomudéjar. Algunos especialistas prefieren hablar de un eclecticismo que ya anuncia el Modernisme.",
-    "La exposición cerró en diciembre y casi todo se desmontó. El arco se quedó. Hoy es meta de carreras, punto de encuentro y, los domingos, pista de baile."
+    "Lo diseñó Josep Vilaseca, el mismo de la casa de los paraguas. Está hecho de ladrillo, como las fábricas de Barcelona. Antes se había propuesto una torre de más de 200 metros, pero ganó la prudencia: el arco mide 30.",
+    "Sin soldados ni cañones, celebra el trabajo y da la bienvenida. Del lado contrario al parque, Barcelona es una dama que abre los brazos a los invitados.",
+    "Buscad los murciélagos de piedra. Dice la leyenda que uno despertó al ejército del rey Jaume I justo antes de un ataque nocturno, y que el rey lo puso en su escudo para agradecérselo."
    ],
    "history": [
     {
@@ -2768,7 +2936,8 @@
      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/exposicio-universal-de-barcelona",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   },
   {
    "photo": {
@@ -2793,19 +2962,14 @@
    "lon": 2.1799,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 15,
-   "audio_minutes": 2.0,
+   "audio_minutes": 0.5,
    "next_leg_m": 1785,
    "tagline": "La catedral del cómic también tiene fieles",
-   "intro": "Nadie lo planeó. En 1983 abrió una librería de cómics cerca del Arc de Triomf, luego otra de ciencia ficción, después otra de cine raro. Hoy el barrio reúne decenas de tiendas de manga, juegos y cultura pop.",
+   "intro": "Cómics, dragones y dados de veinte caras. Nadie planeó este barrio: fue creciendo tienda a tienda desde 1983.",
    "narration": [
-    "Cambio de época. Pasamos de las diosas con trompeta a los superhéroes con capa, que tampoco son tan distintos.",
-    "A esta zona la llaman el Triangle Friki, el triángulo friki. Empezó por casualidad. En mil novecientos ochenta y tres, Norma Còmics abrió una tienda junto a la editorial del mismo nombre, aquí, en el Passeig de Sant Joan. Dos años después llegó Gigamesh, especializada en ciencia ficción y fantasía. Y en mil novecientos noventa y nueve abrió Freaks, con cine, ilustración y rarezas.",
-    "Tres tiendas, tres vértices. De ahí el triángulo.",
-    "Con los años se fueron sumando otras: manga, juegos de mesa, rol, videojuegos, figuras, escape rooms. Las tiendas se ayudan entre ellas más de lo que compiten. Gigamesh llegó a editar un mapa de la zona con todos los comercios, incluso los ajenos. La edición de dos mil veinticinco recogía veintinueve.",
-    "Ese mapa tiene una historia curiosa. Cuando Barcelona optaba a acoger la Eurocon de dos mil dieciséis, el gran encuentro europeo de ciencia ficción, los representantes lo enseñaron al jurado. Una ciudad con un barrio friki cartografiado. Ganaron.",
-    "En dos mil dieciocho, Norma Còmics recibió un premio Eisner como mejor librería de cómics. Los Eisner son algo así como los Oscar del tebeo.",
-    "Si queréis entrar en alguna, acordad antes un tiempo límite. Os lo digo con cariño: es fácil perder a la familia entre estanterías. Tened en cuenta que los domingos la mayoría cierra, y que los negocios cambian. En la ficha tenéis las direcciones históricas, pero comprobadlas antes.",
-    "Cuando salgáis, queda el último tramo. Son unos mil ochocientos metros por el Eixample hasta la Sagrada Família. Si alguien está cansado, el metro es una opción muy digna."
+    "Pasamos de las diosas con trompeta a los superhéroes con capa. En 1983 abrió aquí Norma Còmics. Después llegaron Gigamesh, con ciencia ficción, y Freaks, con cine raro. Tres tiendas, tres vértices: el Triangle Friki.",
+    "Luego vinieron el manga, los juegos de mesa y las salas de escape. Gigamesh imprimió un mapa con todas las tiendas, incluidas las de la competencia. Ese mapa ayudó a traer a Barcelona la Eurocon de 2016, el gran encuentro europeo de ciencia ficción.",
+    "Un consejo: acordad una hora de salida antes de entrar. Es fácil perder a la familia entre estanterías. Los domingos casi todo cierra."
    ],
    "history": [
     {
@@ -2887,6 +3051,32 @@
      "url": "https://ca.wikipedia.org/wiki/Triangle_friqui",
      "accessed": "2027-01-01"
     }
+   ],
+   "on_the_way": [
+    {
+     "kind": "historia",
+     "title": "Sherlock Holmes y la estatua de la Libertad",
+     "where": "Passeig de Sant Joan, 26, a unos tres minutos",
+     "text": "La Biblioteca Arús recibe a los lectores con una estatua de la Libertad en lo alto de la escalera. Está especializada en masonería y movimiento obrero, y guarda una enorme colección sobre Sherlock Holmes.",
+     "source": {
+      "title": "Biblioteca Pública Arús",
+      "author": "Time Out Barcelona",
+      "url": "https://www.timeout.es/barcelona/es/lugares-de-interes/biblioteca-publica-arus"
+     }
+    },
+    {
+     "kind": "historia",
+     "title": "Aquí tocaron los Beatles",
+     "where": "Plaza de toros Monumental",
+     "text": "Esta plaza de toros acogió a los Beatles el 3 de julio de 1965, su única actuación en Barcelona, ante unas 18.000 personas. Décadas después apareció una película en color de aquella noche, grabada por un espectador anónimo.",
+     "source": {
+      "title": "Els Beatles a Barcelona",
+      "author": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/beatles-barcelona-seixanta-anys-despres/"
+     },
+     "lat": 41.3998,
+     "lon": 2.1811
+    }
    ]
   },
   {
@@ -2924,19 +3114,14 @@
    "lon": 2.17433,
    "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
    "visit_minutes": 30,
-   "audio_minutes": 2.5,
+   "audio_minutes": 1.0,
    "next_leg_m": null,
    "tagline": "El bosque de piedra que sigue creciendo",
-   "intro": "Empezó en 1882 como una iglesia neogótica más. Gaudí la convirtió en la obra de su vida y murió sin verla terminada. En febrero de 2026, su torre central alcanzó los 172,5 metros. Todavía no está acabada.",
+   "intro": "Gaudí le dedicó 43 años y sabía que no la vería acabada. Desde 2026 es la iglesia más alta del mundo, y todavía le faltan piezas.",
    "narration": [
-    "Hemos llegado. Antes de acercaros, buscad un punto con perspectiva, como el parque con estanque que queda delante de una de las fachadas. Dejad que se vea entera.",
-    "La primera piedra se puso el diecinueve de marzo de mil ochocientos ochenta y dos. El arquitecto era Francisco de Paula del Villar, que pronto se marchó por desacuerdos. En mil ochocientos ochenta y tres se hizo cargo Antoni Gaudí, con treinta y un años. Le dedicó cuarenta y tres, los últimos casi en exclusiva. Murió en mil novecientos veintiséis, atropellado por un tranvía.",
-    "Gaudí sabía que no la acabaría. Por eso se concentró en una fachada, la del Nacimiento, para que sirviera de modelo. Es la que da a la calle de la Marina, y parece una montaña que hubiera florecido. Buscad las dos columnas que separan las puertas. Cada una descansa sobre una tortuga: la del lado del mar es marina y la del lado de la montaña, terrestre.",
-    "Ahora dad la vuelta al edificio. La fachada de la Pasión es todo lo contrario: dura, desnuda, con figuras angulosas de Josep Maria Subirachs. Cerca del beso de Judas hay un cuadro de dieciséis números. Sumad cualquier fila, cualquier columna o cualquiera de las dos diagonales. Siempre da treinta y tres, la edad que la tradición atribuye a Jesús al morir.",
-    "¿Es un cuadrado mágico? No del todo. Uno clásico de este tamaño usa los números del uno al dieciséis, sin repetir, y suma treinta y cuatro. Este repite el diez y el catorce, y le faltan el doce y el dieciséis. Es un cuadrado mágico con trampa.",
-    "Si entráis, mirad hacia arriba. Las columnas se ramifican como árboles, y las vidrieras tiñen la luz: tonos fríos por la mañana y cálidos por la tarde.",
-    "El veinte de febrero de dos mil veintiséis se colocó la última pieza de la cruz de la torre de Jesucristo. Con ciento setenta y dos metros y medio, es la iglesia más alta del mundo, pero medio metro más baja que Montjuïc. Gaudí creía que la obra del hombre no debía superar a la naturaleza.",
-    "Faltan la fachada de la Gloria y otros elementos. La visita acaba aquí, pero el edificio, no. Gracias por caminar con nosotros."
+    "Empezó en 1882 con otro arquitecto. Gaudí tomó el relevo con 31 años y ya no la soltó. Como no iba a terminarla, dejó lista una fachada de muestra, la del Nacimiento. Buscad las dos tortugas bajo las columnas: una es de mar y la otra de tierra.",
+    "En el lado opuesto está la Pasión, dura y angulosa, de Subirachs. Cerca del beso de Judas hay un cuadro de números. Sumad una fila, una columna o una diagonal: siempre da 33, la edad que la tradición da a Jesús al morir.",
+    "La torre central llegó a los 172,5 metros en febrero de 2026. Es un poco más baja que Montjuïc, a propósito: Gaudí creía que la obra del hombre no debía superar a la naturaleza. Aquí termina la ruta. Gracias por caminar con nosotros."
    ],
    "history": [
     {
@@ -3034,7 +3219,8 @@
      "url": "https://cnnespanol.cnn.com/2026/06/09/espana/barcelona-sagrada-familia-gaudi-torre-jesucristo-trax",
      "accessed": "2027-01-01"
     }
-   ]
+   ],
+   "on_the_way": []
   }
  ],
  "extras": [
@@ -3053,13 +3239,6 @@
    "text": "El Ayuntamiento y la Generalitat, frente a frente, cerca de donde estuvo el foro romano."
   },
   {
-   "name": "Call jueu",
-   "near": "sant_felip_neri",
-   "lat": 41.3827,
-   "lon": 2.17577,
-   "text": "Las calles más estrechas del Gòtic corresponden al antiguo barrio judío, asaltado en 1391."
-  },
-  {
    "name": "Palau Güell",
    "near": "liceu",
    "lat": 41.37882,
@@ -3072,13 +3251,6 @@
    "lat": 41.37952,
    "lon": 2.17958,
    "text": "La iglesia de la patrona de la ciudad, cuya fiesta se celebra en septiembre."
-  },
-  {
-   "name": "Castell dels Tres Dragons",
-   "near": "ciutadella",
-   "lat": 41.388069,
-   "lon": 2.183386,
-   "text": "Domènech i Montaner lo construyó en ladrillo como restaurante para la Exposición de 1888."
   }
  ],
  "route": {

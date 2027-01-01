@@ -12,9 +12,13 @@ const num = n => String(n).replace('.', ',');
 const slug = id => 'parada-' + id.replace(/_/g, '-');
 const plain = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.json(); };
-const TABS = [['mapa', 'Mapa'], ['paradas', 'Paradas'], ['audioguia', 'Audioguía'], ['progreso', 'Progreso']];
+const TABS = [['mapa', 'Mapa'], ['paradas', 'Paradas'], ['audioguia', 'Guía'], ['progreso', 'Progreso']];
 let data, M, me = null, installEvent = null, filtro = { q: '', kind: 'todas' }, illustrated = false;
-const P = id => data.places.find(p => p.id === id);
+const TIPO = { historia: 'Historia', leyenda: 'Leyenda', misterio: 'Misterio' };
+// «De camino» se escucha como una pista propia: su id es «camino:» y la parada de la que se sale.
+const stop = id => data.places.find(p => p.id === id);
+const P = id => { if (!id?.startsWith('camino:')) return stop(id); const p = stop(id.slice(7)); return { id, base: p.id, name: 'De camino a ' + data.places[p.order].name, narration: p.on_the_way.map(x => `${x.title}. ${x.text}`) }; };
+const conLeyenda = p => p.legends.length || p.on_the_way.some(x => x.kind === 'leyenda');
 const zoneName = z => data.zones.find(x => x.id === z).name;
 const nextPending = () => data.places.find(p => !store.has('visited', p.id));
 const current = () => P(store.get('current')) || data.places[0];
@@ -30,11 +34,11 @@ const credito = f => `Foto: <a href="${esc(f.source)}" target="_blank" rel="noop
 
 /* ---------- Vistas ---------- */
 function vInicio() {
-  const n = nextPending(), started = store.get('visited').length > 0, audioT = data.places.reduce((a, p) => a + p.audio_minutes, 0);
+  const n = nextPending(), started = store.get('visited').length > 0;
   return `<section class="hero"><div class="hero-t"><h1>Barcelona, paso a paso</h1>
-    <p>Una audioguía para caminar en familia desde Passeig de Gràcia hasta la Sagrada Família, pasando por Roma, la Edad Media y el mar.</p>
+    <p>Una guía para leer o escuchar en familia: historias cortas, leyendas y rincones que casi nadie mira, de Passeig de Gràcia a la Sagrada Família.</p>
     <a class="btn sol" href="#${n ? 'audioguia' : 'progreso'}" data-start="${n ? n.id : ''}">${ico('play')}${!n ? 'Ver la ruta completada' : started ? 'Seguir en ' + esc(n.name) : 'Empezar ruta'}</a>
-    <ul class="datos"><li><b>${data.places.length}</b>paradas</li><li><b>${num((data.total_distance_m / 1000).toFixed(1))}</b>km a pie</li><li><b>${Math.round(audioT)}</b>min de audio</li><li><b>7</b>horas con calma</li></ul></div><div class="mosaico" aria-hidden="true">${['sagrada_familia', 'casa_batllo', 'arc_triomphe', 'la_pedrera', 'catedral', 'boqueria', 'santa_maria_mar', 'cascada', 'casa_amatller', 'pont_bisbe', 'fossar_moreres'].map((id, i) => `<a tabindex="-1" href="#${slug(id)}">${img(P(id), !i)}</a>`).join('')}</div></section>
+    <ul class="datos"><li><b>${data.places.length}</b>paradas</li><li><b>${num((data.total_distance_m / 1000).toFixed(1))}</b>km a pie</li><li><b>${data.places.reduce((a, p) => a + p.on_the_way.length, 0)}</b>historias de camino</li><li><b>7</b>horas con calma</li></ul></div><div class="mosaico" aria-hidden="true">${['sagrada_familia', 'casa_batllo', 'arc_triomphe', 'la_pedrera', 'catedral', 'boqueria', 'santa_maria_mar', 'cascada', 'casa_amatller', 'pont_bisbe', 'fossar_moreres'].map((id, i) => `<a tabindex="-1" href="#${slug(id)}">${img(P(id), !i)}</a>`).join('')}</div></section>
   <section class="band"><h2>Seis tramos, a vuestro ritmo</h2><p class="lead">La ruta entera ocupa un día. También podéis hacer un tramo cada tarde: el progreso se guarda en este móvil.</p>
     <div class="tramos">${data.zones.map(z => { const ps = data.places.filter(p => p.zone === z.id), v = ps.filter(p => store.has('visited', p.id)).length, d = ps.reduce((a, p) => a + (p.next_leg_m || 0), 0), t = ps.reduce((a, p) => a + p.visit_minutes, 0) + d / 70;
       return `<a class="tramo" data-z="${z.id}" href="#${slug(ps[0].id)}">${img(ps[z.id === 'eixample' ? 1 : z.id === 'final' ? 1 : z.id === 'rambla' ? 4 : z.id === 'ciutadella' ? 3 : z.id === 'mar' ? 0 : 0])}<div><h3>${z.name}</h3><span>${ps.length} paradas, ${km(d)}, unos ${mins(Math.round(t / 5) * 5)}</span><span>${v ? `${v} de ${ps.length} visitadas` : 'Empieza en ' + esc(ps[0].name)}</span><div class="barra" aria-hidden="true" style="padding:0;display:block"><i style="width:${v / ps.length * 100}%"></i></div></div></a>`; }).join('')}</div></section>
@@ -47,7 +51,7 @@ function vInicio() {
     <button class="btn" id="btn-instalar" type="button" ${installEvent ? '' : 'hidden'}>Instalar ahora</button>
     <details><summary>En Android, con Chrome</summary><ol><li>Abre el menú de tres puntos, arriba a la derecha.</li><li>Toca «Instalar aplicación» o «Añadir a pantalla de inicio».</li><li>Confirma. El icono aparecerá junto a tus otras aplicaciones.</li></ol></details>
     <details><summary>En iPhone, con Safari</summary><ol><li>Toca el botón de compartir, el cuadrado con una flecha hacia arriba.</li><li>Baja y elige «Añadir a pantalla de inicio».</li><li>Toca «Añadir». Ábrela una vez con conexión para que se guarden los textos.</li></ol></details>
-    <details><summary>Qué funciona sin conexión</summary><p>Los textos, las ilustraciones, tu progreso y un plano ilustrado de la ciudad. El callejero de OpenStreetMap necesita internet. La voz depende del móvil: conviene probarla antes de salir de casa.</p></details></section>
+    <details><summary>Qué funciona sin conexión</summary><p>Los textos, las fotos, tu progreso y un plano ilustrado de la ciudad. El callejero de OpenStreetMap necesita internet. La voz depende del móvil: conviene probarla antes de salir de casa.</p></details></section>
   <footer class="pie"><div class="band"><h2>Cómo está hecha</h2>
     <p>Cada parada separa los hechos documentados, las interpretaciones y las leyendas, y cita sus fuentes. Contenido revisado el 1 de enero de 2027.</p>
     <p>Mapa: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Plano ilustrado: Ajuntament de Barcelona, CartoBCN (CC BY). Ruta a pie: calculada con OSRM. Coordenadas: Wikimedia y OpenStreetMap. Fotos de Wikimedia Commons, redimensionadas.</p>
@@ -56,8 +60,8 @@ function vInicio() {
 }
 const filtered = () => data.places.filter(p => {
   const s = store.has('visited', p.id), k = filtro.kind;
-  if (k === 'pendientes' ? s : k === 'leyendas' ? !p.legends.length : k === 'favoritas' ? !store.has('fav', p.id) : k !== 'todas' && p.kind !== k) return false;
-  return !filtro.q || plain([p.name, p.tagline, p.address, zoneName(p.zone), p.intro, p.narration.join(' '), p.curiosities.join(' ')].join(' ')).includes(plain(filtro.q));
+  if (k === 'pendientes' ? s : k === 'leyendas' ? !conLeyenda(p) : k === 'favoritas' ? !store.has('fav', p.id) : k !== 'todas' && p.kind !== k) return false;
+  return !filtro.q || plain([p.name, p.tagline, p.address, zoneName(p.zone), p.intro, p.narration.join(' '), p.curiosities.join(' '), p.legends.join(' '), ...p.on_the_way.map(x => x.title + ' ' + x.where + ' ' + x.text)].join(' ')).includes(plain(filtro.q));
 });
 const item = p => `<li><a class="parada" data-z="${p.zone}" href="#${slug(p.id)}"><span class="oct${store.has('visited', p.id) ? ' v' : ''}">${store.has('visited', p.id) ? ico('check') : p.order}</span><span><h3>${esc(p.name)}</h3><p>${esc(data.kinds[p.kind])}, ${p.visit_minutes} min${store.has('visited', p.id) ? ', visitada' : ''}</p></span>${img(p)}</a></li>`;
 function listado() {
@@ -71,35 +75,41 @@ function vParadas() {
   <div class="chips" role="group" aria-label="Filtrar paradas">${ch.map(([k, n, i]) => `<button class="chip" type="button" data-kind="${k}" aria-pressed="${filtro.kind === k}">${ico(i)}${n}</button>`).join('')}</div><div id="lista" aria-live="polite">${listado()}</div></div>`;
 }
 const capa = (c, i, t, xs) => xs.length ? `<div class="capa ${c}"><h3>${ico(i)}${t}</h3><ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+// Historias cortas entre una parada y la siguiente
+const camino = p => p.on_the_way.length ? `<section class="camino"><h2>De camino a ${esc(data.places[p.order].name)}</h2><p>${p.on_the_way.length === 1 ? 'Una historia que os queda' : p.on_the_way.length + ' historias que os quedan'} de paso.</p><button class="btn alt" type="button" data-play="camino:${p.id}"></button>
+  <div class="leer" data-leer="camino:${p.id}">${p.on_the_way.map((x, k) => `<article class="paso ${x.kind}" data-para="${k}"><p class="tipo">${ico(x.kind)}${TIPO[x.kind]}</p><h3>${esc(x.title)}</h3><p class="donde">${esc(x.where)}</p><p>${esc(x.text)}</p><p class="fte"><a href="${esc(x.source.url)}" target="_blank" rel="noopener">${esc(x.source.title)}</a>, ${esc(x.source.author)}</p></article>`).join('')}</div></section>` : '';
+const leyendas = p => p.legends.length ? `<section>${capa('l', 'leyenda', p.legends.length > 1 ? 'Leyendas' : 'Leyenda', p.legends)}</section>` : '';
 const leer = p => `<div class="leer" data-leer="${p.id}">${p.narration.map((t, k) => `<p data-para="${k}">${esc(t)}</p>`).join('')}</div>`;
 function vFicha(p) {
   const v = store.has('visited', p.id), f = store.has('fav', p.id), prev = data.places[p.order - 2], next = data.places[p.order], n = nav(p), near = data.extras.filter(x => x.near === p.id);
   return `<article class="ficha" data-z="${p.zone}"><header class="cab">${p.photo ? `<button class="ver" type="button" data-foto="-1" aria-label="Ver la foto completa de ${esc(p.name)}">${img(p, true, 'Foto de ' + p.name)}</button><p class="cred">${credito(p.photo)}</p>` : dibujo(p)}<div class="cab-t"><a class="volver" href="#paradas">${ico('ant')}Paradas</a><h1>${esc(p.name)}</h1><p class="tag">${esc(p.tagline)}</p>
     <ul class="meta"><li>${ico('ruta')}Parada ${p.order} de ${data.places.length}</li><li>${ico(p.kind)}${data.kinds[p.kind]}</li><li>${ico('reloj')}${p.visit_minutes} min de visita</li></ul></div></header>
-  <div class="cuerpo"><div class="acciones"><button class="btn ancho" type="button" data-play="${p.id}"></button>
+  <div class="cuerpo"><div class="acciones"><button class="btn" type="button" data-play="${p.id}"></button><button class="btn sol" type="button" data-modoleer="${p.id}">${ico('leer')}Leer</button>
     <button class="btn alt${v ? ' hecho' : ''}" type="button" data-visit="${p.id}" aria-pressed="${v}">${ico('check')}${v ? 'Visitada' : 'Marcar visitada'}</button>
     <button class="btn alt" type="button" data-fav="${p.id}" aria-pressed="${f}">${ico(f ? 'favon' : 'fav')}${f ? 'En favoritas' : 'Guardar'}</button></div>
   <p class="intro">${esc(p.intro)}</p>
+  ${leer(p)}${leyendas(p)}
+  <section><h2>Curiosidades</h2><ul class="curio">${p.curiosities.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
   <section><h2>Qué mirar</h2><p>Marcad lo que vayáis encontrando.</p><ul class="mirar">${p.look_for.map((x, k) => `<li><label><input type="checkbox" data-found="${p.id}:${k}" ${store.has('found', p.id + ':' + k) ? 'checked' : ''}><span><b>${esc(x.title)}</b>${esc(x.text)}</span></label></li>`).join('')}</ul>${p.detail_photos.map((f, k) => `<figure class="detalle"><button class="ver" type="button" data-foto="${k}" aria-label="Ampliar: ${esc(f.caption)}"><img src="${f.file}" alt="${esc(f.caption)}" width="${f.w}" height="${f.h}" loading="lazy"></button><figcaption>${esc(f.caption)}<small>${credito(f)}</small></figcaption></figure>`).join('')}</section>
   ${p.id === 'sagrada_familia' ? cuadro() : ''}
-  <section><h2>La narración, para leer</h2><p>Unos ${num(p.audio_minutes)} minutos. Toca un párrafo para escucharlo desde ahí.</p>${leer(p)}</section>
-  <section><h2>Hechos documentados</h2><ol class="crono">${p.history.map(h => `<li><b>${esc(h.date)}</b><span>${esc(h.text)}</span></li>`).join('')}</ol></section>
-  <section><h2>Curiosidades</h2><ul class="curio">${p.curiosities.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
-  ${p.interpretations.length + p.legends.length + p.doubts.length ? `<section><h2>Lo que no es un hecho</h2>${capa('i', 'idea', 'Interpretación', p.interpretations)}${capa('l', 'leyenda', 'Leyenda popular', p.legends)}${capa('d', 'duda', 'Dudas y correcciones', p.doubts)}</section>` : ''}
+  ${camino(p)}
+  <section><h2>Para saber más</h2><details><summary>Fechas clave</summary><ol class="crono">${p.history.map(h => `<li><b>${esc(h.date)}</b><span>${esc(h.text)}</span></li>`).join('')}</ol></details>
+  ${p.interpretations.length + p.doubts.length ? `<details><summary>Interpretaciones y dudas</summary>${capa('i', 'idea', 'Interpretación', p.interpretations)}${capa('d', 'duda', 'Dudas y correcciones', p.doubts)}</details>` : ''}
+  <details><summary>Fuentes</summary><ul class="fuentes">${p.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><span>${esc(s.author)}. Consulta: 1 de enero de 2027</span></li>`).join('')}</ul></details></section>
   ${near.length ? `<section><h2>A un paso</h2><ul class="curio">${near.map(x => `<li><b>${esc(x.name)}.</b> ${esc(x.text)} <a href="${nav(x).google}" target="_blank" rel="noopener">Cómo llegar</a></li>`).join('')}</ul></section>` : ''}
   <section><h2>Para la visita</h2><div class="practica"><p>${esc(p.address)}. ${away(p)}</p><p>${esc(p.practical.access)}</p><p>${esc(p.practical.hours)}${p.practical.url ? ` <a href="${p.practical.url}" target="_blank" rel="noopener">Web oficial</a>` : ''}</p><p>Última comprobación: 1 de enero de 2027.</p></div>
     <div class="row" style="margin-top:12px"><a class="btn" href="${n.google}" target="_blank" rel="noopener">${ico('ir')}Google Maps</a><a class="btn alt" href="${n.apple}" target="_blank" rel="noopener">Apple Maps</a><a class="btn alt" href="${n.osm}" target="_blank" rel="noopener">OpenStreetMap</a><button class="btn alt" type="button" data-onmap="${p.id}">${ico('mapa')}Ver en el mapa</button></div></section>
-  <section><h2>Fuentes</h2><ul class="fuentes">${p.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><span>${esc(s.author)}. Consulta: 1 de enero de 2027</span></li>`).join('')}</ul></section>
   <nav class="pn" aria-label="Otras paradas">${prev ? `<a href="#${slug(prev.id)}"><small>Anterior</small>${esc(prev.name)}</a>` : '<span></span>'}${next ? `<a href="#${slug(next.id)}"><small>Siguiente, a ${km(p.next_leg_m)}</small>${esc(next.name)}</a>` : '<a href="#progreso"><small>Fin de la ruta</small>Ver tu progreso</a>'}</nav></div></article>`;
 }
 const MAGIC = [1, 14, 14, 4, 11, 7, 6, 9, 8, 10, 10, 5, 13, 2, 3, 15];
 const cuadro = () => `<section><h2>Juego: sumar 33</h2><p>Estos son los números de la fachada de la Pasión. Toca casillas y busca combinaciones que sumen 33. Hay muchas más que las filas y las columnas.</p><div class="cuadro" role="group" aria-label="Cuadrado de números">${MAGIC.map((n, i) => `<button class="celda" type="button" data-cell="${i}" aria-pressed="false">${n}</button>`).join('')}</div><p class="suma" role="status">Suma: 0</p></section>`;
 function vAudio() {
   const p = current(), next = data.places[p.order], prev = data.places[p.order - 2];
-  return `<div class="page" data-z="${p.zone}"><h1>Audioguía</h1><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
-    <div class="trans"><button class="redondo" type="button" data-skip="-1" aria-label="Párrafo anterior">${ico('ant')}</button><button class="redondo pp" type="button" data-play="${p.id}" data-solo></button><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button></div></div></div>
-  <div class="row" style="margin:16px 0 26px"><a class="btn alt" href="${nav(p).google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><a class="btn alt" href="#${slug(p.id)}">Ver la ficha</a>${prev ? `<button class="btn alt" type="button" data-go="${prev.id}">${ico('ant')}Anterior</button>` : ''}</div>
-  <h2 style="margin-bottom:8px">Para leer</h2>${leer(p)}
+  const oir = store.get('modo') !== 'leer';
+  return `<div class="page guia${oir ? '' : ' lectura'}" data-z="${p.zone}"><h1 class="oculto">Guía</h1><div class="modo" role="group" aria-label="Cómo seguir la guía"><button type="button" data-modo="escuchar" aria-pressed="${oir}">${ico('audioguia')}Escuchar</button><button type="button" data-modo="leer" aria-pressed="${!oir}">${ico('leer')}Leer</button></div><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
+    ${oir ? `<div class="trans"><button class="redondo" type="button" data-skip="-1" aria-label="Párrafo anterior">${ico('ant')}</button><button class="redondo pp" type="button" data-play="${p.id}" data-solo></button><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button></div>` : ''}</div></div>
+  <div class="row" style="margin:16px 0 22px"><a class="btn alt" href="${nav(p).google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><a class="btn alt" href="#${slug(p.id)}">Ver la ficha</a>${prev ? `<button class="btn alt" type="button" data-go="${prev.id}">${ico('ant')}Anterior</button>` : ''}</div>
+  <p class="intro">${esc(p.intro)}</p>${leer(p)}${leyendas(p)}${camino(p)}
   <div style="margin-top:26px">${next ? `<p><b>Siguiente parada:</b> ${esc(next.name)}, a ${km(p.next_leg_m)} (${mins(Math.max(1, p.next_leg_m / 70))} caminando).</p>` : '<p><b>Última parada.</b> Habéis llegado al final de la ruta.</p>'}<button class="btn" style="width:100%" type="button" data-done="${p.id}">${ico('check')}${next ? 'Hecho, ir a la siguiente' : 'Terminar la ruta'}</button></div></div>`;
 }
 function vProgreso() {
@@ -133,18 +143,18 @@ function paintAudio() {
   document.querySelectorAll('[data-play]').forEach(b => { const mine = on && a.place.id === b.dataset.play, pl = mine && a.state === 'playing'; const t = pl ? 'Pausar' : mine ? 'Continuar' : 'Escuchar'; b.innerHTML = ico(pl ? 'pause' : 'play') + ('solo' in b.dataset || b.closest('.map-card') && !t ? '' : t); b.setAttribute('aria-label', t); });
   document.querySelectorAll('[data-skip]').forEach(b => { b.disabled = !on; });
   document.querySelectorAll('[data-para]').forEach(el => el.classList.toggle('on', !!on && el.parentElement.dataset.leer === a.place.id && +el.dataset.para === a.para));
-  document.body.classList.toggle('playing', !!on); bar.hidden = !on;
-  if (on) bar.innerHTML = `<div class="barra"><i style="width:${a.progress * 100}%"></i></div><button class="redondo pp" type="button" data-toggle aria-label="${a.state === 'playing' ? 'Pausar' : 'Continuar'}">${ico(a.state === 'playing' ? 'pause' : 'play')}</button><a class="t" href="#${slug(a.place.id)}"><b>${esc(a.place.name)}</b><small>${a.state === 'playing' ? 'Párrafo' : 'En pausa, párrafo'} ${a.para + 1} de ${a.place.narration.length}</small></a><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button><button class="redondo" type="button" data-stop aria-label="Detener">${ico('stop')}</button>`;
+  document.querySelectorAll('[data-leer]').forEach(el => el.classList.toggle('suena', !!on && el.dataset.leer === a.place.id)); document.body.classList.toggle('playing', !!on); bar.hidden = !on;
+  if (on) bar.innerHTML = `<div class="barra"><i style="width:${a.progress * 100}%"></i></div><button class="redondo pp" type="button" data-toggle aria-label="${a.state === 'playing' ? 'Pausar' : 'Continuar'}">${ico(a.state === 'playing' ? 'pause' : 'play')}</button><a class="t" href="#${slug(a.place.base || a.place.id)}"><b>${esc(a.place.name)}</b><small>${a.state === 'playing' ? 'Párrafo' : 'En pausa, párrafo'} ${a.para + 1} de ${a.place.narration.length}</small></a><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button><button class="redondo" type="button" data-stop aria-label="Detener">${ico('stop')}</button>`;
 }
 audio.onchange = paintAudio;
-audio.onerror = () => toast('Este dispositivo no ha podido leer el texto en voz alta. La narración completa está en la ficha, para leer.');
-audio.onfinish = p => toast(`Fin de la narración de ${p.name}`);
+audio.onerror = () => toast('Este dispositivo no ha podido leer el texto en voz alta. Puedes seguir la guía leyendo: el texto es el mismo.');
+audio.onfinish = p => toast(!p.base && p.on_the_way.length ? `Ahora, de camino: ${p.on_the_way[0].title}` : 'Fin de la narración');
 
 /* ---------- Mapa ---------- */
 function card(p, x) {
   const el = $('.map-card'); el.hidden = !p && !x; if (el.hidden) return; const n = nav(p || x);
   el.dataset.z = p ? p.zone : 'eixample'; el.style.gridTemplateColumns = p ? '' : '1fr';
-  el.innerHTML = (p ? img(p) : '') + `<div><h3>${p ? p.order + '. ' : ''}${esc((p || x).name)}</h3><p>${esc(p ? p.tagline : x.text)}${p ? `. ${p.visit_minutes} min.` : ''}</p><div class="row">${p ? `<button class="btn" type="button" data-play="${p.id}"></button><a class="btn alt" href="#${slug(p.id)}">Ver ficha</a>` : ''}<a class="btn alt" href="${n.google}" target="_blank" rel="noopener">${p ? 'Ir' : 'Cómo llegar'}</a></div></div><button class="icon-btn x" type="button" data-close aria-label="Cerrar">${ico('x')}</button>`; paintAudio();
+  el.innerHTML = (p ? img(p) : '') + `<div><h3>${p ? p.order + '. ' : ''}${esc((p || x).name || x.title)}</h3><p>${esc(p ? p.tagline : x.text)}${p ? `. ${p.visit_minutes} min.` : ''}</p><div class="row">${p ? `<button class="btn" type="button" data-play="${p.id}"></button><a class="btn alt" href="#${slug(p.id)}">Ver ficha</a>` : ''}<a class="btn alt" href="${n.google}" target="_blank" rel="noopener">${p ? 'Ir' : 'Cómo llegar'}</a></div></div><button class="icon-btn x" type="button" data-close aria-label="Cerrar">${ico('x')}</button>`; paintAudio();
 }
 async function locate() {
   toast('Buscando tu ubicación…');
@@ -167,11 +177,13 @@ const applySize = () => document.documentElement.style.setProperty('--escala', s
 document.addEventListener('click', ev => {
   const t = ev.target.closest('button,a,[data-para]'); if (!t) return; const s = t.dataset;
   if (s.start) { store.set('current', s.start); }
-  if (s.play) { store.set('current', s.play); audio.toggle(P(s.play)); }
+  if (s.play) { store.set('current', s.play.replace('camino:', '')); audio.toggle(P(s.play)); }
   else if ('toggle' in s) audio.toggle(audio.place);
   else if ('stop' in s) audio.stop();
   else if (s.skip) audio.skip(+s.skip);
-  else if (s.para) { if (!getSelection()?.toString()) { const p = P(t.parentElement.dataset.leer); store.set('current', p.id); audio.play(p, +s.para); } }
+  else if (s.para) { if (t.parentElement.classList.contains('suena') && !getSelection()?.toString()) audio.play(audio.place, +s.para); }
+  else if (s.modoleer) { store.set('current', s.modoleer); store.set('modo', 'leer'); go('audioguia'); }
+  else if (s.modo) { if (s.modo === 'leer') audio.stop(); store.set('modo', s.modo); route(); }
   else if (s.visit) { const on = store.toggle('visited', s.visit); rerender(); toast(on ? 'Parada marcada como visitada' : 'Parada pendiente de nuevo'); }
   else if (s.fav) { const on = store.toggle('fav', s.fav); rerender(); toast(on ? 'Guardada en favoritas' : 'Quitada de favoritas'); }
   else if (s.go) { audio.stop(); store.set('current', s.go); route(); }

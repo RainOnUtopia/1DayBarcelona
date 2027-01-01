@@ -30,7 +30,7 @@ export function createMap(data, base, onPick) {
   L.polyline(line, { color: '#fff', weight: 9, opacity: .95, interactive: false }).addTo(map);
   cuts.map((c, i) => [c, i]).reverse().forEach(([c, i]) => L.polyline(c, { color: css('--' + data.places[i + 1].zone), weight: 5, interactive: false }).addTo(map));
   // Puntos cercanos
-  data.extras.forEach(x => L.marker([x.lat, x.lon], { icon: L.divIcon({ className: 'extra', iconSize: [30, 30] }), title: x.name, alt: x.name, zIndexOffset: -500 }).addTo(map).on('click', () => onPick(null, x)));
+  [...data.extras, ...data.places.flatMap(p => p.on_the_way).filter(x => x.lat)].forEach(x => L.marker([x.lat, x.lon], { icon: L.divIcon({ className: 'extra', iconSize: [30, 30] }), title: x.name || x.title, alt: x.name || x.title, zIndexOffset: -500 }).addTo(map).on('click', () => onPick(null, x)));
   // Paradas
   const pins = data.places.map(p => {
     const m = L.marker([p.lat, p.lon], { title: `${p.order}. ${p.name}`, alt: `Parada ${p.order}: ${p.name}`, keyboard: true }).on('click', () => onPick(p)); m.place = p; m.tie = L.polyline([], { color: '#14211F', weight: 2, interactive: false }).addTo(map); return m;
