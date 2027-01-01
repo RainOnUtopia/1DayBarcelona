@@ -1,0 +1,3090 @@
+{
+ "title": "Barcelona, paso a paso",
+ "subtitle": "Barcelona histórica: del Modernisme al Mediterráneo",
+ "language": "es",
+ "updated": "2027-01-01",
+ "total_distance_m": 10459,
+ "visit_minutes": 270,
+ "zones": [
+  {
+   "id": "eixample",
+   "name": "Eixample modernista"
+  },
+  {
+   "id": "rambla",
+   "name": "La Rambla"
+  },
+  {
+   "id": "gotic",
+   "name": "Barri Gòtic"
+  },
+  {
+   "id": "mar",
+   "name": "El puerto y el Born"
+  },
+  {
+   "id": "ciutadella",
+   "name": "La Ciutadella"
+  },
+  {
+   "id": "final",
+   "name": "Hacia la Sagrada Família"
+  }
+ ],
+ "kinds": {
+  "casa": "Arquitectura",
+  "plaza": "Plazas y paseos",
+  "templo": "Templos",
+  "romana": "Huella romana",
+  "arte": "Arte y monumentos",
+  "memoria": "Memoria",
+  "parque": "Parque y mar",
+  "barrio": "Vida de barrio"
+ },
+ "route_order": [
+  "passeig_gracia",
+  "casa_batllo",
+  "casa_amatller",
+  "casa_lleo_morera",
+  "la_pedrera",
+  "placa_catalunya",
+  "canaletes",
+  "liceu",
+  "miro_mosaic",
+  "boqueria",
+  "catedral",
+  "casa_ardiaca",
+  "pont_bisbe",
+  "placa_rei",
+  "temple_august",
+  "sant_felip_neri",
+  "port_vell",
+  "santa_maria_mar",
+  "fossar_moreres",
+  "ciutadella",
+  "cascada",
+  "mamut",
+  "arc_triomphe",
+  "triangle_friki",
+  "sagrada_familia"
+ ],
+ "places": [
+  {
+   "photo": {
+    "file": "fotos/passeig_gracia.jpg",
+    "thumb": "fotos/passeig_gracia-s.jpg",
+    "w": 1050,
+    "h": 1400,
+    "position": "50% 60%",
+    "author": "Andrew (Laziale93)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Via_Barcelona_Casa_Mil%C3%A0.JPG"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/panot.jpg",
+     "thumb": "fotos/panot-s.jpg",
+     "w": 960,
+     "h": 720,
+     "position": "50% 50%",
+     "author": "Canaan",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Panot_Gaud%C3%AD.JPG",
+     "caption": "Las losas hexagonales del paseo, con relieves marinos."
+    },
+    {
+     "file": "fotos/eixample_aire.jpg",
+     "thumb": "fotos/eixample_aire-s.jpg",
+     "w": 960,
+     "h": 720,
+     "position": "50% 50%",
+     "author": "Alhzeiia",
+     "license": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eixample_aire.jpg",
+     "caption": "El Eixample desde el aire: manzanas con las esquinas cortadas."
+    }
+   ],
+   "id": "passeig_gracia",
+   "order": 1,
+   "name": "Passeig de Gràcia",
+   "category": "avenue",
+   "kind": "plaza",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, a la altura de Consell de Cent",
+   "lat": 41.390866,
+   "lon": 2.166099,
+   "coordinates_source": "OpenStreetMap vía OSRM (punto sobre la calle), 2027-01-01",
+   "visit_minutes": 20,
+   "audio_minutes": 2.0,
+   "next_leg_m": 209,
+   "tagline": "De camino entre huertos a escaparate de la burguesía",
+   "intro": "Empezamos en la avenida que unía Barcelona con la villa de Gràcia. En menos de un siglo pasó de ser un camino rural a reunir, en unas pocas manzanas, las casas más ambiciosas del Modernisme. Aquí conviene mirar hacia arriba, pero también al suelo.",
+   "narration": [
+    "Bienvenidos. Antes de caminar, buscad un sitio tranquilo en la acera y mirad a los dos lados. Estáis en una avenida de cuarenta y dos metros de ancho. Hace doscientos años, aquí no había ciudad: había huertos, casas de campo y un camino, el antiguo camino de Jesús, que llevaba de Barcelona a la villa de Gràcia.",
+    "Barcelona estaba entonces encerrada dentro de sus murallas. En mil ochocientos veintisiete se inauguró aquí un paseo ancho y llano, y la gente salía de la ciudad para respirar. Había cafés, salas de baile, atracciones y teatros de verano. Los ricos lucían caballos y carruajes. Era, en cierto modo, el parque de ocio de la época.",
+    "Todo cambió cuando, en mil ochocientos cincuenta y cuatro, empezaron a derribarse las murallas. El ingeniero Ildefons Cerdà dibujó una ciudad nueva: una cuadrícula de manzanas de algo más de ciento trece metros de lado, con las esquinas cortadas en diagonal. Esos cortes se llaman chaflanes, y servían para ver mejor en los cruces. El plan se aprobó en medio de una fuerte polémica, porque el Ayuntamiento prefería otro proyecto.",
+    "Al principio, el paseo se llenó de casas bajas con jardín. Pero entre mil novecientos y mil novecientos catorce la burguesía industrial quiso algo más: pisos, prestigio y una fachada que nadie pudiera olvidar. Y contrató a los mejores. Gaudí, Domènech i Montaner y Puig i Cadafalch trabajaron aquí, casi puerta con puerta.",
+    "Fijaos ahora en los bancos blancos con una farola de hierro que se retuerce sobre ellos. Mucha gente los atribuye a Gaudí. No son suyos: los diseñó Pere Falqués en mil novecientos seis. Lo que sí nace de Gaudí está bajo vuestros pies: unas losas hexagonales con dibujos del mar. Hacen falta varias juntas para ver el pulpo, la caracola y la estrella.",
+    "Cuando estéis listos, subid unos metros. Os esperan tres casas muy distintas en una misma manzana."
+   ],
+   "history": [
+    {
+     "date": "1827",
+     "text": "Se inaugura el paseo arbolado entre Barcelona y Gràcia, con 42 metros de ancho."
+    },
+    {
+     "date": "1854",
+     "text": "Empieza el derribo de las murallas de Barcelona."
+    },
+    {
+     "date": "1859-1860",
+     "text": "Se aprueba el plan de Eixample de Ildefons Cerdà, en contra del proyecto de Antoni Rovira i Trias que defendía el Ayuntamiento."
+    },
+    {
+     "date": "1900-1914",
+     "text": "La avenida se consolida como gran eje residencial burgués, con obras de los arquitectos modernistas."
+    },
+    {
+     "date": "1906",
+     "text": "Pere Falqués diseña los bancos-farola de trencadís y hierro forjado."
+    }
+   ],
+   "curiosities": [
+    "Los bancos-farola son de Pere Falqués, no de Gaudí, aunque la confusión es muy común.",
+    "Las losas hexagonales se diseñaron para la Casa Batlló, pero acabaron en las cocinas de La Pedrera. Más tarde se adaptaron para pavimentar el paseo.",
+    "Ya tenía alumbrado de gas en 1853, antes de que cayeran las murallas.",
+    "Durante la República se llamó Francesc Pi i Margall."
+   ],
+   "look_for": [
+    {
+     "title": "Las losas del mar",
+     "text": "Mira al suelo: busca hexágonos con relieve y junta varios para reconocer un pulpo, una caracola y una estrella de mar."
+    },
+    {
+     "title": "Los bancos-farola",
+     "text": "Asiento blanco de cerámica troceada y, encima, un brazo de hierro forjado con formas vegetales."
+    },
+    {
+     "title": "El chaflán",
+     "text": "En cualquier cruce, comprueba que las esquinas están cortadas a 45 grados."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Aceras anchas y llanas. Mucho tránsito de peatones y bicicletas en los cruces.",
+    "hours": "Espacio público, siempre abierto.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Passeig de Gràcia",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Passeig_de_Gràcia",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Plan Cerdá",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Plan_Cerdá",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Fer mercats, fer ciutat",
+     "author": "El Born Centre de Cultura i Memòria, Ajuntament de Barcelona",
+     "url": "https://elbornculturaimemoria.barcelona.cat/wp-content/uploads/2017/03/BR_FER-MERCATS_FER-CIUTAT_CAT.pdf",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/casa_batllo.jpg",
+    "thumb": "fotos/casa_batllo-s.jpg",
+    "w": 1136,
+    "h": 1400,
+    "position": "50% 38%",
+    "author": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg"
+   },
+   "detail_photos": [],
+   "id": "casa_batllo",
+   "order": 2,
+   "name": "Casa Batlló",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, 43",
+   "lat": 41.39158,
+   "lon": 2.16492,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 99,
+   "tagline": "La casa que Gaudí se negó a derribar",
+   "intro": "No es un edificio nuevo, sino una reforma radical. Entre 1904 y 1906 Gaudí convirtió una casa corriente de 1877 en una fachada que parece viva: huesos, antifaces, escamas y miles de fragmentos de color que cambian con la luz.",
+   "narration": [
+    "Alejaos un poco de la fachada, mejor hasta el otro lado del paseo, y dejad que la vista suba despacio. Debajo de esta piel de colores hay una casa normal, construida en mil ochocientos setenta y siete por Emili Sala.",
+    "Josep Batlló, empresario textil, la compró a principios del siglo veinte. Se llegó a plantear derribarla, pero Gaudí propuso otra cosa: transformarla por completo sin tirarla abajo. Entre mil novecientos cuatro y mil novecientos seis cambió la fachada, redistribuyó el interior, amplió el patio de luces y añadió una cubierta que no se parecía a ninguna otra.",
+    "Empezad por abajo. En la primera planta, la piedra parece blanda, casi como arcilla, y las columnas delgadas recuerdan a huesos. Por eso la llamaron la casa de los huesos. También le pusieron otro mote, la casa de los bostezos, por esas grandes aberturas ovaladas.",
+    "Subid un poco más. Los balcones parecen antifaces, con dos huecos para los ojos. Y toda la pared central está cubierta de vidrio y cerámica. No es un color plano: cambia según la hora, el sol o la lluvia. Si volvéis por la tarde, no será la misma casa.",
+    "Arriba del todo, el tejado se curva como el lomo de un animal, con piezas de cerámica que parecen escamas. A un lado se levanta una torre con una cruz de cuatro brazos.",
+    "Aquí llega la pregunta inevitable: ¿es un dragón? Muchos ven a Sant Jordi clavando su lanza en la bestia, y los huesos serían las víctimas. Es una lectura preciosa y muy extendida. Pero es una interpretación, no una explicación demostrada de Gaudí. Otros ven un carnaval, con máscaras y confeti. Elegid la vuestra: la casa aguanta las dos."
+   ],
+   "history": [
+    {
+     "date": "1877",
+     "text": "Emili Sala Cortés construye el edificio original."
+    },
+    {
+     "date": "1903",
+     "text": "Lo adquiere Josep Batlló, industrial textil."
+    },
+    {
+     "date": "1904-1906",
+     "text": "Reforma integral dirigida por Antoni Gaudí, con colaboradores como Josep Maria Jujol."
+    },
+    {
+     "date": "1969",
+     "text": "Se declara monumento histórico-artístico."
+    },
+    {
+     "date": "2005",
+     "text": "Entra en la lista del Patrimonio Mundial de la UNESCO, dentro de las obras de Gaudí."
+    }
+   ],
+   "curiosities": [
+    "Popularmente se la ha llamado la casa de los huesos y la casa de los bostezos.",
+    "El constructor, Josep Bayó, volvió a trabajar con Gaudí en La Pedrera.",
+    "Forma parte de la «manzana de la discordia»: varias casas modernistas de autores distintos compitiendo en la misma acera.",
+    "En primavera, por Sant Jordi, los balcones suelen decorarse con rosas rojas."
+   ],
+   "look_for": [
+    {
+     "title": "Los antifaces",
+     "text": "Balcones claros de las plantas altas, con dos aberturas como ojos."
+    },
+    {
+     "title": "Los huesos",
+     "text": "Columnas finas de piedra en la planta noble, con un ensanchamiento como una articulación."
+    },
+    {
+     "title": "El lomo",
+     "text": "Cerámica curva en la cubierta, con tonos que cambian de un extremo al otro."
+    },
+    {
+     "title": "La cruz",
+     "text": "Cuatro brazos abiertos en lo alto de la torre de la izquierda."
+    }
+   ],
+   "interpretations": [
+    "La lectura de Sant Jordi y el dragón (tejado como lomo, torre como lanza, balcones como calaveras) está muy difundida, pero no hay constancia de que Gaudí la explicara así.",
+    "Otra lectura habitual ve una fiesta de Carnaval: antifaces en los balcones, confeti en la pared y un sombrero de arlequín en la cubierta."
+   ],
+   "legends": [
+    "Según la tradición catalana, Sant Jordi mató a un dragón que aterrorizaba a un pueblo y de la sangre brotó un rosal. Es una leyenda popular, no un episodio histórico."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "La fachada se ve bien desde la acera de enfrente. Suele haber colas y grupos en la puerta.",
+    "hours": "Visita interior de pago. Consulta horarios y entradas en la web oficial.",
+    "url": "https://www.casabatllo.es/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Historia de la Casa Batlló",
+     "author": "Casa Batlló (web oficial)",
+     "url": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/history/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Batlló",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/casa-batllo",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Batlló (dosier)",
+     "author": "Turisme de Barcelona",
+     "url": "https://www.barcelonaturisme.com/files/11316-56-arxiuCAT/Casa_Batllo_Gaudi_barcelona.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Batlló",
+     "author": "Fundació Catalunya-La Pedrera",
+     "url": "https://www.lapedrera.com/en/work-antoni-gaudi/casa-batllo/",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/casa_amatller.jpg",
+    "thumb": "fotos/casa_amatller-s.jpg",
+    "w": 937,
+    "h": 1400,
+    "position": "50% 30%",
+    "author": "Elisa.rolle",
+    "license": "CC BY-SA 3.0 es",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Amatller%2C_2013.JPG"
+   },
+   "detail_photos": [],
+   "id": "casa_amatller",
+   "order": 3,
+   "name": "Casa Amatller",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, 41",
+   "lat": 41.391449,
+   "lon": 2.165009,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 46,
+   "tagline": "Un palacio gótico para un chocolatero",
+   "intro": "Pegada a la Casa Batlló, pero de otro mundo. Josep Puig i Cadafalch la reformó entre 1898 y 1900 para Antoni Amatller, fabricante de chocolate. Mezcló gótico catalán con un remate escalonado propio de los Países Bajos.",
+   "narration": [
+    "No hace falta caminar: solo girad la cabeza. Justo al lado de las curvas de Gaudí está esta fachada plana que termina en escalones, como una casa de Ámsterdam perdida en el Mediterráneo.",
+    "Su dueño, Antoni Amatller, fabricaba chocolate. También coleccionaba arte y era un fotógrafo aficionado muy serio. En mil ochocientos noventa y ocho compró un edificio sin gracia y encargó la reforma a un arquitecto joven, Josep Puig i Cadafalch. Entre las peticiones había una poco habitual: un taller de fotografía en la azotea.",
+    "Puig i Cadafalch imaginó un palacio gótico dentro de una casa urbana. La planta baja es de piedra, con puertas de arco apuntado. Por encima, la pared está cubierta de esgrafiados, esos dibujos hechos rascando una capa de yeso, muy típicos de Cataluña. Y arriba, el remate escalonado cubierto de cerámica de colores.",
+    "Ahora acercaos a las puertas con paciencia. El escultor Eusebi Arnau llenó la piedra de pequeñas historias. Junto a la entrada está Sant Jordi peleando con el dragón. Y hay alusiones al propietario: a su apellido, a su oficio, a sus aficiones. Amatller suena a almendro, ametller en catalán, así que buscad ramas de almendro.",
+    "Cuando se terminó, en mil novecientos, la Casa Batlló que veis al lado todavía no existía. Esta fue la primera gran reforma modernista de la manzana, la que encendió la competición. Seis años después, Gaudí respondió con su dragón, o con su carnaval.",
+    "La hija de Amatller, Teresa, vivió aquí hasta mil novecientos sesenta. Gracias a ella existe el instituto de historia del arte que todavía ocupa la casa. Un final generoso para una fortuna hecha de cacao."
+   ],
+   "history": [
+    {
+     "date": "1875",
+     "text": "Antoni Robert proyecta el edificio original para Maria Martorell."
+    },
+    {
+     "date": "1898",
+     "text": "Antoni Amatller compra la finca y encarga la reforma a Puig i Cadafalch."
+    },
+    {
+     "date": "1900",
+     "text": "Termina la obra, seis años antes que la vecina Casa Batlló."
+    },
+    {
+     "date": "1942",
+     "text": "Teresa Amatller impulsa el Institut Amatller d'Art Hispànic."
+    }
+   ],
+   "curiosities": [
+    "La azotea incluía un estudio fotográfico para el propietario.",
+    "El remate escalonado es un préstamo de la arquitectura de los Países Bajos.",
+    "En la obra colaboraron el escultor Alfons Juyol, el mismo que talló el buzón de la Casa de l'Ardiaca, y el ebanista Gaspar Homar.",
+    "La planta principal se ha conservado como casa museo."
+   ],
+   "look_for": [
+    {
+     "title": "El remate escalonado",
+     "text": "En lo más alto, perfil de escalera con cerámica de colores."
+    },
+    {
+     "title": "Sant Jordi y el dragón",
+     "text": "Junto a las puertas de la planta baja, tallado por Eusebi Arnau."
+    },
+    {
+     "title": "Los esgrafiados",
+     "text": "Dibujos claros sobre la pared, del primer piso hacia arriba."
+    },
+    {
+     "title": "Los animales",
+     "text": "Recorre las ménsulas y los marcos de las ventanas: hay pequeñas figuras escondidas."
+    }
+   ],
+   "interpretations": [
+    "Muchas figuras aluden al propietario: su apellido (ametller, almendro), su industria y sus aficiones."
+   ],
+   "legends": [],
+   "doubts": [
+    "El material inicial hablaba de referencias «flamencas». Las fuentes consultadas señalan en concreto los Países Bajos como origen del remate."
+   ],
+   "practical": {
+    "access": "Fachada visible desde la acera. Entrada a pie de calle.",
+    "hours": "Visita interior de pago. Consulta la web oficial.",
+    "url": "https://amatller.org/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Casa Amatller",
+     "author": "Ajuntament de Barcelona, meet.barcelona",
+     "url": "https://meet.barcelona.cat/en/discover-barcelona/districts/eixample/casa-amatller",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Amatller, Centre d'Art Amatller",
+     "author": "Ruta del Modernisme",
+     "url": "https://rutadelmodernisme.com/?p=914",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Amatller",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Casa_Amatller",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/casa_lleo_morera.jpg",
+    "thumb": "fotos/casa_lleo_morera-s.jpg",
+    "w": 1077,
+    "h": 1400,
+    "position": "50% 25%",
+    "author": "Kwong Yee Cheng",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CasaLleoMorera-Full.jpg"
+   },
+   "detail_photos": [],
+   "id": "casa_lleo_morera",
+   "order": 4,
+   "name": "Casa Lleó i Morera",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, 35",
+   "lat": 41.391244,
+   "lon": 2.165528,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 599,
+   "tagline": "Leones, moreras y cuatro damas modernas",
+   "intro": "En la esquina de la manzana, Lluís Domènech i Montaner reunió a más de cuarenta artistas y artesanos. El resultado ganó el premio municipal de arquitectura. Después llegó una mutilación que todavía duele: unas esculturas rotas a golpes en la acera.",
+   "narration": [
+    "Estamos en el chaflán. Mirad cómo el templete de arriba, ligero y redondo, marca la esquina como si fuera la proa de un barco. Es un truco: las dos fachadas son desiguales, y el arquitecto colocó la tribuna y la torre en el ángulo para que no se notara.",
+    "El encargo lo hizo una mujer, Francesca Morera, en mil novecientos dos. Había heredado el edificio de su tío y quiso transformarlo. Murió en mil novecientos cuatro, antes de verlo acabado, y su hijo Albert Lleó i Morera terminó la obra y le dio nombre.",
+    "El nombre está escrito en la piedra, pero en forma de jeroglífico. Lleó significa león, y morera es el árbol de las moras. Buscad leones y flores de morera en la decoración.",
+    "Domènech i Montaner no trabajaba solo. Reunió a escultores, mosaiquistas, vidrieros, ebanistas y ceramistas: más de cuarenta personas. Ese espíritu de equipo es una de las claves del Modernisme. En mil novecientos seis el Ayuntamiento le dio el premio al mejor edificio. De las tres casas famosas de la manzana, fue la única que lo ganó.",
+    "Buscad ahora a las cuatro damas de los balcones laterales del primer piso. Llevan en las manos los inventos más modernos de su tiempo: la fotografía, la electricidad, el fonógrafo y el teléfono. Es como si hoy esculpiéramos a alguien con un móvil.",
+    "Y una historia triste. En mil novecientos cuarenta y tres, al reformar la tienda de la planta baja, las esculturas modernistas de Eusebi Arnau se destruyeron a golpes de pico en esta misma acera. El portero salvó las cabezas y, tiempo después, las vendió a Salvador Dalí, que las colocó en su museo de Figueres. Lo que hoy veis abajo es, en parte, recuperación."
+   ],
+   "history": [
+    {
+     "date": "1864",
+     "text": "Se construye el edificio original."
+    },
+    {
+     "date": "1902",
+     "text": "Francesca Morera encarga la reforma a Lluís Domènech i Montaner."
+    },
+    {
+     "date": "1905",
+     "text": "Termina la obra, ya con Albert Lleó i Morera como propietario."
+    },
+    {
+     "date": "1906",
+     "text": "Gana el concurso anual de edificios artísticos del Ayuntamiento."
+    },
+    {
+     "date": "1943",
+     "text": "La reforma comercial de la planta baja destruye esculturas y ventanales."
+    },
+    {
+     "date": "1986-2008",
+     "text": "Sucesivas restauraciones recuperan pináculos, vidrieras y parte de la fachada."
+    }
+   ],
+   "curiosities": [
+    "El templete sufrió daños de ametralladora durante la Guerra Civil.",
+    "Las cabezas de las damas destruidas acabaron en el patio del Teatre-Museu Dalí de Figueres.",
+    "En la planta baja abrió en 1905 el estudio de Pau Audouard, retratista de la burguesía.",
+    "Parte del mobiliario original se conserva en el Museu Nacional d'Art de Catalunya."
+   ],
+   "look_for": [
+    {
+     "title": "Las cuatro damas",
+     "text": "Balcones laterales del primer piso: fotografía, electricidad, fonógrafo y teléfono."
+    },
+    {
+     "title": "Leones y moras",
+     "text": "En balcones y pilares, el apellido familiar convertido en decoración."
+    },
+    {
+     "title": "El templete",
+     "text": "Ocho pilares finos en lo alto del chaflán."
+    }
+   ],
+   "interpretations": [
+    "Cuatro bustos en los arcos del balcón central podrían representar a la familia propietaria, según algunos estudios."
+   ],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Visible desde la calle. Cruce con mucho tráfico: mejor mirar desde la acera.",
+    "hours": "El interior no siempre se puede visitar. Compruébalo antes.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Casa Lleó i Morera",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Casa_Lleó_i_Morera",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/la_pedrera.jpg",
+    "thumb": "fotos/la_pedrera-s.jpg",
+    "w": 1200,
+    "h": 935,
+    "position": "50% 50%",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg"
+   },
+   "detail_photos": [],
+   "id": "la_pedrera",
+   "order": 5,
+   "name": "Casa Milà, «La Pedrera»",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "eixample",
+   "address": "Passeig de Gràcia, 92",
+   "lat": 41.39527778,
+   "lon": 2.16166667,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 1236,
+   "tagline": "Una cantera en medio de la ciudad",
+   "intro": "Fue la última casa que Gaudí construyó antes de dedicarse por completo a la Sagrada Família. Su fachada ondula como un acantilado, los balcones parecen algas y el apodo, «la cantera», empezó siendo una burla.",
+   "narration": [
+    "Hemos subido unos seiscientos metros por el paseo y aquí está, ocupando toda la esquina: una masa de piedra que parece moverse. Recorredla con la mirada de un lado a otro. Cuesta encontrar una línea recta.",
+    "La encargaron Pere Milà y Roser Segimon, un matrimonio acomodado que quería vivir en la planta principal y alquilar el resto. Las obras empezaron en mil novecientos seis. Las fuentes dan fechas de final distintas, entre mil novecientos diez y mil novecientos doce, según qué se considere terminado.",
+    "A los vecinos les pareció un montón de rocas. La llamaron La Pedrera, que en catalán quiere decir la cantera. El mote era una broma cruel, pero el tiempo le dio la vuelta: hoy es el nombre que todo el mundo usa con cariño.",
+    "Mirad los balcones. El hierro está retorcido como algas o como chatarra enredada, y ninguno es igual al de al lado. Ahí se nota la mano de Josep Maria Jujol, uno de los colaboradores más creativos de Gaudí.",
+    "La fachada, aunque parezca pesadísima, no sostiene el edificio como un muro tradicional. El peso lo aguanta una estructura de pilares en el interior. Por eso las ventanas pueden ser tan grandes y la distribución de cada piso puede cambiar.",
+    "Desde la acera de enfrente podréis ver alguna de las chimeneas de la azotea, que parecen guerreros con casco. Nadie ha demostrado que Gaudí pensara en soldados; es lo que nuestros ojos ven.",
+    "Ahora toca volver a bajar por el paseo hasta Plaça de Catalunya. Son algo más de mil doscientos metros, todo recto y en ligera bajada. Aprovechad la otra acera y mirad las fachadas que no salen en las postales."
+   ],
+   "history": [
+    {
+     "date": "1906",
+     "text": "Comienzan las obras por encargo de Pere Milà y Roser Segimon."
+    },
+    {
+     "date": "1910-1912",
+     "text": "Finalización. Las fuentes difieren según la fase que se tome como cierre."
+    },
+    {
+     "date": "1987",
+     "text": "Se abre al público."
+    },
+    {
+     "date": "2013",
+     "text": "Pasa a manos de la Fundació Catalunya-La Pedrera."
+    }
+   ],
+   "curiosities": [
+    "«Pedrera» significa cantera en catalán: fue un apodo burlón antes de ser el nombre oficioso.",
+    "El edificio tenía unas veinte viviendas de alquiler, además del piso de los propietarios.",
+    "El constructor, Josep Bayó, había trabajado antes en la Casa Batlló.",
+    "Las losas hexagonales del paseo decoraban sus cocinas."
+   ],
+   "look_for": [
+    {
+     "title": "La ola",
+     "text": "La fachada entera ondula; síguela sin parpadear de una calle a la otra."
+    },
+    {
+     "title": "Las algas de hierro",
+     "text": "Barandillas de hierro forjado, todas distintas."
+    },
+    {
+     "title": "Los cascos",
+     "text": "Chimeneas y salidas de escalera en la azotea, visibles desde la acera de enfrente."
+    }
+   ],
+   "interpretations": [
+    "Las chimeneas suelen describirse como guerreros con casco. Es una impresión muy extendida, no una explicación documentada del autor."
+   ],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Fachada visible desde la acera. Es el punto más alto del paseo: si vais justos de fuerzas, se puede dejar para otro día y ahorrar unos 1,2 km de ida y vuelta.",
+    "hours": "Visita interior de pago. Consulta la web oficial.",
+    "url": "https://www.lapedrera.com/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Gaudí/BCN, guía de historia urbana",
+     "author": "MUHBA, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/museuhistoria/sites/default/files/activitats_pdf/2024-02/Gaudi%20%28CAT%29.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Modernisme: cronología",
+     "author": "Patrimoni Cultural, Generalitat de Catalunya",
+     "url": "https://patrimoni.gencat.cat/en/cronology/modernisme?page=2",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Milà",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Casa_Milà",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/placa_catalunya.jpg",
+    "thumb": "fotos/placa_catalunya-s.jpg",
+    "w": 500,
+    "h": 227,
+    "position": "50% 50%",
+    "author": "Tango7174",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catalunya_Barcelona1_tango7174.jpg"
+   },
+   "detail_photos": [],
+   "id": "placa_catalunya",
+   "order": 6,
+   "name": "Plaça de Catalunya",
+   "category": "square",
+   "kind": "plaza",
+   "zone": "rambla",
+   "address": "Plaça de Catalunya",
+   "lat": 41.387031,
+   "lon": 2.170079,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 224,
+   "tagline": "La bisagra entre dos ciudades",
+   "intro": "Aquí se encuentran la Barcelona de las murallas y la Barcelona del ensanche. Curiosamente, Cerdà no había previsto una gran plaza en este punto: primero la ocupó la gente, con cafés, teatros y barracas de feria, y después llegó el urbanismo.",
+   "narration": [
+    "Situaos en el centro de la plaza, lejos del tráfico. Hacia el mar empieza la ciudad antigua, con calles estrechas. Hacia la montaña, el Eixample, con sus calles rectas. Estáis justo en la bisagra.",
+    "Hasta mediados del siglo diecinueve, esto era una explanada fuera de las murallas, frente a una de las puertas principales. Llegaban caminos de los pueblos cercanos y se montaban mercados al aire libre.",
+    "Cuando cayeron las murallas, el plan de Ildefons Cerdà no preveía aquí una gran plaza. Él imaginaba el centro de la nueva ciudad en otro lugar, en Glòries. Pero la gente decidió antes que los planos. Se instalaron cafés, teatros, un circo y barracas de feria. Era un solar edificable, y a la vez el lugar donde todo el mundo quería estar.",
+    "Costó décadas ordenarlo. La primera urbanización empezó en mil novecientos dos. La forma actual llegó con la Exposición Internacional de mil novecientos veintinueve, entre proyectos discutidos, cambios de arquitecto y dimisiones. Alfonso Trece la inauguró en mil novecientos veintisiete, cuando las obras aún no habían terminado.",
+    "Para decorarla se convocó en mil novecientos veintisiete un concurso de escultura. Por eso, si paseáis por el borde, encontraréis un pequeño museo al aire libre. Buscad La diosa, de Josep Clarà, una figura de mujer arrodillada junto al agua, serena y pensativa. Y buscad el Pastor, de Pau Gargallo. Muchísima gente pasa al lado cada día sin verlos.",
+    "También es una plaza de celebraciones y protestas. En dos mil once acogió la acampada de los indignados.",
+    "Cuando terminéis, caminad hacia el lado del mar. Veréis el comienzo de La Rambla y, a la derecha, una fuente pequeña de hierro. Parece poca cosa, pero guarda una promesa."
+   ],
+   "history": [
+    {
+     "date": "Hasta 1854",
+     "text": "Explanada extramuros ante una de las puertas de la ciudad."
+    },
+    {
+     "date": "1889",
+     "text": "Concurso para urbanizarla, ganado por Pere Falqués."
+    },
+    {
+     "date": "1902",
+     "text": "Empieza la primera urbanización."
+    },
+    {
+     "date": "1927",
+     "text": "Alfonso XIII inaugura la plaza en plena obra."
+    },
+    {
+     "date": "1929",
+     "text": "Concluye la reforma ligada a la Exposición Internacional."
+    }
+   ],
+   "curiosities": [
+    "En 1862 el Ayuntamiento ya pidió permiso para hacer la plaza. Se lo concedieron 27 años después.",
+    "En mayo de 1927 se convocó un concurso restringido de escultura para decorarla.",
+    "El monumento a Francesc Macià, de Josep Maria Subirachs, es de 1991: el mismo escultor de la fachada de la Pasión de la Sagrada Família."
+   ],
+   "look_for": [
+    {
+     "title": "La diosa",
+     "text": "Escultura de Josep Clarà, mujer arrodillada, cerca del estanque."
+    },
+    {
+     "title": "El pastor",
+     "text": "Obra de Pau Gargallo, en el perímetro de la plaza."
+    },
+    {
+     "title": "Los dos ejes",
+     "text": "Desde el centro, compara Passeig de Gràcia (ancho y recto) con Portal de l'Àngel (ciudad vieja)."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Plaza llana con accesos amplios. Muy concurrida: atención a las pertenencias y al tráfico del perímetro.",
+    "hours": "Espacio público.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Plaça de Catalunya",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Plaça_de_Catalunya_(Barcelona)",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Escultures públiques del concurs de la plaça de Catalunya de 1927 (N. Barreto)",
+     "author": "Universitat de Barcelona",
+     "url": "https://diposit.ub.edu/dspace/bitstream/2445/222211/1/TFG_Barreto%20Conesa_Nuria.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Sculptures in Plaça de Catalunya",
+     "author": "Wikipedia en inglés",
+     "url": "https://en.wikipedia.org/wiki/Sculptures_in_Plaça_de_Catalunya",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/canaletes.jpg",
+    "thumb": "fotos/canaletes-s.jpg",
+    "w": 500,
+    "h": 667,
+    "position": "50% 40%",
+    "author": "Darz Mol",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Font_de_Canaletes.jpg"
+   },
+   "detail_photos": [],
+   "id": "canaletes",
+   "order": 7,
+   "name": "Font de Canaletes",
+   "category": "landmark",
+   "kind": "arte",
+   "zone": "rambla",
+   "address": "La Rambla, 133",
+   "lat": 41.38528,
+   "lon": 2.17014,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 637,
+   "tagline": "Un sorbo que promete el regreso",
+   "intro": "Cuatro grifos, un escudo y una farola. Esta fuente de hierro de finales del siglo XIX es punto de encuentro, lugar de celebración del Barça y protagonista de la promesa más querida de La Rambla.",
+   "narration": [
+    "Acercaos a la fuente. Es de hierro colado, con cuatro grifos y una farola de cuatro luces encima. Si os fijáis en la parte baja, encontraréis un detalle encantador: una pequeña pila pensada para los perros.",
+    "El nombre es mucho más viejo que la fuente. En el siglo dieciséis había por aquí otra, donde el agua caía por unas canaletas a un abrevadero. Esa agua venía de las minas de Collserola, entraba en la ciudad por el Portal de l'Àngel y corría por un canal de cerámica sobre la muralla.",
+    "En mil ochocientos cuarenta y tres se derribó el edificio donde estaba, y la fuente pasó a La Rambla. La que veis hoy es de finales de siglo, un modelo del arquitecto municipal Pere Falqués. Sí, el mismo de los bancos con farola del Passeig de Gràcia.",
+    "Ahora, el fútbol. Si el Barça gana un título, la gente viene aquí. ¿Por qué precisamente a una fuente? La explicación está en la pared de enfrente, y en un mundo sin móviles. En los años treinta estaba aquí la redacción de un periódico llamado La Rambla. Cuando acababan los partidos, apuntaba los resultados en una pizarra. Los aficionados venían a enterarse y, si había victoria, la celebraban en el sitio.",
+    "El periódico desapareció. La costumbre se quedó.",
+    "Y llegamos a la promesa. Dice la tradición que quien bebe de Canaletes vuelve a Barcelona. Hay versiones más atrevidas: que el agua embruja y ya no te deja marchar. Es una leyenda, por supuesto. Pero si queréis beber, hacedlo con una sonrisa y dejad sitio al siguiente.",
+    "Desde aquí, seguid La Rambla en dirección al mar, siempre por el paseo central."
+   ],
+   "history": [
+    {
+     "date": "Siglo XVI",
+     "text": "Existe una fuente con canaletas y abrevadero alimentada desde Collserola."
+    },
+    {
+     "date": "1843",
+     "text": "Se derriba el edificio del Estudi General y se instala una nueva fuente en La Rambla."
+    },
+    {
+     "date": "1889-1892",
+     "text": "Modelo de fuente-farola de Pere Falqués, fundido en hierro. La actual se fecha en 1892."
+    },
+    {
+     "date": "Años treinta",
+     "text": "El diario La Rambla publica resultados deportivos en una pizarra junto a la fuente."
+    }
+   ],
+   "curiosities": [
+    "Tiene una pequeña pila a ras de suelo para perros.",
+    "Hay otras 16 fuentes del mismo modelo repartidas por Barcelona.",
+    "Se han regalado copias a ciudades como La Habana, Buenos Aires o Montevideo.",
+    "Josep Sunyol, impulsor del diario La Rambla, fue también presidente del FC Barcelona."
+   ],
+   "look_for": [
+    {
+     "title": "Los cuatro grifos",
+     "text": "Dorados, uno en cada lado, bajo el escudo de la ciudad."
+    },
+    {
+     "title": "La farola",
+     "text": "Cuatro brazos de luz en la parte superior."
+    },
+    {
+     "title": "La pila de los perros",
+     "text": "En un ángulo, muy abajo."
+    }
+   ],
+   "interpretations": [],
+   "legends": [
+    "«Quien bebe de Canaletes, vuelve a Barcelona.» Otra versión dice que el agua embruja a quien la prueba y le impide marcharse. Es tradición popular, recogida por muchos cronistas."
+   ],
+   "doubts": [
+    "La fecha de la fuente aparece como 1889 o 1892 según la fuente: la primera corresponde al diseño del modelo y la segunda a la instalación."
+   ],
+   "practical": {
+    "access": "Paseo central llano, con mucha gente. Zona conocida por los carteristas: bolso cerrado y móvil guardado.",
+    "hours": "Espacio público.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Font de Canaletes",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Font_de_Canaletes",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Va passar aquí: Canaletes i el Barça",
+     "author": "Betevé",
+     "url": "https://beteve.cat/va-passar-aqui/va-passar-aqui-canaletes-i-el-barca/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Canaletes Fountain",
+     "author": "OldBCN",
+     "url": "https://oldbcn.com/en/tourism/landmarks/canaletes-fountain",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/liceu_b.jpg",
+    "thumb": "fotos/liceu_b-s.jpg",
+    "w": 960,
+    "h": 514,
+    "position": "50% 50%",
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Liceu_Barcelone_3.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/liceu.jpg",
+     "thumb": "fotos/liceu-s.jpg",
+     "w": 960,
+     "h": 720,
+     "position": "50% 50%",
+     "author": "Jorge Franganillo",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gran_Teatre_del_Liceu_-_52550018608.jpg",
+     "caption": "La fachada iluminada, de noche."
+    }
+   ],
+   "id": "liceu",
+   "order": 8,
+   "name": "Gran Teatre del Liceu",
+   "category": "theatre",
+   "kind": "barrio",
+   "zone": "rambla",
+   "address": "La Rambla, 51-59",
+   "lat": 41.38027778,
+   "lon": 2.17361111,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 109,
+   "tagline": "Dos incendios, una bomba y una ópera pendiente",
+   "intro": "La fachada es discreta y engaña. Detrás hay una de las grandes salas de ópera de Europa, que ha renacido dos veces de sus cenizas y que vivió uno de los atentados más graves de la Barcelona del siglo XIX.",
+   "narration": [
+    "Deteneos en el paseo, frente a la fachada. Parece modesta, ¿verdad? Detrás hay un teatro enorme, que durante un siglo fue el de mayor aforo de Europa.",
+    "Se inauguró el cuatro de abril de mil ochocientos cuarenta y siete. No lo pagó un rey, como en otras ciudades, sino una sociedad de particulares que vendía palcos y butacas en propiedad. Tener sitio en el Liceu era una manera de decir quién eras.",
+    "En mil ochocientos sesenta y uno ardió. Lo reconstruyeron en un año.",
+    "Y el siete de noviembre de mil ochocientos noventa y tres llegó la noche más oscura. Se inauguraba la temporada con Guillermo Tell, de Rossini. Durante el segundo acto, el anarquista Santiago Salvador lanzó dos bombas al patio de butacas. Solo estalló una. Murieron veinte personas.",
+    "Para entenderlo hay que mirar fuera del teatro. Barcelona era una ciudad de fábricas, con jornadas durísimas y una enorme distancia entre ricos y pobres. Poco antes habían ejecutado a otro anarquista, Paulí Pallàs, y Salvador quiso vengarlo. Nada de eso justifica la matanza, pero explica por qué eligió precisamente este edificio: el símbolo de la burguesía.",
+    "Un siglo después, el treinta y uno de enero de mil novecientos noventa y cuatro, unas soldaduras en el escenario provocaron otro incendio. La sala quedó destruida. La ciudad decidió levantarla de nuevo, con el mismo aspecto pero con técnica moderna.",
+    "Reabrió el siete de octubre de mil novecientos noventa y nueve con Turandot, de Puccini, justo la ópera que tocaba en la temporada del incendio. Como si alguien hubiera dicho: por dónde íbamos.",
+    "Ahora retroceded unos pasos hacia el centro del paseo. La siguiente parada está en el suelo."
+   ],
+   "history": [
+    {
+     "date": "1847",
+     "text": "Inauguración el 4 de abril."
+    },
+    {
+     "date": "1861",
+     "text": "Un incendio destruye la sala. Reabre en abril de 1862."
+    },
+    {
+     "date": "1893",
+     "text": "Atentado del 7 de noviembre: veinte muertos."
+    },
+    {
+     "date": "1994",
+     "text": "Incendio del 31 de enero causado por trabajos de soldadura."
+    },
+    {
+     "date": "1999",
+     "text": "Reapertura el 7 de octubre con Turandot."
+    }
+   ],
+   "curiosities": [
+    "De las dos bombas de 1893, una no explotó.",
+    "En la noche del atentado se representaba Guillermo Tell.",
+    "El Cercle del Liceu, club privado nacido con el teatro, sigue existiendo.",
+    "El proyecto de reconstrucción de los años noventa fue de Ignasi de Solà-Morales, Xavier Fabré y Lluís Dilmé."
+   ],
+   "look_for": [
+    {
+     "title": "La fachada",
+     "text": "Tres grandes ventanales y un reloj en lo alto: es de las pocas partes que sobrevivieron a los incendios."
+    },
+    {
+     "title": "El volumen nuevo",
+     "text": "Compárala con los edificios vecinos: el teatro creció hacia los lados con la reconstrucción."
+    }
+   ],
+   "interpretations": [
+    "El atentado suele leerse como un ataque al símbolo de la burguesía industrial en un momento de fuerte conflicto social."
+   ],
+   "legends": [
+    "A raíz de tantas desgracias se habla de una «maldición del Liceu». Es un relato popular sin base documental."
+   ],
+   "doubts": [
+    "El número de víctimas de 1893 varía según la obra: la Gran Enciclopèdia Catalana da veinte muertos; otras elevan la cifra contando fallecidos posteriores."
+   ],
+   "practical": {
+    "access": "Paseo central llano.",
+    "hours": "Visitas guiadas y funciones según calendario. Consulta la web oficial.",
+    "url": "https://www.liceubarcelona.cat/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Gran Teatre del Liceu",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://enciclopedia.cat/gran-enciclopedia-catalana/gran-teatre-del-liceu",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El atentado del Liceu de 1893",
+     "author": "Patrimoni Cultural, Generalitat de Catalunya",
+     "url": "https://patrimoni.gencat.cat/en/node/24032",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Liceu",
+     "author": "Wikipedia en inglés",
+     "url": "https://en.wikipedia.org/wiki/Liceu",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/miro_mosaic.jpg",
+    "thumb": "fotos/miro_mosaic-s.jpg",
+    "w": 1200,
+    "h": 801,
+    "position": "50% 50%",
+    "author": "eric",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2010-08-24_PM_Ramblas_-_Joan_Miro.jpg"
+   },
+   "detail_photos": [],
+   "id": "miro_mosaic",
+   "order": 9,
+   "name": "Mosaico de Miró, Pla de l'Os",
+   "category": "art",
+   "kind": "arte",
+   "zone": "rambla",
+   "address": "La Rambla, Pla de l'Os",
+   "lat": 41.38116389,
+   "lon": 2.17328333,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 240,
+   "tagline": "Una obra de arte hecha para pisarla",
+   "intro": "Miles de personas caminan cada día sobre un Joan Miró sin darse cuenta. El artista lo quiso así: un saludo a quienes llegaban a la ciudad desde el mar, sin vallas ni vitrinas, gastándose con los pasos.",
+   "narration": [
+    "Mirad al suelo. Ese gran círculo de colores es una obra de Joan Miró. Y podéis pisarla. De hecho, debéis: el artista quería que cumpliera la misión de cualquier pavimento.",
+    "La idea nació en mil novecientos sesenta y ocho. El Ayuntamiento le pidió un mural para el aeropuerto, y Miró se entusiasmó tanto que propuso tres obras para dar la bienvenida a los visitantes: una para quien llega por aire, otra para quien llega por tierra y esta, para quien llega por mar y sube La Rambla desde el puerto.",
+    "La del aeropuerto existe. La de tierra, una escultura gigantesca, no llegó a hacerse como estaba prevista. Y esta se colocó a finales de mil novecientos setenta y seis, con el ceramista Joan Gardy Artigas al frente de la ejecución.",
+    "Se cuenta una anécdota muy buena. Miró estaba mirando a la gente pasar cuando un albañil se paró y le dijo que las losas estaban mal puestas. Y él respondió que no se imaginaba lo que le había costado convencer a los operarios para que las colocaran de forma irregular.",
+    "Buscad la pieza firmada, cerca del borde. Es un pequeño juego para quien tenga paciencia.",
+    "Ahora levantad la vista. En la esquina hay una casa con sombrillas, abanicos y un dragón de metal que sujeta un farol. Es la Casa Bruno Cuadros, o casa de los paraguas. Era una tienda de paraguas, y el arquitecto Josep Vilaseca la redecoró entre mil ochocientos ochenta y tres y mil ochocientos ochenta y cinco, cuando Europa estaba fascinada por Japón. Apuntad su nombre: más tarde veremos su obra más famosa, el Arc de Triomf.",
+    "Este lugar también guarda un recuerdo doloroso. Aquí se detuvo la furgoneta del atentado del diecisiete de agosto de dos mil diecisiete. Si veis flores, ya sabéis por qué. Guardad un momento de silencio y seguimos."
+   ],
+   "history": [
+    {
+     "date": "1760",
+     "text": "Se derriba la antigua puerta de la Boqueria, lo que abre este espacio."
+    },
+    {
+     "date": "1968",
+     "text": "El Ayuntamiento propone a Miró una obra de bienvenida."
+    },
+    {
+     "date": "1976",
+     "text": "Instalación en noviembre e inauguración a finales de diciembre."
+    },
+    {
+     "date": "2007",
+     "text": "Restauración con sustitución de losas de color."
+    },
+    {
+     "date": "2017",
+     "text": "El 17 de agosto, el atentado de La Rambla termina en este punto."
+    }
+   ],
+   "curiosities": [
+    "Es la pieza «del mar» de un proyecto de tres obras: aire, mar y tierra.",
+    "Las piezas azules son las que peor resisten: se cambiaron en 1992 y en 2007.",
+    "En 2007 se usaron fotos aéreas para recolocar bien cada losa.",
+    "Su primer boceto se conserva en la Fundació Joan Miró."
+   ],
+   "look_for": [
+    {
+     "title": "El círculo",
+     "text": "Aléjate unos metros: desde dentro es difícil ver la forma completa."
+    },
+    {
+     "title": "La firma",
+     "text": "Una de las losas lleva el nombre del artista."
+    },
+    {
+     "title": "El dragón de los paraguas",
+     "text": "Arriba, en la esquina de la Casa Bruno Cuadros, sosteniendo un farol."
+    }
+   ],
+   "interpretations": [
+    "El círculo se interpreta como símbolo de totalidad, y la flecha interior como señal de movimiento."
+   ],
+   "legends": [],
+   "doubts": [
+    "La fecha exacta de inauguración no está clara: las fuentes consultadas dan el 23 y el 30 de diciembre de 1976."
+   ],
+   "practical": {
+    "access": "Pavimento llano. No os paréis en medio del paso: poneos a un lado del círculo.",
+    "hours": "Espacio público.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Mosaic del Pla de l'Os",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Mosaic_del_Pla_de_l'Os",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Pla de l'Os",
+     "author": "Turisme de Barcelona",
+     "url": "https://barcelonaturisme.com/wv3/en/page/369/pla-de-l-os.html",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa Bruno Cuadros",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Casa_Bruno_Cuadros",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/boqueria.jpg",
+    "thumb": "fotos/boqueria-s.jpg",
+    "w": 1200,
+    "h": 678,
+    "position": "50% 50%",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg"
+   },
+   "detail_photos": [],
+   "id": "boqueria",
+   "order": 10,
+   "name": "Mercat de la Boqueria",
+   "category": "market",
+   "kind": "barrio",
+   "zone": "rambla",
+   "address": "La Rambla, 91",
+   "lat": 41.381796,
+   "lon": 2.171549,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 620,
+   "tagline": "Ocho siglos de puestos y un convento quemado",
+   "intro": "Antes que edificio fue costumbre: ya se vendía carne aquí en el siglo XIII, a las puertas de la muralla. El mercado actual ocupa el solar de un convento incendiado en 1835 y estrenó su cubierta metálica en 1914.",
+   "narration": [
+    "Estáis ante el mercado más famoso de la ciudad. Su nombre oficial es Mercat de Sant Josep, pero nadie lo llama así. Mirad el arco de la entrada, con sus cristales de colores y el escudo colgado en el centro.",
+    "La historia empieza mucho antes que ese arco. Los primeros documentos sobre vendedores en esta zona son de mil doscientos diecisiete. Campesinos y carniceros montaban sus mesas fuera de la muralla, delante de una puerta. Fuera había espacio, y por esa puerta pasaba todo el mundo.",
+    "Durante siglos fue un mercado de quita y pon en medio de La Rambla. Aquí, donde están los puestos, había un convento de carmelitas descalzos dedicado a San José.",
+    "En el verano de mil ochocientos treinta y cinco la ciudad estalló y ardieron varios conventos. Este fue uno de ellos. Un año después, los puestos se trasladaron al solar. Y el diecinueve de marzo de mil ochocientos cuarenta, día de San José, se colocó la primera piedra del mercado. Dicen las crónicas que pusieron monedas de oro sobre ella, para atraer la riqueza.",
+    "Se había pensado como una plaza elegante con columnas. Algunas siguen ahí, medio escondidas entre los puestos, de estilo jónico. Si entráis, jugad a encontrarlas.",
+    "La cubierta metálica es muy posterior, de mil novecientos catorce. Cinco naves de hierro sin paredes, para que corra el aire.",
+    "Un consejo: los puestos de la entrada viven sobre todo del turismo. Los del fondo y los laterales conservan más vida de barrio. Entrad con calma, no toquéis el género y pedid permiso antes de hacer fotos a las personas.",
+    "Al salir, cruzad La Rambla. Vamos a entrar en la ciudad más antigua."
+   ],
+   "history": [
+    {
+     "date": "1217",
+     "text": "Primeros documentos de vendedores en el Pla de la Boqueria."
+    },
+    {
+     "date": "1835",
+     "text": "Se incendia el convento de Sant Josep durante las revueltas del 25 de julio."
+    },
+    {
+     "date": "1840",
+     "text": "Primera piedra el 19 de marzo, día de San José."
+    },
+    {
+     "date": "1913-1914",
+     "text": "Arco de entrada y cubierta de hierro."
+    },
+    {
+     "date": "2001",
+     "text": "Concluye la última gran remodelación."
+    }
+   ],
+   "curiosities": [
+    "El mercado tiene más de 7.000 metros cuadrados.",
+    "La iluminación de gas llegó en la Navidad de 1871.",
+    "Entre los puestos quedan columnas jónicas de la plaza porticada original.",
+    "El origen del nombre «Boqueria» es discutido y no hay una explicación cerrada."
+   ],
+   "look_for": [
+    {
+     "title": "El arco",
+     "text": "Vidrio de colores, hierro y el escudo antiguo de la ciudad colgando."
+    },
+    {
+     "title": "Las columnas",
+     "text": "Piedra de estilo jónico, medio ocultas a ambos lados del mercado."
+    },
+    {
+     "title": "Las cinco naves",
+     "text": "Mira el techo desde el centro y cuéntalas."
+    }
+   ],
+   "interpretations": [],
+   "legends": [
+    "Sobre el nombre circulan varias historias, como la de los «badocs», los papanatas que miraban boquiabiertos. Los estudios la consideran poco verosímil."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "Pasillos estrechos y muy llenos a mediodía. Con carrito o silla de ruedas, mejor a primera hora.",
+    "hours": "Cierra los domingos y festivos por norma general. Consulta la web oficial.",
+    "url": "https://www.boqueria.barcelona/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Mercat de Sant Josep, Boqueria",
+     "author": "Mercats Municipals, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/mercats/ca/mercat-de-sant-josep-boqueria",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "La història del mercat de la Boqueria",
+     "author": "Betevé",
+     "url": "https://beteve.cat/mercat-boqueria-historia/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Itinerari 3: la Boqueria",
+     "author": "Universitat de Barcelona, Serveis Lingüístics",
+     "url": "https://www.ub.edu/sl/bil/itineraris/itinerari03.htm",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/catedral.jpg",
+    "thumb": "fotos/catedral-s.jpg",
+    "w": 933,
+    "h": 1400,
+    "position": "50% 40%",
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/elefante.jpg",
+     "thumb": "fotos/elefante-s.jpg",
+     "w": 960,
+     "h": 747,
+     "position": "50% 50%",
+     "author": "Pere López",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:G%C3%A0rgola_elefant_absis_catedral_Barcelona.jpg",
+     "caption": "El elefante con un castillo en la espalda, en el ábside."
+    }
+   ],
+   "id": "catedral",
+   "order": 11,
+   "name": "Catedral de Barcelona",
+   "category": "church",
+   "kind": "templo",
+   "zone": "gotic",
+   "address": "Pla de la Seu",
+   "lat": 41.3839,
+   "lon": 2.1764,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 25,
+   "audio_minutes": 2.0,
+   "next_leg_m": 136,
+   "tagline": "Gótica por dentro, decimonónica por fuera",
+   "intro": "La nave se empezó en 1298, pero la fachada que todos fotografían tiene poco más de un siglo. Dentro hay un claustro con trece ocas, un coro donde se reunieron reyes y una colección de gárgolas con elefante incluido.",
+   "narration": [
+    "Mirad la fachada con sus agujas y sus santos. Parece la parte más medieval del edificio y es la más nueva. La catedral se empezó en mil doscientos noventa y ocho, pero durante más de cuatrocientos años la entrada principal fue una pared casi desnuda.",
+    "El dibujo existía: lo trazó un maestro francés, conocido como Carlí, en mil cuatrocientos ocho. Nadie lo construyó hasta que, en el siglo diecinueve, el banquero Manuel Girona decidió pagarlo. Las obras empezaron en mil ochocientos ochenta y siete. El cimborrio, la gran aguja central, no se terminó hasta los primeros años del siglo veinte.",
+    "Si entráis, buscad el coro, en medio de la nave. En mil quinientos diecinueve, el emperador Carlos Quinto reunió aquí a la orden del Toisón de Oro. Los escudos de los caballeros siguen pintados en los respaldos.",
+    "Debajo del altar mayor está la cripta de Santa Eulàlia, la joven mártir que da nombre a la catedral. Según la tradición tenía trece años. Por eso en el claustro viven trece ocas blancas, ruidosas y muy conscientes de su importancia.",
+    "Salid por el lado de la calle dels Comtes y mirad hacia arriba. Las gárgolas son desagües: escupen lejos el agua de lluvia para que no estropee la piedra. Las más antiguas están junto a la puerta de Sant Iu. Hay un unicornio, un caballero armado y un elefante que lleva un castillo en la espalda. La trompa es una reparación, por eso tiene otro color.",
+    "Una última historia. En la torre del reloj hubo una campana llamada Honorata, que llamaba a la población a defenderse durante el asedio de mil setecientos catorce. Tras la derrota, las autoridades borbónicas la destruyeron. La Honorata que hoy da los cuartos es otra, que heredó el nombre.",
+    "Recordad que es un lugar de culto: voz baja y hombros cubiertos."
+   ],
+   "history": [
+    {
+     "date": "877",
+     "text": "El obispo Frodoí traslada las reliquias de Santa Eulàlia a la catedral."
+    },
+    {
+     "date": "1298",
+     "text": "Empieza la construcción gótica sobre la catedral románica."
+    },
+    {
+     "date": "1408",
+     "text": "Carlí dibuja una fachada que no se llega a construir."
+    },
+    {
+     "date": "1519",
+     "text": "Capítulo del Toisón de Oro convocado por Carlos V, en el coro."
+    },
+    {
+     "date": "1714",
+     "text": "Se destruye la campana Honorata tras el asedio."
+    },
+    {
+     "date": "1887-1913",
+     "text": "Se levantan la fachada y el cimborrio neogóticos, pagados por la familia Girona."
+    }
+   ],
+   "curiosities": [
+    "El elefante lleva un castillo en la espalda y su trompa es un añadido posterior.",
+    "Por Corpus se celebra «l'ou com balla»: un huevo vacío baila sobre el chorro de la fuente del claustro. El primer documento seguro es de 1636.",
+    "El huevo se sostiene por la forma en que el agua se pega a su superficie curva, el llamado efecto Coandă.",
+    "En las misericordias del coro abundan las escenas de juegos, danza y música, más que las religiosas.",
+    "El claustro tiene gárgolas del siglo XV con los símbolos de los cuatro evangelistas en las esquinas."
+   ],
+   "look_for": [
+    {
+     "title": "El elefante y el unicornio",
+     "text": "Ábside, junto a la puerta de Sant Iu, en la calle dels Comtes."
+    },
+    {
+     "title": "Las trece ocas",
+     "text": "Estanque del claustro. Cuéntalas: no siempre se dejan ver todas."
+    },
+    {
+     "title": "El coro",
+     "text": "Respaldos con los escudos pintados de los caballeros del Toisón de Oro."
+    },
+    {
+     "title": "La aguja",
+     "text": "Sobre el cimborrio hay una gran figura de Santa Elena con la cruz."
+    }
+   ],
+   "interpretations": [
+    "La Iglesia interpreta «l'ou com balla» como símbolo de la eucaristía. Otros autores ven en él un juego de agua o una imagen de la primavera."
+   ],
+   "legends": [
+    "Las trece ocas recuerdan, según la tradición, los trece años de Santa Eulàlia al morir mártir. La vida de la santa se conoce sobre todo por relatos devotos.",
+    "Se cuenta que el Cristo de Lepanto, en una capilla interior, se dobló para esquivar una bala de cañón en la batalla de 1571."
+   ],
+   "doubts": [
+    "El número de gárgolas no está cerrado: una fuente habla de 160 y otra de más de 200. Por eso no damos una cifra exacta.",
+    "Algunos relatos sitúan el origen de «l'ou com balla» en 1440, pero los estudios recientes no han localizado ese documento."
+   ],
+   "practical": {
+    "access": "Escalinata en la entrada principal. Consulta en la web el acceso adaptado. Lugar de culto: silencio y ropa adecuada.",
+    "hours": "Horarios distintos para culto y visita turística. Consulta la web oficial.",
+    "url": "https://catedralbcn.org/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Catedral de Barcelona",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Catedral_de_Barcelona",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "L'ou com balla",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/L'ou_com_balla",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Barcelona Cathedral (archivo fotográfico)",
+     "author": "University of Notre Dame",
+     "url": "https://curate.nd.edu/show/t148ff3991p",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/casa_ardiaca.jpg",
+    "thumb": "fotos/casa_ardiaca-s.jpg",
+    "w": 1200,
+    "h": 822,
+    "position": "88% 50%",
+    "author": "Enfo",
+    "license": "CC BY-SA 3.0 es",
+    "source": "https://commons.wikimedia.org/wiki/File:078_B%C3%BAstia_de_ca_l%27Ardiaca%2C_de_Dom%C3%A8nech_i_Montaner.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/casa_ardiaca_b.jpg",
+     "thumb": "fotos/casa_ardiaca_b-s.jpg",
+     "w": 1200,
+     "h": 900,
+     "position": "50% 50%",
+     "author": "Pere López",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Casa_de_l%27Ardiaca.jpg",
+     "caption": "El exterior de la Casa de l'Ardiaca."
+    }
+   ],
+   "id": "casa_ardiaca",
+   "order": 12,
+   "name": "Casa de l'Ardiaca",
+   "category": "historic_building",
+   "kind": "romana",
+   "zone": "gotic",
+   "address": "Carrer de Santa Llúcia, 1",
+   "lat": 41.384042,
+   "lon": 2.175575,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 137,
+   "tagline": "Un buzón que se ríe de la justicia",
+   "intro": "La antigua casa del arcediano se apoya sobre la muralla romana y hoy guarda el archivo histórico de la ciudad. En la puerta, un buzón de mármol con golondrinas, hiedra y una tortuga lanza una de las mejores ironías de Barcelona.",
+   "narration": [
+    "Acercaos a la puerta y buscad, a un lado, un buzón de mármol. Es pequeño, pero merece un buen rato.",
+    "Este edificio fue la casa del arcediano, el ardiaca, uno de los cargos más importantes de la catedral. Se levantó hacia el siglo doce aprovechando la muralla romana. Es decir, debajo de la Edad Media hay un trozo de Roma.",
+    "En mil ochocientos noventa y cinco se instaló aquí el Colegio de Abogados. Encargaron las reformas a Lluís Domènech i Montaner, el arquitecto de la Casa Lleó i Morera. Y él, con la ayuda del escultor Alfons Juyol, les dejó este regalo envenenado.",
+    "Contad las golondrinas: son cinco, en pleno vuelo. Representan la rapidez que debería tener la justicia. Ahora mirad las hojas de hiedra: son siete, y se enredan como los trámites. Y abajo, sin ninguna prisa, avanza una tortuga. Así va la justicia de verdad.",
+    "Imaginad la cara de los abogados. Se cuenta que no les hizo ninguna gracia, pero el buzón se quedó.",
+    "Veréis la tortuga brillante, pulida por miles de manos. Una costumbre moderna dice que tocarla trae suerte, o que protege de la maldición de la calavera que veremos en el puente del Bisbe. Es una leyenda reciente, inventada seguramente para los paseos. Si la tocáis, que sea con cuidado: es una obra de arte.",
+    "Entrad en el patio si está abierto. Hay una fuente, una palmera muy alta plantada en mil ochocientos setenta y tres, y un silencio que no parece del centro. Por Corpus, el huevo también baila aquí.",
+    "El Ayuntamiento compró la casa hacia mil novecientos veinte y desde entonces es la sede del Archivo Histórico de la Ciudad. Aquí se guarda la memoria de las calles que estáis pisando."
+   ],
+   "history": [
+    {
+     "date": "Siglo XII",
+     "text": "Residencia del arcediano, apoyada en la muralla romana."
+    },
+    {
+     "date": "1479-1514",
+     "text": "Lluís Desplà la transforma en un palacete gótico y renacentista."
+    },
+    {
+     "date": "1873",
+     "text": "Reforma que da al patio su aspecto actual y plantación de la palmera."
+    },
+    {
+     "date": "1895-1902",
+     "text": "Sede del Colegio de Abogados y obras de Domènech i Montaner, con el buzón tallado por Alfons Juyol."
+    },
+    {
+     "date": "Hacia 1920",
+     "text": "La compra el Ayuntamiento para instalar el archivo histórico."
+    }
+   ],
+   "curiosities": [
+    "El buzón tiene cinco golondrinas y siete hojas de hiedra.",
+    "También incluye el escudo del Colegio de Abogados.",
+    "Los abogados estuvieron antes en la plaza de Sant Felip Neri, otra de nuestras paradas.",
+    "El nombre del portal de la ciudad que había al lado, Portal del Bisbe, explica el de la calle y el del puente."
+   ],
+   "look_for": [
+    {
+     "title": "Las cinco golondrinas",
+     "text": "Parte alta del buzón, todas en vuelo."
+    },
+    {
+     "title": "La tortuga",
+     "text": "Abajo, pulida por las manos."
+    },
+    {
+     "title": "La palmera",
+     "text": "En el centro del patio, junto a la fuente."
+    },
+    {
+     "title": "La muralla",
+     "text": "Sillares grandes romanos, visibles en el interior y desde la plaza."
+    }
+   ],
+   "interpretations": [
+    "La lectura habitual: golondrinas, la rapidez deseable; hiedra, la burocracia; tortuga, la lentitud real de la justicia."
+   ],
+   "legends": [
+    "Tocar la tortuga da suerte o protege de la maldición de la calavera del puente. Es una leyenda urbana moderna."
+   ],
+   "doubts": [
+    "El material inicial mencionaba unas balanzas en el buzón. Las descripciones consultadas citan golondrinas, hiedra, tortuga y el escudo del Colegio, no balanzas."
+   ],
+   "practical": {
+    "access": "Calle peatonal empedrada. El patio se visita cuando el archivo está abierto.",
+    "hours": "Acceso al patio según el horario del archivo municipal.",
+    "url": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiuhistoric/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Casa de l'Ardiaca",
+     "author": "Arxiu Històric de la Ciutat, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiuhistoric/en/casa-de-lardiaca",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Decoració del Col·legi d'Advocats",
+     "author": "Col·legi d'Arquitectes de Catalunya",
+     "url": "https://www.arquitecturacatalana.cat/en/works/decoracio-del-collegi-dadvocats",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa de l'Ardiaca",
+     "author": "irBarcelona",
+     "url": "https://irbarcelona.org/barcelona-famous-buildings/casa-ardiaca/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Casa de l'Ardiaca",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Casa_de_l'Ardiaca",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/pont_bisbe.jpg",
+    "thumb": "fotos/pont_bisbe-s.jpg",
+    "w": 1050,
+    "h": 1400,
+    "position": "50% 40%",
+    "author": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Carrer_del_Bisbe%2C_arc_neog%C3%B2tic_11set2012.jpg"
+   },
+   "detail_photos": [],
+   "id": "pont_bisbe",
+   "order": 13,
+   "name": "Pont del Bisbe",
+   "category": "architecture",
+   "kind": "casa",
+   "zone": "gotic",
+   "address": "Carrer del Bisbe",
+   "lat": 41.383204,
+   "lon": 2.176554,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 191,
+   "tagline": "El puente medieval que nació en 1928",
+   "intro": "Es la postal más gótica del Gótico y tiene menos años que muchas abuelas. Lo diseñó Joan Rubió i Bellver, discípulo de Gaudí, para unir dos edificios oficiales. Debajo, casi escondida, hay una calavera con una daga.",
+   "narration": [
+    "Pocas calles de Barcelona se fotografían tanto como esta. Un puente de piedra calada cruza por encima de vuestras cabezas, como un encaje. Es fácil imaginar a un caballero pasando por debajo. Pero ningún caballero medieval lo vio.",
+    "El puente es de mil novecientos veintiocho. Lo diseñó Joan Rubió i Bellver, que había trabajado con Gaudí, para conectar el Palau de la Generalitat, a un lado, con las Cases dels Canonges, al otro.",
+    "Eran años de preparativos para la Exposición Internacional de mil novecientos veintinueve, y la ciudad quería enseñar un centro histórico impresionante. Se movieron edificios, se restauraron fachadas y se añadieron ventanas góticas donde no las había. Rubió i Bellver tenía un plan mucho más ambicioso para dar al barrio un aspecto más gótico. Se lo rechazaron. Solo se construyó este puente.",
+    "Eso no lo convierte en una mentira. Muchas piedras del barrio son auténticas, y otras son una manera de imaginar el pasado. Lo interesante es aprender a distinguirlas.",
+    "Ahora colocaos justo debajo del puente y mirad hacia arriba. En el centro hay una calavera atravesada por una daga. ¿Qué significa? No se sabe con certeza. El arquitecto no dejó una explicación conocida.",
+    "Y donde falta una explicación, crecen las leyendas. Una dice que, si alguien saca la daga, Barcelona se hundirá. Otra, que mirar la calavera trae mala suerte. Hay quien cuenta que era la venganza de Rubió por su proyecto rechazado. Y otros aseguran que, si pasas por debajo pidiendo un deseo, se cumple.",
+    "Como veis, las versiones se contradicen. Así que podéis elegir la que más os convenga. Y si alguien se ha quedado intranquilo, siempre puede volver a tocar la tortuga."
+   ],
+   "history": [
+    {
+     "date": "1928",
+     "text": "Se construye el puente según proyecto de Joan Rubió i Bellver."
+    },
+    {
+     "date": "1929",
+     "text": "La Exposición Internacional impulsa la transformación del entorno de la catedral."
+    }
+   ],
+   "curiosities": [
+    "El barrio empezó a llamarse «Gótico» en el siglo XX.",
+    "El plan completo de Rubió i Bellver para el barrio nunca se aprobó.",
+    "Une el Palau de la Generalitat con las Cases dels Canonges.",
+    "En la misma calle, sobre una puerta lateral de la Generalitat, hay un Sant Jordi medieval de verdad, obra del escultor Pere Joan, del siglo XV."
+   ],
+   "look_for": [
+    {
+     "title": "La calavera y la daga",
+     "text": "Justo debajo, en el centro del arco. Hay que mirar en vertical."
+    },
+    {
+     "title": "La tracería",
+     "text": "Piedra calada en la baranda y los ventanales del puente."
+    },
+    {
+     "title": "El Sant Jordi auténtico",
+     "text": "Medallón en la fachada antigua del Palau, unos metros hacia Plaça Sant Jaume."
+    }
+   ],
+   "interpretations": [
+    "Una hipótesis ve en la calavera una burla del arquitecto a quienes rechazaron su proyecto. No está demostrada."
+   ],
+   "legends": [
+    "Si alguien retira la daga, la ciudad se vendrá abajo.",
+    "Mirar la calavera trae mala suerte, y tocar la tortuga de la Casa de l'Ardiaca la cura.",
+    "Pasar por debajo pidiendo un deseo hace que se cumpla."
+   ],
+   "doubts": [
+    "Son leyendas urbanas modernas: no pueden ser creencias medievales, porque el puente es de 1928."
+   ],
+   "practical": {
+    "access": "Calle peatonal, estrecha y muy concurrida. Apartaos a un lado para mirar hacia arriba.",
+    "hours": "Espacio público. El interior del puente no se visita.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Artículos de Joan de Déu Domènech",
+     "author": "Barcelona Metròpolis, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/bcnmetropolis/2007-2017/en/author/joan-de-deu-domenech/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "A Bone to Pick: Carrer del Bisbe",
+     "author": "Barcelona Metropolitan",
+     "url": "https://www.barcelona-metropolitan.com/features/history/a-bone-to-pick-carrer-del-bisbe/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Carrer del Bisbe",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Carrer_del_Bisbe",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/placa_rei.jpg",
+    "thumb": "fotos/placa_rei-s.jpg",
+    "w": 960,
+    "h": 1280,
+    "position": "50% 45%",
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palau_Reial_Major_2574.jpg"
+   },
+   "detail_photos": [],
+   "id": "placa_rei",
+   "order": 14,
+   "name": "Plaça del Rei",
+   "category": "square",
+   "kind": "plaza",
+   "zone": "gotic",
+   "address": "Plaça del Rei",
+   "lat": 41.38413,
+   "lon": 2.17744,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 108,
+   "tagline": "El salón de los reyes y la ciudad de abajo",
+   "intro": "Una plaza casi cerrada, con una escalinata en la esquina y siglos de poder alrededor. Aquí vivieron los condes de Barcelona y los reyes de la Corona de Aragón. Bajo el suelo sigue la ciudad romana.",
+   "narration": [
+    "Entrad en la plaza y quedaos un momento en silencio. Está casi cerrada por los cuatro lados, y la voz suena distinta. Por eso se hacen conciertos aquí.",
+    "Esto fue, durante siglos, el centro del poder. El conjunto de la derecha y del fondo es el Palau Reial Major, residencia de los condes de Barcelona y de los reyes de la Corona de Aragón.",
+    "La gran sala se llama Saló del Tinell. La mandó construir Pere el Cerimoniós, y el maestro Guillem Carbonell la terminó en mil trescientos setenta. Seis arcos enormes sostienen un techo de madera sin una sola columna en medio. El nombre viene de un mueble, el tinell, una especie de aparador escalonado donde se exhibía la vajilla en los banquetes.",
+    "Habréis oído que los Reyes Católicos recibieron aquí a Cristóbal Colón al volver de su primer viaje, en mil cuatrocientos noventa y tres, y que subió por esta escalinata. La corte estaba en Barcelona y Colón vino. Pero el lugar exacto de la recepción no es seguro, así que tomadlo como tradición.",
+    "Después el palacio cambió de vida muchas veces. Hubo tribunales, estuvo la Inquisición, y en el siglo dieciocho unas monjas convirtieron el salón en iglesia. El Tinell quedó tapado y casi olvidado hasta que, en mil novecientos treinta y siete, se retiraron las paredes añadidas y volvió a aparecer.",
+    "Y ahora, lo mejor está debajo. En mil novecientos treinta y uno, al preparar los cimientos de la Casa Padellàs, salieron restos romanos. Hoy el museo de historia conserva bajo la plaza miles de metros de Barcino: calles, una tintorería, talleres y una bodega de vino.",
+    "Si hoy no tenéis tiempo de entrar, apuntadlo. Es una de las mejores visitas de la ciudad."
+   ],
+   "history": [
+    {
+     "date": "Siglo XIV",
+     "text": "Se ordena la plaza, antes ocupada por un mercado."
+    },
+    {
+     "date": "1359-1370",
+     "text": "Guillem Carbonell construye el Saló del Tinell para Pere el Cerimoniós."
+    },
+    {
+     "date": "1493",
+     "text": "La corte de los Reyes Católicos está en Barcelona al regreso de Colón."
+    },
+    {
+     "date": "1718",
+     "text": "Las monjas de Santa Clara reciben parte del palacio."
+    },
+    {
+     "date": "1931",
+     "text": "Se descubren los restos romanos del subsuelo."
+    },
+    {
+     "date": "1937-1944",
+     "text": "Recuperación y restauración del Saló del Tinell."
+    }
+   ],
+   "curiosities": [
+    "El Saló del Tinell mide unos 17 por 33 metros, sin columnas intermedias.",
+    "La Casa Padellàs, sede del museo, se trasladó desde otra calle al abrirse la Via Laietana.",
+    "Una de las columnas del Temple d'August estuvo muchos años de pie en esta plaza.",
+    "La escultura metálica Topos V, de 1986, es de Eduardo Chillida."
+   ],
+   "look_for": [
+    {
+     "title": "La escalinata",
+     "text": "En el rincón, en forma de abanico, da acceso al salón y a la capilla."
+    },
+    {
+     "title": "La torre del mirador",
+     "text": "Filas de arcos en vertical, a la izquierda del salón. Se atribuye al rey Martí."
+    },
+    {
+     "title": "Topos V",
+     "text": "La pieza de hierro de Chillida, junto a la entrada."
+    }
+   ],
+   "interpretations": [],
+   "legends": [
+    "La escena de Colón subiendo la escalinata para ver a los reyes se repite en muchas guías, pero no hay certeza de que la recepción fuera aquí."
+   ],
+   "doubts": [
+    "Parte del aspecto «medieval» es fruto de la restauración de Adolf Florensa en los años cuarenta, que añadió ventanales."
+   ],
+   "practical": {
+    "access": "Empedrado irregular y escalones. Consulta la accesibilidad del museo.",
+    "hours": "Plaza abierta. El museo (MUHBA) tiene horario propio: consulta la web.",
+    "url": "https://www.barcelona.cat/museuhistoria/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Plaça del Rei",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Plaça_del_Rei",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Saló del Tinell",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Saló_del_Tinell",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Los espacios patrimoniales del museo",
+     "author": "MUHBA, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/museuhistoria/es/patrimonios/los-espacios-del-museo",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/temple_august.jpg",
+    "thumb": "fotos/temple_august-s.jpg",
+    "w": 1200,
+    "h": 900,
+    "position": "50% 50%",
+    "author": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Columnes_del_temple_d%27August_%28I%29.jpg"
+   },
+   "detail_photos": [],
+   "id": "temple_august",
+   "order": 15,
+   "name": "Temple d'August",
+   "category": "roman_site",
+   "kind": "romana",
+   "zone": "gotic",
+   "address": "Carrer del Paradís, 10",
+   "lat": 41.38342,
+   "lon": 2.17719,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 231,
+   "tagline": "Cuatro columnas de Roma en un patio",
+   "intro": "Detrás de una puerta corriente, en el punto más alto de la ciudad antigua, siguen en pie cuatro columnas de nueve metros. Pertenecían al gran templo del foro de Barcino, levantado hace unos dos mil años.",
+   "narration": [
+    "Buscad el número diez de la calle del Paradís. Antes de entrar, mirad al suelo, junto a la puerta. Hay una rueda de molino incrustada. Señala la cima del monte Tàber. Sí, estáis en lo alto de una montaña: mide unos dieciséis metros.",
+    "Puede dar risa, pero para los romanos era el sitio perfecto. A finales del siglo primero antes de Cristo fundaron aquí una colonia pequeña, Barcino, y en lo más alto pusieron el foro y su edificio más importante: este templo.",
+    "Entrad en el patio. Ahí están. Cuatro columnas de piedra, de unos nueve metros, con surcos verticales y capiteles de hojas de acanto, del tipo que llamamos corintio. El templo entero tenía seis columnas en la fachada y once en los lados, y se elevaba sobre una plataforma de tres metros. Se veía desde fuera de la ciudad.",
+    "Estaba dedicado al culto del emperador Augusto. Era religión y también propaganda: recordaba a todo el mundo quién mandaba.",
+    "¿Cómo han sobrevivido? Porque quedaron atrapadas. En la Edad Media se construyeron casas alrededor y las columnas se usaron como parte de las paredes. Durante siglos, alguien tuvo una columna romana en casa.",
+    "A finales del siglo diecinueve, el Centre Excursionista de Catalunya instaló aquí su sede y salieron a la luz tres columnas juntas. La cuarta había estado expuesta en la Plaça del Rei y más tarde se reunió con sus compañeras. El proyecto para dejarlas visibles lo hizo Domènech i Montaner.",
+    "Resulta bonito que las salvara precisamente un club de montañeros, en la montaña más pequeña de Barcelona.",
+    "Tocad con los ojos, no con las manos. Y pensad un segundo en todo lo que han visto pasar."
+   ],
+   "history": [
+    {
+     "date": "Finales del siglo I a. C.",
+     "text": "Se construye el templo en el foro de Barcino."
+    },
+    {
+     "date": "Edad Media",
+     "text": "Las columnas quedan integradas en viviendas."
+    },
+    {
+     "date": "Finales del siglo XIX",
+     "text": "El Centre Excursionista de Catalunya encuentra tres columnas en las obras de su sede."
+    },
+    {
+     "date": "Principios del siglo XX",
+     "text": "Lluís Domènech i Montaner dirige la adecuación del patio."
+    },
+    {
+     "date": "Siglo XX",
+     "text": "La cuarta columna se traslada desde la Plaça del Rei."
+    }
+   ],
+   "curiosities": [
+    "El templo era hexástilo: seis columnas al frente y once en cada lado.",
+    "El monte Tàber apenas supera los 16 metros de altura.",
+    "El nombre oficial de la colonia incluía el de Augusto: Colonia Iulia Augusta Faventia Paterna Barcino.",
+    "El edificio que lo rodea es medieval."
+   ],
+   "look_for": [
+    {
+     "title": "La rueda de molino",
+     "text": "En el suelo de la calle, junto a la puerta."
+    },
+    {
+     "title": "Los capiteles",
+     "text": "Hojas de acanto talladas en lo alto."
+    },
+    {
+     "title": "El podio",
+     "text": "La base sobre la que se apoyan las columnas."
+    }
+   ],
+   "interpretations": [
+    "La dedicación a Augusto es la explicación tradicional y la que sostiene el museo, aunque no se conserva una inscripción que lo confirme."
+   ],
+   "legends": [
+    "Una vieja tradición decía que las columnas eran la tumba de Hércules, fundador mítico de Barcelona."
+   ],
+   "doubts": [
+    "Algunas guías fechan el templo a finales del siglo I d. C. El Museo de Historia lo sitúa a finales del siglo I a. C., que es el dato que seguimos."
+   ],
+   "practical": {
+    "access": "Entrada estrecha desde una calle empedrada. Espacio pequeño: entrad por turnos si hay gente.",
+    "hours": "Gestionado por el MUHBA. La última entrada suele ser 30 minutos antes del cierre. Consulta la web.",
+    "url": "https://www.barcelona.cat/museuhistoria/es/patrimonios/los-espacios-del-museo",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Temple d'August",
+     "author": "MUHBA, Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/museuhistoria/ca/patrimonis/els-espais-del-muhba/temple-daugust",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Mapa de Barcino",
+     "author": "MUHBA, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/museuhistoria/sites/default/files/Mapa_barcino_11_2.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El temple d'August de Barcino",
+     "author": "Betevé",
+     "url": "https://beteve.cat/va-passar-aqui/temple-august-barcino/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Columnes del Temple d'August",
+     "author": "Barcelona Bus Turístic",
+     "url": "https://www.barcelonabusturistic.cat/en/columns-temple-augustus",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/sant_felip_neri.jpg",
+    "thumb": "fotos/sant_felip_neri-s.jpg",
+    "w": 960,
+    "h": 720,
+    "position": "50% 50%",
+    "author": "Manel Zaera",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Sant_Felip_Neri.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/sant_felip_neri_b.jpg",
+     "thumb": "fotos/sant_felip_neri_b-s.jpg",
+     "w": 960,
+     "h": 640,
+     "position": "50% 50%",
+     "author": "MarcelloScotti",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Sant_Felip_Neri_-_Barcelona.jpg",
+     "caption": "Otra vista de la plaza."
+    }
+   ],
+   "id": "sant_felip_neri",
+   "order": 16,
+   "name": "Plaça de Sant Felip Neri",
+   "category": "square",
+   "kind": "memoria",
+   "zone": "gotic",
+   "address": "Plaça de Sant Felip Neri",
+   "lat": 41.38336,
+   "lon": 2.17494,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 969,
+   "tagline": "Las paredes que recuerdan",
+   "intro": "Una fuente, unos árboles y una iglesia barroca con la fachada herida. El 30 de enero de 1938 las bombas mataron aquí a cuarenta y dos personas, la mayoría niños. Es una plaza para bajar la voz.",
+   "narration": [
+    "Esta parada es diferente. Si vais con niños, podéis leer antes el texto y decidir cómo contarlo. Os propongo que apaguéis el ruido y miréis la fachada de la iglesia.",
+    "Veréis la piedra llena de agujeros, sobre todo en la parte baja. Son marcas de metralla.",
+    "El treinta de enero de mil novecientos treinta y ocho, en plena Guerra Civil, la aviación italiana, aliada de Franco, bombardeó el centro de Barcelona. Aquí había un refugio, en el edificio de la iglesia, con niños del barrio y niños evacuados de otros lugares.",
+    "Una bomba cayó sobre este punto. Mientras los equipos de rescate sacaban a las víctimas, hubo un segundo ataque. Murieron cuarenta y dos personas. La mayoría eran niños.",
+    "Durante la dictadura circuló otra explicación: que los agujeros eran de fusilamientos hechos aquí mismo. No es cierto. Son la huella de las bombas. En dos mil siete se colocó una placa que lo cuenta con claridad.",
+    "La plaza que veis hoy tampoco es exactamente la de entonces. Las explosiones destruyeron varios edificios. Después de la guerra se reconstruyó el entorno, y se trasladaron fachadas de otros lugares de la ciudad, como las antiguas casas de los gremios de caldereros y de zapateros.",
+    "La iglesia es del siglo dieciocho, de estilo barroco. Se dice que Antoni Gaudí venía a menudo a rezar a este oratorio, y que hacia aquí caminaba cuando lo atropelló un tranvía en mil novecientos veintiséis.",
+    "Al lado hay una escuela. Muchos días, a la hora del recreo, la plaza se llena de voces de niños. Quizá sea la mejor respuesta posible.",
+    "Quedaos el tiempo que necesitéis. No hay prisa."
+   ],
+   "history": [
+    {
+     "date": "1721-1752",
+     "text": "Se construye la iglesia barroca del oratorio."
+    },
+    {
+     "date": "30 de enero de 1938",
+     "text": "Bombardeo de la aviación italiana al servicio del bando franquista: 42 muertos."
+    },
+    {
+     "date": "Posguerra",
+     "text": "Se rehace la plaza con fachadas trasladadas de otros puntos de la ciudad."
+    },
+    {
+     "date": "2007",
+     "text": "El Ayuntamiento coloca la placa en memoria de las víctimas."
+    }
+   ],
+   "curiosities": [
+    "El Ayuntamiento fija en 42 el número de víctimas mortales. Según Betevé, 30 eran niños refugiados.",
+    "Un estudio arqueológico de 2021 analizó las marcas de la fachada como documento histórico.",
+    "Los bombardeos del 30 de enero causaron muchas más víctimas en el conjunto de la ciudad.",
+    "El Colegio de Abogados tuvo aquí su sede antes de pasar a la Casa de l'Ardiaca."
+   ],
+   "look_for": [
+    {
+     "title": "Las marcas de metralla",
+     "text": "Parte baja de la fachada, a los lados de la puerta."
+    },
+    {
+     "title": "La placa",
+     "text": "En la pared, en catalán, con la fecha y el número de víctimas."
+    },
+    {
+     "title": "La fuente",
+     "text": "Octogonal, en el centro, bajo los árboles."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [
+    "La versión de que los agujeros proceden de fusilamientos es falsa. Se difundió durante la dictadura.",
+    "La costumbre de Gaudí de acudir a este oratorio aparece en muchas biografías, pero no la hemos contrastado en una fuente primaria."
+   ],
+   "practical": {
+    "access": "Plaza empedrada. Espacio de memoria junto a una escuela: no fotografiéis a los niños y evitad jugar junto a la fachada.",
+    "hours": "Espacio público.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Plaça de Sant Felip Neri",
+     "author": "Memòria Democràtica, Ajuntament de Barcelona",
+     "url": "https://ajuntament.barcelona.cat/memoriademocratica/en/placa-memoria/plaza-de-sant-felip-neri",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Transcripción de la placa de 2007",
+     "author": "Historical Marker Database",
+     "url": "https://www.hmdb.org/m.asp?m=141206",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Análisis arqueológico de la plaza de Sant Felip Neri",
+     "author": "Revista Quarhis, 2021 (UAB)",
+     "url": "https://ddd.uab.cat/pub/artpub/2021/284215/quahis_a2021n15p58.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "La màgia de la plaça de Sant Felip Neri",
+     "author": "Betevé",
+     "url": "https://beteve.cat/cultura/sant-felip-neri-exposicio-pati-llimona/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Iglesia de San Felipe Neri (Barcelona)",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_(Barcelona)",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/port_vell_b.jpg",
+    "thumb": "fotos/port_vell_b-s.jpg",
+    "w": 933,
+    "h": 1400,
+    "position": "50% 45%",
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Moll_de_la_Fusta_-_View_SW_towards_Monument_a_Colom_1888.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/port_vell.jpg",
+     "thumb": "fotos/port_vell-s.jpg",
+     "w": 960,
+     "h": 720,
+     "position": "50% 50%",
+     "author": "Enric",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:038_Moll_de_la_Fusta_%28Barcelona%29%2C_amb_la_Gamba_de_Mariscal.jpg",
+     "caption": "La gamba de Mariscal, al anochecer."
+    }
+   ],
+   "id": "port_vell",
+   "order": 17,
+   "name": "Port Vell y Moll de la Fusta",
+   "category": "waterfront",
+   "kind": "parque",
+   "zone": "mar",
+   "address": "Moll de la Fusta",
+   "lat": 41.378783,
+   "lon": 2.181638,
+   "coordinates_source": "OpenStreetMap vía OSRM (punto sobre el Moll de la Fusta), 2027-01-01",
+   "visit_minutes": 15,
+   "audio_minutes": 2.0,
+   "next_leg_m": 693,
+   "tagline": "Cuando la ciudad volvió a mirar el mar",
+   "intro": "Durante siglos el puerto dio trabajo a la ciudad y la ciudad le dio la espalda. En este muelle se descargaba madera. En los años ochenta se convirtió en el primer paseo que devolvió el mar a los barceloneses.",
+   "narration": [
+    "Por fin, aire y horizonte. Buscad un banco o un trozo de sombra. Nos merecemos un descanso.",
+    "Este muelle se llama oficialmente Bosch i Alsina, pero todo el mundo dice Moll de la Fusta, el muelle de la madera. Era justo eso: el lugar donde se apilaban los troncos que llegaban en barco.",
+    "Barcelona ha vivido siempre del mar, y a la vez ha tardado mucho en verlo. Entre la ciudad y el agua hubo primero una muralla. Después, almacenes, vallas, vías de tren y coches. Se podía vivir a cinco minutos del puerto y no mirarlo casi nunca.",
+    "En los años ochenta eso empezó a cambiar. El puerto comercial se desplazaba hacia el sur, y en mil novecientos ochenta y dos la autoridad portuaria cedió este espacio. El arquitecto Manuel de Solà-Morales diseñó una solución con varios niveles: parte del tráfico quedó hundida y arriba apareció un paseo. Se inauguró en mil novecientos ochenta y siete, cinco años antes de los Juegos Olímpicos.",
+    "Después vinieron la pasarela de la Rambla de Mar, el acuario y el resto del Port Vell que conocéis.",
+    "Mirad hacia el final de La Rambla. Allí está el monumento a Colón, de mil ochocientos ochenta y ocho, con el brazo estirado. ¿Señala a América? No: América queda al otro lado. Hay muchas teorías, y ninguna definitiva. La más sencilla es que señala el mar, porque apuntar tierra adentro habría quedado muy raro.",
+    "Hacia el otro extremo del muelle veréis una gran cabeza de colores hecha con piezas de cerámica. Es de Roy Lichtenstein, uno de los nombres del pop art, y combina sus puntos de cómic con una técnica muy de aquí: el trencadís.",
+    "Respirad hondo. Lo siguiente es el barrio que construyó su propia catedral."
+   ],
+   "history": [
+    {
+     "date": "1888",
+     "text": "Se inaugura el monumento a Colón durante la Exposición Universal."
+    },
+    {
+     "date": "1982",
+     "text": "El puerto cede el muelle a la ciudad."
+    },
+    {
+     "date": "1987",
+     "text": "Abre el nuevo Moll de la Fusta, de Manuel de Solà-Morales."
+    },
+    {
+     "date": "Años noventa",
+     "text": "Se completa el Port Vell, con la Rambla de Mar."
+    }
+   ],
+   "curiosities": [
+    "El muelle recibió el nombre popular por la madera que se almacenaba en él.",
+    "La estatua de Colón mide unos 7 metros y es de hierro. El monumento tiene un ascensor dentro de la columna.",
+    "La pasarela de la Rambla de Mar se abre para dejar pasar barcos.",
+    "La gamba gigante del paseo es obra de Javier Mariscal."
+   ],
+   "look_for": [
+    {
+     "title": "El dedo de Colón",
+     "text": "Al final de La Rambla: comprueba hacia dónde apunta."
+    },
+    {
+     "title": "La cabeza de colores",
+     "text": "Escultura cerámica de Roy Lichtenstein, hacia Via Laietana."
+    },
+    {
+     "title": "La gamba",
+     "text": "Un crustáceo sonriente sobre el paseo."
+    }
+   ],
+   "interpretations": [
+    "Una teoría dice que Colón señalaba el camino de salida del puerto. Otras hablan de Génova, de Mallorca o de la India."
+   ],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Paseo ancho y llano, con desniveles entre terrazas. Poca sombra en verano. Cuidado junto al borde del agua, sobre todo con niños.",
+    "hours": "Espacio público.",
+    "url": "https://portvellbcn.cat/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "El tractament urbanístic del port de Barcelona, 1987-2012 (J. Henrich)",
+     "author": "Barcelona Quaderns d'Història",
+     "url": "https://www.raco.cat/index.php/BCNQuadernsHistoria/article/download/304626/409512",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Itinerari 20: escultura pública al Moll de la Fusta",
+     "author": "Universitat de Barcelona, Serveis Lingüístics",
+     "url": "https://www.ub.edu/sl/bil/itineraris/itinerari20.html",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El Moll de la Fusta",
+     "author": "Ajuntament de Barcelona",
+     "url": "https://barcelona.cat/en/coneixbcn/pics/el-moll-de-la-fusta-99400095445",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Monument a Colom",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Monument_a_Colom",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/santa_maria_mar.jpg",
+    "thumb": "fotos/santa_maria_mar-s.jpg",
+    "w": 960,
+    "h": 1296,
+    "position": "50% 42%",
+    "author": "Urga, con edición de Hendrik Manuels Stoops Lugo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar%2C_Barcelona_%E2%80%93_Main_fa%C3%A7ade_%28perspective_corrected%29.png"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/santa_maria_mar_b.jpg",
+     "thumb": "fotos/santa_maria_mar_b-s.jpg",
+     "w": 960,
+     "h": 662,
+     "position": "50% 50%",
+     "author": "Josep Renalias",
+     "license": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar_-_Nau_interior.JPG",
+     "caption": "Las columnas y la bóveda del presbiterio."
+    }
+   ],
+   "id": "santa_maria_mar",
+   "order": 18,
+   "name": "Basílica de Santa Maria del Mar",
+   "category": "church",
+   "kind": "templo",
+   "zone": "mar",
+   "address": "Plaça de Santa Maria, 1",
+   "lat": 41.38361,
+   "lon": 2.18194,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 15,
+   "audio_minutes": 2.0,
+   "next_leg_m": 124,
+   "tagline": "La iglesia que levantó un barrio",
+   "intro": "Se construyó en solo cincuenta y cuatro años, algo rarísimo en una iglesia medieval, y por eso es tan unitaria. La pagaron y la levantaron los vecinos de la Ribera, con los descargadores del puerto llevando piedra a la espalda.",
+   "narration": [
+    "Mirad la puerta principal antes de entrar. En las hojas y en los capiteles hay unas figuras pequeñas que cargan bultos. No son santos ni reyes. Son bastaixos, los descargadores del puerto.",
+    "En el siglo catorce este barrio, la Ribera, era el de los mercaderes, los marineros y los artesanos. Querían una iglesia propia, distinta de la catedral de los obispos y los reyes. La primera piedra se puso el veinticinco de marzo de mil trescientos veintinueve. Los maestros fueron Berenguer de Montagut y Ramon Despuig.",
+    "La última se colocó en noviembre de mil trescientos ochenta y tres. Cincuenta y cuatro años. Otras iglesias tardaban siglos y cambiaban de estilo a medio camino. Esta, no. Por eso, cuando entréis, todo parece pensado por la misma cabeza.",
+    "Los bastaixos llevaban la piedra desde la zona de Montjuïc y la playa hasta aquí. La tradición cuenta que lo hacían cargándola a la espalda, sin cobrar. La novela La catedral del mar los hizo famosos en todo el mundo.",
+    "Dentro, haced una cosa: poneos en el centro y mirad las columnas. Son delgadas, octogonales y están muy separadas. Casi no interrumpen la vista. Es el gótico catalán: no busca tanto la altura como el espacio, la sensación de una gran sala llena de aire.",
+    "Las desgracias también cuentan. El terremoto de mil cuatrocientos veintiocho destruyó el rosetón, que se rehízo en mil cuatrocientos cincuenta y nueve. Y en mil novecientos treinta y seis, al empezar la Guerra Civil, un incendio que según las crónicas duró once días acabó con el altar barroco y con casi toda la decoración.",
+    "Lo que quedó fue la piedra. Y quizá por eso hoy emociona tanto: no hay nada que distraiga.",
+    "Es un lugar de culto. Hablad bajo y, si hay una ceremonia, volved más tarde."
+   ],
+   "history": [
+    {
+     "date": "Siglos IV-V",
+     "text": "Enterramientos de la Antigüedad tardía en la zona."
+    },
+    {
+     "date": "1329",
+     "text": "Primera piedra el 25 de marzo."
+    },
+    {
+     "date": "1383",
+     "text": "Se cierra la última bóveda en noviembre."
+    },
+    {
+     "date": "1428",
+     "text": "Un terremoto derriba el rosetón. El actual es de 1459."
+    },
+    {
+     "date": "1714",
+     "text": "Daños durante el asedio de Barcelona."
+    },
+    {
+     "date": "1936",
+     "text": "Un incendio destruye el altar barroco y gran parte de la decoración."
+    }
+   ],
+   "curiosities": [
+    "Una lápida junto a la puerta que da al Fossar recuerda la fecha de inicio de la obra.",
+    "Antes hubo otra iglesia, Santa Maria de les Arenes, es decir, «de las arenas»: la playa estaba muy cerca.",
+    "Según la tradición, las reliquias de Santa Eulàlia se encontraron en esa iglesia en el año 877.",
+    "Está rodeada de calles estrechas, así que cuesta verla entera desde fuera."
+   ],
+   "look_for": [
+    {
+     "title": "Los bastaixos",
+     "text": "Figuras con carga en la puerta principal."
+    },
+    {
+     "title": "El rosetón",
+     "text": "Sobre la entrada, calado de mediados del siglo XV."
+    },
+    {
+     "title": "Las columnas",
+     "text": "Ocho lados, muy finas y separadas: cuenta los pasos entre dos de ellas."
+    },
+    {
+     "title": "La lápida de 1329",
+     "text": "A la derecha de la puerta del Fossar de les Moreres."
+    }
+   ],
+   "interpretations": [
+    "Se la llama «catedral del mar» o «catedral del pueblo» por el papel de los vecinos, aunque nunca ha sido sede de un obispo."
+   ],
+   "legends": [
+    "Se ha dicho que aquí estuvo enterrada Santa Eulàlia. Es tradición antigua: la necrópolis excavada no ha dado pruebas explícitas de culto cristiano."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "Acceso a pie de calle. Interior amplio. Lugar de culto: silencio y ropa adecuada.",
+    "hours": "Horarios distintos para culto y visita. Consulta la web oficial.",
+    "url": "https://www.santamariadelmarbarcelona.org/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Santa Maria del Mar",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santa-maria-del-mar",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Santa Maria del Mar",
+     "author": "L'art gòtic a Catalunya, Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/lart-gotic-a-catalunya/santa-maria-del-mar",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Santa Maria del Mar",
+     "author": "Betevé",
+     "url": "https://beteve.cat/general/temple-gotic-esglesia-santa-maria-mar/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Basílica de Santa Maria del Mar",
+     "author": "Barcelona Bus Turístic",
+     "url": "https://www.barcelonabusturistic.cat/en/basilica-de-santa-maria-del-mar",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/fossar_moreres.jpg",
+    "thumb": "fotos/fossar_moreres-s.jpg",
+    "w": 960,
+    "h": 1280,
+    "position": "50% 55%",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fossar_de_les_Moreres_night.jpg"
+   },
+   "detail_photos": [],
+   "id": "fossar_moreres",
+   "order": 19,
+   "name": "Fossar de les Moreres",
+   "category": "memorial",
+   "kind": "memoria",
+   "zone": "mar",
+   "address": "Plaça del Fossar de les Moreres",
+   "lat": 41.383684,
+   "lon": 2.182433,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 796,
+   "tagline": "Una llama sobre un antiguo cementerio",
+   "intro": "Pegada a Santa Maria del Mar, esta plaza de ladrillo rojo cubre el cementerio de la parroquia. Aquí se enterró a defensores de la ciudad caídos en el asedio de 1714, y una llama los recuerda desde 2001.",
+   "narration": [
+    "Estáis sobre un antiguo cementerio. Fossar quiere decir eso, cementerio, y moreres son las moreras, los árboles que le dieron nombre.",
+    "Era el camposanto pequeño de Santa Maria del Mar. En mil setecientos catorce se convirtió en otra cosa.",
+    "Para entenderlo, hay que retroceder. Al morir sin hijos el rey Carlos Segundo, media Europa se peleó por el trono de España. Cataluña acabó apoyando al candidato de la casa de Austria, frente a Felipe Quinto, de la casa de Borbón. Cuando los aliados se retiraron, Barcelona decidió resistir sola.",
+    "El asedio duró más de un año. El once de septiembre de mil setecientos catorce llegó el asalto final, y la ciudad cayó. Muchos de los muertos se enterraron en el lugar más cercano al frente: este.",
+    "Después, el cementerio se cerró, se pavimentó y casi se olvidó. Lo rescató un poema. En el siglo diecinueve, el dramaturgo Frederic Soler, conocido como Pitarra, escribió sobre un sepulturero que se niega a enterrar aquí a un enemigo, aunque ese enemigo es su propio hijo.",
+    "Unos versos de ese poema están escritos en el muro bajo de granito rojo. Dicen, en catalán, que en el Fossar de les Moreres no se entierra a ningún traidor. Recordad que es literatura, no un documento de la época.",
+    "La plaza actual es de mil novecientos ochenta y nueve, obra de Carme Fiol. El suelo de ladrillo se hunde suavemente hacia el centro. Y el pebetero, esa columna curvada con la llama, se añadió en dos mil uno.",
+    "Cada once de septiembre, en la Diada, mucha gente trae flores. Para unos es un lugar político y para otros, sobre todo, un lugar de duelo. En cualquier caso, es una tumba. Tratadla con respeto."
+   ],
+   "history": [
+    {
+     "date": "Edad Media",
+     "text": "Cementerio menor de la parroquia de Santa Maria del Mar."
+    },
+    {
+     "date": "11 de septiembre de 1714",
+     "text": "Caída de Barcelona. Se entierra aquí a defensores de la ciudad."
+    },
+    {
+     "date": "1816",
+     "text": "Se ordena pavimentar los cementerios parroquiales."
+    },
+    {
+     "date": "1989",
+     "text": "Nueva plaza diseñada por Carme Fiol."
+    },
+    {
+     "date": "2001",
+     "text": "Se instala el pebetero con la llama."
+    }
+   ],
+   "curiosities": [
+    "Hasta 1978 se usaba como aparcamiento.",
+    "Un puente cubierto unía la iglesia con el antiguo palacio real. Se desmontó en los años ochenta.",
+    "El muro rojo mide unos 30 metros y las letras, unos 25 centímetros.",
+    "En el poema, el sepulturero descubre que el soldado enemigo es su hijo."
+   ],
+   "look_for": [
+    {
+     "title": "La inscripción",
+     "text": "Letras grandes en el muro bajo de granito rojo."
+    },
+    {
+     "title": "La llama",
+     "text": "En la punta de una columna curva que se inclina hacia la basílica."
+    },
+    {
+     "title": "El suelo",
+     "text": "Ladrillo rojo que desciende hacia el centro de la plaza."
+    }
+   ],
+   "interpretations": [
+    "El lugar tiene hoy una fuerte carga simbólica para el catalanismo. El significado político es posterior a los hechos y se construyó sobre todo desde el siglo XIX."
+   ],
+   "legends": [
+    "La historia del sepulturero que rechaza a su propio hijo es una creación literaria de Pitarra, no un hecho documentado."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "Superficie en ligera pendiente. Memorial: no os sentéis en el muro ni dejéis objetos junto al pebetero.",
+    "hours": "Espacio público.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Fossar de les Moreres",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Fossar_de_les_Moreres",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Santa Maria del Mar",
+     "author": "L'art gòtic a Catalunya, Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/lart-gotic-a-catalunya/santa-maria-del-mar",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/ciutadella.jpg",
+    "thumb": "fotos/ciutadella-s.jpg",
+    "w": 1050,
+    "h": 1400,
+    "position": "50% 55%",
+    "author": "Enric",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:017_Parc_de_la_Ciutadella_%28Barcelona%29%2C_Desconsol_de_Josep_Llimona%2C_amb_el_Parlament_al_fons.jpg"
+   },
+   "detail_photos": [],
+   "id": "ciutadella",
+   "order": 20,
+   "name": "Parc de la Ciutadella",
+   "category": "park",
+   "kind": "parque",
+   "zone": "ciutadella",
+   "address": "Parc de la Ciutadella, Plaça de Joan Fiveller",
+   "lat": 41.38811,
+   "lon": 2.18752,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 15,
+   "audio_minutes": 2.0,
+   "next_leg_m": 291,
+   "tagline": "De fortaleza odiada a jardín de todos",
+   "intro": "Felipe V mandó construir aquí una ciudadela militar para controlar la ciudad derrotada. Siglo y medio después, los barceloneses la derribaron y plantaron un parque que en 1888 recibió la primera Exposición Universal de España.",
+   "narration": [
+    "Es difícil imaginarlo entre árboles y patos, pero este parque nació de una derrota.",
+    "Después de mil setecientos catorce, el rey Felipe Quinto ordenó levantar aquí una fortaleza enorme. No estaba pensada para defender Barcelona, sino para vigilarla. Para hacer sitio se derribó una parte del barrio de la Ribera, con las casas de miles de personas. Si alguna vez entráis en el antiguo mercado del Born, muy cerca, veréis las calles de aquel barrio desaparecido.",
+    "Durante siglo y medio, la ciudadela fue el edificio más odiado de la ciudad. También sirvió de prisión.",
+    "En mil ochocientos sesenta y nueve, el general Prim la cedió a la ciudad, y los barceloneses se dieron prisa en derribarla. En su lugar se decidió hacer algo que Barcelona no tenía: un gran parque público. El proyecto fue de Josep Fontserè.",
+    "Cuando el parque aún estaba creciendo, llegó otra idea ambiciosa. En mil ochocientos ochenta y ocho, el alcalde Rius i Taulet organizó aquí la Exposición Universal. Europa vino a mirar. La exposición acabó con un déficit considerable, pero la ciudad se vio a sí misma como una capital moderna.",
+    "Casi todo lo que se construyó era provisional. Quedaron algunos edificios, como el castillo de los tres dragones, de Domènech i Montaner, hecho de ladrillo y hierro para ser el restaurante.",
+    "Y de la fortaleza también queda algo. Delante de vosotros está el antiguo arsenal, que hoy es el Parlamento de Cataluña. Un edificio militar, construido para someter a la ciudad, acabó convertido en la sede de su cámara.",
+    "Delante, en el estanque, hay una escultura de Josep Llimona titulada Desconsol, desconsuelo. Miradla un momento. Después, seguid el ruido del agua, si la hay, hacia la cascada."
+   ],
+   "history": [
+    {
+     "date": "1714",
+     "text": "Fin de la guerra de Sucesión. Felipe V ordena construir la ciudadela."
+    },
+    {
+     "date": "1869",
+     "text": "El general Prim cede los terrenos a la ciudad. Empieza el derribo."
+    },
+    {
+     "date": "1872",
+     "text": "Se aprueba el parque de Josep Fontserè."
+    },
+    {
+     "date": "1888",
+     "text": "Exposición Universal, del 20 de mayo al 9 de diciembre."
+    },
+    {
+     "date": "1951",
+     "text": "El parque se declara jardín artístico."
+    }
+   ],
+   "curiosities": [
+    "Durante muchos años fue el único parque público de la ciudad.",
+    "El parque tiene unas 17 hectáreas, sin contar el zoo.",
+    "El Hotel Internacional de la exposición se levantó en pocas semanas junto al puerto y se derribó al terminar.",
+    "El castillo de los tres dragones nació como restaurante."
+   ],
+   "look_for": [
+    {
+     "title": "El arsenal",
+     "text": "Hoy Parlament de Catalunya, en la antigua plaza de armas."
+    },
+    {
+     "title": "Desconsol",
+     "text": "Figura femenina inclinada en el centro del estanque ovalado. La del parque es una copia."
+    },
+    {
+     "title": "El castillo de los tres dragones",
+     "text": "Ladrillo visto y torres, en la esquina con el Passeig de Picasso."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [],
+   "practical": {
+    "access": "Caminos anchos de tierra y grava, casi todo llano. Hay fuentes y lavabos públicos.",
+    "hours": "El parque cierra de noche. El horario cambia según la época del año.",
+    "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/parks-and-gardens/parc-de-la-ciutadella-92086011921",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Parc de la Ciutadella",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/parc-de-la-ciutadella",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Exposició Universal de Barcelona",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/exposicio-universal-de-barcelona",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Parc de la Ciutadella",
+     "author": "Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/parks-and-gardens/parc-de-la-ciutadella-92086011921",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Parque de la Ciudadela",
+     "author": "Wikipedia en español",
+     "url": "https://es.wikipedia.org/wiki/Parque_de_la_Ciudadela",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/cascada.jpg",
+    "thumb": "fotos/cascada-s.jpg",
+    "w": 1200,
+    "h": 800,
+    "position": "50% 50%",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ciutadella_Park_fountain.jpg"
+   },
+   "detail_photos": [],
+   "id": "cascada",
+   "order": 21,
+   "name": "Cascada Monumental",
+   "category": "monument",
+   "kind": "arte",
+   "zone": "ciutadella",
+   "address": "Parc de la Ciutadella",
+   "lat": 41.38996,
+   "lon": 2.18659,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 164,
+   "tagline": "Una fuente exagerada y un becario llamado Gaudí",
+   "intro": "Un arco de triunfo lleno de agua, con Venus en una concha y un carro dorado arriba. La proyectó Josep Fontserè, no Gaudí. Pero entre sus ayudantes había un estudiante de arquitectura que acabaría siendo muy famoso.",
+   "narration": [
+    "Poneos delante, a cierta distancia, y dejad que os impresione. Está hecha para eso. Hay escaleras, rocas, monstruos, dioses y un carro dorado en lo más alto.",
+    "La diseñó Josep Fontserè, el autor del parque, y empezó a construirse en mil ochocientos setenta y cinco. Se inspiró en una fuente monumental de Marsella.",
+    "Muchas guías dicen que es de Gaudí. No es exacto. Gaudí era entonces un estudiante y trabajó como ayudante de Fontserè. Se le atribuyen el proyecto hidráulico, es decir, cómo hacer que el agua suba y caiga, la gruta artificial escondida detrás y algunos detalles decorativos. Hay, por ejemplo, unos medallones con lagartos que podrían ser suyos. Nada mal para un becario.",
+    "Se inauguró en mil ochocientos ochenta y uno, pero sin las esculturas. Y no gustó demasiado. La criticaron por grande, por recargada y porque no estaba alineada con ninguna avenida.",
+    "Vamos a recorrerla de abajo arriba. En la parte inferior, cuatro grifos, criaturas mitad águila y mitad león, obra de Rafael Atché, el mismo escultor de la estatua de Colón. En el centro, el nacimiento de Venus, con la diosa de pie sobre una concha, del taller de los hermanos Vallmitjana.",
+    "Y arriba, brillando, la Cuadriga de la Aurora, de Rossend Nobas: la diosa del amanecer en un carro tirado por caballos. Si os la encontráis con sol de frente, entenderéis la idea.",
+    "Puede que hoy la cascada no lleve agua. En los últimos años se ha detenido para ahorrar en épocas de sequía. Sin agua también tiene su gracia: se aprecian mejor las rocas y los detalles.",
+    "El siguiente personaje lleva más de un siglo esperando a los niños. Está a un par de minutos, y pesa bastante."
+   ],
+   "history": [
+    {
+     "date": "1875",
+     "text": "Empieza la obra según el proyecto de Josep Fontserè."
+    },
+    {
+     "date": "1881",
+     "text": "Se inaugura sin las esculturas."
+    },
+    {
+     "date": "1888",
+     "text": "Se completa la decoración escultórica para la Exposición Universal."
+    },
+    {
+     "date": "2009",
+     "text": "Última gran restauración mencionada en las fuentes."
+    }
+   ],
+   "curiosities": [
+    "El modelo fue el Château d'Eau del Palais Longchamp de Marsella.",
+    "Detrás hay una gruta artificial y un antiguo depósito que llegó a usarse como acuario. No se visitan.",
+    "Las críticas de la época la consideraron desproporcionada.",
+    "El escultor de los grifos, Rafael Atché, hizo también el Colón del puerto."
+   ],
+   "look_for": [
+    {
+     "title": "La cuadriga",
+     "text": "Carro dorado en lo alto del arco."
+    },
+    {
+     "title": "Venus",
+     "text": "Figura blanca en el centro, sobre una concha."
+    },
+    {
+     "title": "Los cuatro grifos",
+     "text": "En el nivel inferior, echando agua por la boca cuando funciona."
+    },
+    {
+     "title": "Los lagartos",
+     "text": "Medallones en relieve que flanquean una puerta de la parte trasera."
+    }
+   ],
+   "interpretations": [
+    "No hay un programa simbólico claro. Algunos estudios proponen como hilo común el agua y el nacimiento."
+   ],
+   "legends": [],
+   "doubts": [
+    "El grupo de Venus se atribuye tradicionalmente a Venanci Vallmitjana. Un estudio de la Universitat de Barcelona asigna la ejecución a Eduard B. Alentorn bajo la dirección de los Vallmitjana.",
+    "La participación de Gaudí está aceptada, pero su alcance exacto se basa en atribuciones."
+   ],
+   "practical": {
+    "access": "Plaza llana delante. Las escaleras laterales no son accesibles con silla de ruedas.",
+    "hours": "La web municipal ha anunciado paradas del agua como medida de ahorro. Puede estar seca.",
+    "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/parks-and-gardens/parc-de-la-ciutadella-92086011921",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Cascada del Parc de la Ciutadella",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Cascada_del_Parc_de_la_Ciutadella",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Parc de la Ciutadella",
+     "author": "Ajuntament de Barcelona",
+     "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/parks-and-gardens/parc-de-la-ciutadella-92086011921",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Naixement de Venus",
+     "author": "Museu Virtual, Universitat de Barcelona",
+     "url": "https://museuvirtual.ub.edu/wp-content/uploads/1.1.5.-Naixement-de-Venus.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Parc de la Ciutadella",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/parc-de-la-ciutadella",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/mamut.jpg",
+    "thumb": "fotos/mamut-s.jpg",
+    "w": 1200,
+    "h": 795,
+    "position": "50% 50%",
+    "author": "Selbymay",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mammoth_sculpture.JPG"
+   },
+   "detail_photos": [],
+   "id": "mamut",
+   "order": 22,
+   "name": "Mamut de la Ciutadella",
+   "category": "sculpture",
+   "kind": "arte",
+   "zone": "ciutadella",
+   "address": "Parc de la Ciutadella",
+   "lat": 41.38908,
+   "lon": 2.18721,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 5,
+   "audio_minutes": 2.0,
+   "next_leg_m": 725,
+   "tagline": "El único superviviente de una manada imaginaria",
+   "intro": "Mide más de cinco metros de alto y es de hormigón. Se inauguró en diciembre de 1907 como la primera pieza de un parque de animales prehistóricos a tamaño natural que nunca llegó a completarse.",
+   "narration": [
+    "Aquí está el vecino más grande del parque. Acercaos a la trompa: casi todas las familias de Barcelona tienen una foto en este sitio.",
+    "Parece de piedra, pero es de hormigón armado, un material muy moderno cuando se hizo. Mide cinco metros y sesenta centímetros de alto, y siete y medio de largo. Lo realizó el escultor Miquel Dalmau y se inauguró el doce de diciembre de mil novecientos siete.",
+    "La idea no fue de un artista, sino de unos científicos. En la Junta de Ciencias Naturales de Barcelona había tres geólogos entusiastas: Jaume Almera, Artur Bofill y Norbert Font i Sagué. Este último era sacerdote, explorador de cuevas y un gran divulgador. Quería que la gente entendiera la prehistoria sin necesidad de abrir un libro.",
+    "Su plan era fabuloso: llenar el parque de animales extinguidos a tamaño real. Doce en total. En Londres y cerca de Hamburgo ya se habían hecho cosas parecidas. Imaginad pasear entre los árboles y encontraros un dinosaurio detrás de cada curva.",
+    "El mamut fue el primero. Y el último. Norbert Font i Sagué murió joven, en mil novecientos diez, y sin su energía el proyecto se detuvo. Se cuenta que el siguiente habría sido un diplodocus.",
+    "Así que este mamut es, en realidad, el superviviente de una manada que nunca existió.",
+    "Un dato para los más pequeños: los mamuts eran parientes muy cercanos de los elefantes. No eran dinosaurios, ni vivieron en su época. Los dinosaurios habían desaparecido muchísimos millones de años antes.",
+    "Haced la foto sentados en la trompa, si hay sitio, y dejad turno a los demás. Después salimos del parque hacia el norte, por un paseo muy ancho con palmeras."
+   ],
+   "history": [
+    {
+     "date": "1906",
+     "text": "Se crea la Junta Municipal de Ciencias Naturales."
+    },
+    {
+     "date": "12 de diciembre de 1907",
+     "text": "Inauguración del mamut, obra de Miquel Dalmau."
+    },
+    {
+     "date": "1910",
+     "text": "Muere Norbert Font i Sagué y el proyecto se abandona."
+    },
+    {
+     "date": "1981 y 1998",
+     "text": "Restauraciones."
+    }
+   ],
+   "curiosities": [
+    "Estaban previstas doce esculturas de animales extinguidos.",
+    "Es de hormigón armado pintado, no de piedra como se suele decir.",
+    "El proyecto se inspiraba en parques de Londres y Stellingen, cerca de Hamburgo.",
+    "La primera partida fue de 15.000 pesetas del presupuesto de 1907."
+   ],
+   "look_for": [
+    {
+     "title": "La trompa",
+     "text": "Curva y baja: es el asiento más fotografiado del parque."
+    },
+    {
+     "title": "Los colmillos",
+     "text": "Síguelos con la vista: casi cierran un círculo."
+    },
+    {
+     "title": "El pelaje",
+     "text": "Textura modelada en el hormigón."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [
+    "El material inicial lo describía como un mamut de piedra. Las fuentes coinciden en que es de hormigón armado."
+   ],
+   "practical": {
+    "access": "Zona de tierra llana. Subirse a otras partes que no sean la trompa puede ser peligroso y daña la escultura.",
+    "hours": "Mismo horario que el parque.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Estudio sobre el mamut y las colecciones de la Junta de Ciències Naturals",
+     "author": "Repositorio CORE",
+     "url": "https://core.ac.uk/download/39042373.pdf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El mamut de la Ciutadella",
+     "author": "Betevé",
+     "url": "https://beteve.cat/va-passar-aqui/el-mamut-de-la-ciutadella/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Mamut (escultura)",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Mamut_(escultura)",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/arc_triomphe.jpg",
+    "thumb": "fotos/arc_triomphe-s.jpg",
+    "w": 1200,
+    "h": 842,
+    "position": "50% 50%",
+    "author": "Selbymay",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Arc_de_Triomf_%282%29.JPG"
+   },
+   "detail_photos": [],
+   "id": "arc_triomphe",
+   "order": 23,
+   "name": "Arc de Triomf",
+   "category": "monument",
+   "kind": "arte",
+   "zone": "ciutadella",
+   "address": "Passeig de Lluís Companys",
+   "lat": 41.39111,
+   "lon": 2.18056,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 10,
+   "audio_minutes": 2.0,
+   "next_leg_m": 88,
+   "tagline": "Un arco que no celebra ninguna guerra",
+   "intro": "La mayoría de los arcos de triunfo presumen de batallas. Este daba la bienvenida. Josep Vilaseca lo construyó en ladrillo rojo como entrada a la Exposición Universal de 1888, con doce figuras aladas y una colonia de murciélagos de piedra.",
+   "narration": [
+    "Colocaos en el paseo, con el arco delante, y fijaos en el material. No es mármol ni granito. Es ladrillo, el ladrillo de las fábricas y las casas de Barcelona, colocado con una paciencia increíble.",
+    "Lo diseñó Josep Vilaseca. ¿Os suena? Es el arquitecto de la casa de los paraguas y el dragón, la de La Rambla. Era la puerta principal de la Exposición Universal de mil ochocientos ochenta y ocho. Antes se había propuesto una torre de más de doscientos metros, pero se optó por algo más razonable: treinta metros de altura.",
+    "Lo mejor es lo que no cuenta. No hay soldados ni batallas. Es un arco civil, dedicado al progreso, al trabajo y a los invitados.",
+    "Mirad el friso de este lado, el que da al parque. Lo hizo un joven Josep Llimona y representa la entrega de premios a los participantes. Ahora pasad por debajo y mirad el otro lado. Allí Josep Reynés esculpió a Barcelona como una dama coronada que abre los brazos para recibir a las naciones.",
+    "En los laterales están la agricultura, la industria y el comercio, y las artes y las ciencias.",
+    "Seguid buscando. En lo alto de las columnas hay doce figuras con alas que levantan coronas y trompetas. En el arco veréis los escudos de las provincias españolas de la época, con el de Barcelona más grande, en la clave. Y un poco más abajo, unos murciélagos de piedra, un animal ligado al rey Jaume Primero en la heráldica de la Corona de Aragón.",
+    "Se suele decir que es de estilo neomudéjar. Algunos especialistas prefieren hablar de un eclecticismo que ya anuncia el Modernisme.",
+    "La exposición cerró en diciembre y casi todo se desmontó. El arco se quedó. Hoy es meta de carreras, punto de encuentro y, los domingos, pista de baile."
+   ],
+   "history": [
+    {
+     "date": "1888",
+     "text": "Se construye como acceso principal a la Exposición Universal."
+    },
+    {
+     "date": "1901",
+     "text": "Se inaugura en el otro extremo del paseo el monumento a Rius i Taulet."
+    },
+    {
+     "date": "1990",
+     "text": "Restauración del arco y reforma del paseo."
+    }
+   ],
+   "curiosities": [
+    "Sustituyó a un proyecto de torre de más de 200 metros.",
+    "Dentro de las columnas hay dos escaleras de caracol que suben a la azotea.",
+    "La primera hornada de cerámica salió mal y la decoración no estuvo lista a tiempo para la inauguración.",
+    "El paseo tiene unos 50 metros de ancho y lo presidían grandes farolas de Pere Falqués."
+   ],
+   "look_for": [
+    {
+     "title": "Barcelona recibe a las naciones",
+     "text": "Friso del lado de montaña, hacia Passeig de Sant Joan."
+    },
+    {
+     "title": "Los murciélagos",
+     "text": "Relieves en las impostas, donde arranca el arco."
+    },
+    {
+     "title": "Las doce famas",
+     "text": "Figuras aladas en lo alto de las columnas."
+    },
+    {
+     "title": "Las coronas",
+     "text": "Remates de cerámica sobre las cúpulas pequeñas."
+    }
+   ],
+   "interpretations": [
+    "La etiqueta «neomudéjar» es habitual por el uso del ladrillo y la cerámica, pero no todos los autores la comparten."
+   ],
+   "legends": [
+    "Se cuenta que Jaume I adoptó el murciélago porque uno despertó a su ejército antes de un ataque nocturno, durante la conquista de Valencia. Es tradición legendaria."
+   ],
+   "doubts": [],
+   "practical": {
+    "access": "Paseo peatonal ancho y llano. Cuidado al cruzar el carril bici.",
+    "hours": "Espacio público. El interior no se visita.",
+    "url": "",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Arc de Triomf",
+     "author": "Setmanes d'Arquitectura, Ajuntament de Barcelona",
+     "url": "https://barcelona.cat/setmanesarquitectura/en/venues/arc-de-triomf",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Arc de Triomf de Barcelona",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Arc_de_Triomf_de_Barcelona",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Exposició Universal de Barcelona",
+     "author": "Gran Enciclopèdia Catalana",
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/exposicio-universal-de-barcelona",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/triangle_friki.jpg",
+    "thumb": "fotos/triangle_friki-s.jpg",
+    "w": 960,
+    "h": 720,
+    "position": "50% 50%",
+    "author": "Pere prlpz",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geek_Triangle.jpg"
+   },
+   "detail_photos": [],
+   "id": "triangle_friki",
+   "order": 24,
+   "name": "Triangle Friki",
+   "category": "shopping_area",
+   "kind": "barrio",
+   "zone": "final",
+   "address": "Passeig de Sant Joan, entre Arc de Triomf y Ronda de Sant Pere",
+   "lat": 41.3916,
+   "lon": 2.1799,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 15,
+   "audio_minutes": 2.0,
+   "next_leg_m": 1785,
+   "tagline": "La catedral del cómic también tiene fieles",
+   "intro": "Nadie lo planeó. En 1983 abrió una librería de cómics cerca del Arc de Triomf, luego otra de ciencia ficción, después otra de cine raro. Hoy el barrio reúne decenas de tiendas de manga, juegos y cultura pop.",
+   "narration": [
+    "Cambio de época. Pasamos de las diosas con trompeta a los superhéroes con capa, que tampoco son tan distintos.",
+    "A esta zona la llaman el Triangle Friki, el triángulo friki. Empezó por casualidad. En mil novecientos ochenta y tres, Norma Còmics abrió una tienda junto a la editorial del mismo nombre, aquí, en el Passeig de Sant Joan. Dos años después llegó Gigamesh, especializada en ciencia ficción y fantasía. Y en mil novecientos noventa y nueve abrió Freaks, con cine, ilustración y rarezas.",
+    "Tres tiendas, tres vértices. De ahí el triángulo.",
+    "Con los años se fueron sumando otras: manga, juegos de mesa, rol, videojuegos, figuras, escape rooms. Las tiendas se ayudan entre ellas más de lo que compiten. Gigamesh llegó a editar un mapa de la zona con todos los comercios, incluso los ajenos. La edición de dos mil veinticinco recogía veintinueve.",
+    "Ese mapa tiene una historia curiosa. Cuando Barcelona optaba a acoger la Eurocon de dos mil dieciséis, el gran encuentro europeo de ciencia ficción, los representantes lo enseñaron al jurado. Una ciudad con un barrio friki cartografiado. Ganaron.",
+    "En dos mil dieciocho, Norma Còmics recibió un premio Eisner como mejor librería de cómics. Los Eisner son algo así como los Oscar del tebeo.",
+    "Si queréis entrar en alguna, acordad antes un tiempo límite. Os lo digo con cariño: es fácil perder a la familia entre estanterías. Tened en cuenta que los domingos la mayoría cierra, y que los negocios cambian. En la ficha tenéis las direcciones históricas, pero comprobadlas antes.",
+    "Cuando salgáis, queda el último tramo. Son unos mil ochocientos metros por el Eixample hasta la Sagrada Família. Si alguien está cansado, el metro es una opción muy digna."
+   ],
+   "history": [
+    {
+     "date": "1983",
+     "text": "Abre Norma Còmics en el Passeig de Sant Joan."
+    },
+    {
+     "date": "1985",
+     "text": "Abre Gigamesh, especializada en ciencia ficción y fantasía."
+    },
+    {
+     "date": "1999",
+     "text": "Freaks completa el triángulo en la calle Alí Bei."
+    },
+    {
+     "date": "2014",
+     "text": "Gigamesh se reagrupa en Bailèn, 8."
+    },
+    {
+     "date": "2018",
+     "text": "Premio Eisner para Norma Còmics."
+    },
+    {
+     "date": "2025",
+     "text": "El mapa de la zona recoge 29 establecimientos."
+    }
+   ],
+   "curiosities": [
+    "El mapa friki sirvió para ganar la candidatura a la Eurocon 2016.",
+    "A veces se la llama también «Friki Valley».",
+    "No hay que confundirlo con el «Triangle Màgic», otra zona temática en las galerías Maldà, en el Gòtic.",
+    "El espacio unificado de Gigamesh ocupa unos 500 metros cuadrados."
+   ],
+   "look_for": [
+    {
+     "title": "Norma Còmics",
+     "text": "Passeig de Sant Joan, 9. Su web indica de lunes a sábado, de 10:30 a 20:30 (consultado el 1 de enero de 2027)."
+    },
+    {
+     "title": "Gigamesh",
+     "text": "Carrer de Bailèn, 8. Ciencia ficción, fantasía y juegos."
+    },
+    {
+     "title": "Freaks",
+     "text": "Carrer d'Alí Bei, 10. Dirección histórica: comprueba antes que siga abierta."
+    },
+    {
+     "title": "Los escaparates",
+     "text": "Juego de familia: gana quien reconozca más personajes."
+    }
+   ],
+   "interpretations": [],
+   "legends": [],
+   "doubts": [
+    "Las tiendas abren, cierran y se mudan. Solo hemos podido confirmar el horario de Norma Còmics en su web. El resto de direcciones procede de listados publicados."
+   ],
+   "practical": {
+    "access": "Aceras anchas. Cruces con tráfico y carril bici.",
+    "hours": "Horario comercial. La mayoría cierra domingos y festivos.",
+    "url": "https://www.normacomics.com/donde-estamos",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "Dónde estamos",
+     "author": "Norma Comics (web oficial)",
+     "url": "https://www.normacomics.com/donde-estamos",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "El Triángulo Friqui actualiza su mapa con 29 negocios",
+     "author": "Eix Fort Pienc",
+     "url": "https://www.eixfortpienc.com/es/noticia/el-triangulo-friqui-actualiza-su-mapa-con-29-negocios-unicos-en-barcelona",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Triangle friqui",
+     "author": "Viquipèdia (enciclopedia colaborativa)",
+     "url": "https://ca.wikipedia.org/wiki/Triangle_friqui",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "photo": {
+    "file": "fotos/sagrada_familia.jpg",
+    "thumb": "fotos/sagrada_familia-s.jpg",
+    "w": 933,
+    "h": 1400,
+    "position": "50% 30%",
+    "author": "ProtoplasmaKid",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+   },
+   "detail_photos": [
+    {
+     "file": "fotos/cuadro.jpg",
+     "thumb": "fotos/cuadro-s.jpg",
+     "w": 960,
+     "h": 1089,
+     "position": "50% 50%",
+     "author": "Ad Meskens",
+     "license": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Sagrada_Familia_passion_facade_magic_square.jpg",
+     "caption": "El cuadrado de números de la fachada de la Pasión."
+    }
+   ],
+   "id": "sagrada_familia",
+   "order": 25,
+   "name": "Basílica de la Sagrada Família",
+   "category": "church",
+   "kind": "templo",
+   "zone": "final",
+   "address": "Carrer de Mallorca, 401",
+   "lat": 41.40369,
+   "lon": 2.17433,
+   "coordinates_source": "Viquipèdia / Wikimedia, consultada por API, 2027-01-01",
+   "visit_minutes": 30,
+   "audio_minutes": 2.5,
+   "next_leg_m": null,
+   "tagline": "El bosque de piedra que sigue creciendo",
+   "intro": "Empezó en 1882 como una iglesia neogótica más. Gaudí la convirtió en la obra de su vida y murió sin verla terminada. En febrero de 2026, su torre central alcanzó los 172,5 metros. Todavía no está acabada.",
+   "narration": [
+    "Hemos llegado. Antes de acercaros, buscad un punto con perspectiva, como el parque con estanque que queda delante de una de las fachadas. Dejad que se vea entera.",
+    "La primera piedra se puso el diecinueve de marzo de mil ochocientos ochenta y dos. El arquitecto era Francisco de Paula del Villar, que pronto se marchó por desacuerdos. En mil ochocientos ochenta y tres se hizo cargo Antoni Gaudí, con treinta y un años. Le dedicó cuarenta y tres, los últimos casi en exclusiva. Murió en mil novecientos veintiséis, atropellado por un tranvía.",
+    "Gaudí sabía que no la acabaría. Por eso se concentró en una fachada, la del Nacimiento, para que sirviera de modelo. Es la que da a la calle de la Marina, y parece una montaña que hubiera florecido. Buscad las dos columnas que separan las puertas. Cada una descansa sobre una tortuga: la del lado del mar es marina y la del lado de la montaña, terrestre.",
+    "Ahora dad la vuelta al edificio. La fachada de la Pasión es todo lo contrario: dura, desnuda, con figuras angulosas de Josep Maria Subirachs. Cerca del beso de Judas hay un cuadro de dieciséis números. Sumad cualquier fila, cualquier columna o cualquiera de las dos diagonales. Siempre da treinta y tres, la edad que la tradición atribuye a Jesús al morir.",
+    "¿Es un cuadrado mágico? No del todo. Uno clásico de este tamaño usa los números del uno al dieciséis, sin repetir, y suma treinta y cuatro. Este repite el diez y el catorce, y le faltan el doce y el dieciséis. Es un cuadrado mágico con trampa.",
+    "Si entráis, mirad hacia arriba. Las columnas se ramifican como árboles, y las vidrieras tiñen la luz: tonos fríos por la mañana y cálidos por la tarde.",
+    "El veinte de febrero de dos mil veintiséis se colocó la última pieza de la cruz de la torre de Jesucristo. Con ciento setenta y dos metros y medio, es la iglesia más alta del mundo, pero medio metro más baja que Montjuïc. Gaudí creía que la obra del hombre no debía superar a la naturaleza.",
+    "Faltan la fachada de la Gloria y otros elementos. La visita acaba aquí, pero el edificio, no. Gracias por caminar con nosotros."
+   ],
+   "history": [
+    {
+     "date": "1882",
+     "text": "Primera piedra el 19 de marzo, con proyecto de Francisco de Paula del Villar."
+    },
+    {
+     "date": "1883",
+     "text": "Antoni Gaudí asume la dirección."
+    },
+    {
+     "date": "1926",
+     "text": "Muere Gaudí, con una sola torre terminada."
+    },
+    {
+     "date": "1987",
+     "text": "Josep Maria Subirachs empieza a trabajar en la fachada de la Pasión."
+    },
+    {
+     "date": "20 de febrero de 2026",
+     "text": "Se completa el exterior de la torre de Jesucristo: 172,5 metros."
+    },
+    {
+     "date": "10 de junio de 2026",
+     "text": "El papa León XIV bendice la torre en el centenario de la muerte de Gaudí."
+    }
+   ],
+   "curiosities": [
+    "Hay 310 combinaciones de números del cuadrado que suman 33, según el blog oficial del templo.",
+    "Los números repetidos del cuadrado suman 48, y el blog oficial los relaciona con las letras INRI.",
+    "Superó a la catedral de Ulm como iglesia más alta del mundo en octubre de 2025.",
+    "Gaudí diseñó 18 torres: doce apóstoles, cuatro evangelistas, la Virgen y Jesucristo."
+   ],
+   "look_for": [
+    {
+     "title": "Las dos tortugas",
+     "text": "Base de las columnas de la fachada del Nacimiento: marina hacia el mar, terrestre hacia la montaña."
+    },
+    {
+     "title": "El cuadrado de números",
+     "text": "Fachada de la Pasión, junto al beso de Judas."
+    },
+    {
+     "title": "El ciprés",
+     "text": "Árbol verde con palomas blancas, en lo alto de la fachada del Nacimiento."
+    },
+    {
+     "title": "La cruz",
+     "text": "Cuatro brazos en la punta de la torre central."
+    }
+   ],
+   "interpretations": [
+    "Las tortugas suelen leerse como símbolo de lo permanente, y los contrastes entre fachadas como alegría y dolor.",
+    "La relación del cuadrado con las letras INRI la propone el propio blog de la basílica."
+   ],
+   "legends": [],
+   "doubts": [
+    "El material inicial hablaba de camaleones en la fachada del Nacimiento. En las fuentes oficiales que hemos consultado solo hemos podido confirmar las tortugas. Si encontráis un camaleón, avisad.",
+    "«Perfecto» no es la palabra para el cuadrado de números: filas, columnas y diagonales suman 33, pero no cumple las reglas de un cuadrado mágico clásico."
+   ],
+   "practical": {
+    "access": "Aceras muy concurridas alrededor. Cuidado al cruzar mientras hacéis fotos. Lugar de culto: hombros cubiertos para entrar.",
+    "hours": "Entrada con reserva previa, que suele agotarse. Compra solo en la web oficial.",
+    "url": "https://sagradafamilia.org/",
+    "verified": "2027-01-01"
+   },
+   "sources": [
+    {
+     "title": "El cuadrado mágico de la fachada de la Pasión",
+     "author": "Blog oficial de la Sagrada Família",
+     "url": "https://blog.sagradafamilia.org/en/the-magic-square-on-the-passion-facade/",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Cuaderno informativo 6: fachada del Nacimiento",
+     "author": "Sagrada Família (web oficial)",
+     "url": "https://sagradafamilia.org/documents/20142/1820631/cuaderno+6.pdf/a650b469-0243-5494-b701-f617a25d8e7d",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "Cuaderno informativo 10: campanarios y cimborrios",
+     "author": "Sagrada Família (web oficial)",
+     "url": "https://sagradafamilia.org/documents/20142/1693656/SF_Cuaderno_10_20260227_digital_AF.pdf/e3b79465-38c1-46b4-6880-da62abb4dc0f",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "¿Cuándo se termina la Sagrada Família?",
+     "author": "Arquisara",
+     "url": "https://arquisara.com/bitacora/articulos/sagrada-familia-cronologia-construccion",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "La odisea de 144 años para completar la Sagrada Familia",
+     "author": "CNN en Español, 9 de junio de 2026",
+     "url": "https://cnnespanol.cnn.com/2026/06/09/espana/barcelona-sagrada-familia-gaudi-torre-jesucristo-trax",
+     "accessed": "2027-01-01"
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "name": "Plaça Nova y las torres romanas",
+   "near": "catedral",
+   "lat": 41.38422,
+   "lon": 2.17506,
+   "text": "Dos torres flanquean la calle del Bisbe: eran una de las puertas de Barcino, la ciudad romana."
+  },
+  {
+   "name": "Plaça de Sant Jaume",
+   "near": "placa_rei",
+   "lat": 41.3825,
+   "lon": 2.1769,
+   "text": "El Ayuntamiento y la Generalitat, frente a frente, cerca de donde estuvo el foro romano."
+  },
+  {
+   "name": "Call jueu",
+   "near": "sant_felip_neri",
+   "lat": 41.3827,
+   "lon": 2.17577,
+   "text": "Las calles más estrechas del Gòtic corresponden al antiguo barrio judío, asaltado en 1391."
+  },
+  {
+   "name": "Palau Güell",
+   "near": "liceu",
+   "lat": 41.37882,
+   "lon": 2.17439,
+   "text": "Desvío de unos dos minutos desde el Liceu: un palacio de Gaudí para la familia Güell."
+  },
+  {
+   "name": "Basílica de la Mercè",
+   "near": "port_vell",
+   "lat": 41.37952,
+   "lon": 2.17958,
+   "text": "La iglesia de la patrona de la ciudad, cuya fiesta se celebra en septiembre."
+  },
+  {
+   "name": "Castell dels Tres Dragons",
+   "near": "ciutadella",
+   "lat": 41.388069,
+   "lon": 2.183386,
+   "text": "Domènech i Montaner lo construyó en ladrillo como restaurante para la Exposición de 1888."
+  }
+ ],
+ "route": {
+  "type": "peatonal",
+  "source": "OSRM (perfil a pie) de routing.openstreetmap.de sobre datos de OpenStreetMap",
+  "computed": "2027-01-01",
+  "line": [[41.39087,2.1661],[41.39106,2.16587],[41.39114,2.16577],[41.39122,2.16567],[41.39166,2.16513],[41.39183,2.16491],[41.39187,2.16497],[41.39191,2.16491],[41.39196,2.16498],[41.39194,2.165],[41.39193,2.16501],[41.3919,2.16502],[41.39189,2.16503],[41.39188,2.16505],[41.39186,2.16506],[41.39185,2.16508],[41.39184,2.16506],[41.39183,2.16508],[41.39182,2.16508],[41.39181,2.16509],[41.39179,2.16506],[41.39177,2.16504],[41.39177,2.16503],[41.39175,2.165],[41.39174,2.16499],[41.39172,2.16501],[41.39171,2.16502],[41.3917,2.16504],[41.39168,2.16506],[41.3917,2.16504],[41.39171,2.16502],[41.39172,2.16501],[41.39174,2.16499],[41.39175,2.165],[41.39177,2.16503],[41.39177,2.16504],[41.39179,2.16506],[41.39181,2.16509],[41.39182,2.16508],[41.39183,2.16508],[41.39184,2.16506],[41.39185,2.16508],[41.39186,2.16506],[41.39188,2.16505],[41.39189,2.16503],[41.3919,2.16502],[41.39193,2.16501],[41.39194,2.165],[41.39196,2.16498],[41.39191,2.16491],[41.39187,2.16497],[41.39183,2.16491],[41.39166,2.16513],[41.39159,2.16521],[41.39129,2.16559],[41.39166,2.16513],[41.39183,2.16491],[41.39189,2.16483],[41.39193,2.16478],[41.39195,2.16475],[41.39197,2.16472],[41.39202,2.16465],[41.39209,2.16457],[41.39216,2.16448],[41.39231,2.16429],[41.39282,2.16367],[41.39288,2.16374],[41.393,2.16389],[41.39311,2.16404],[41.39313,2.16406],[41.39316,2.16409],[41.39319,2.16411],[41.39324,2.16404],[41.39327,2.16401],[41.39329,2.16397],[41.39333,2.1639],[41.39401,2.16306],[41.39407,2.163],[41.3941,2.16297],[41.39413,2.16294],[41.39417,2.16288],[41.3942,2.16284],[41.39445,2.16252],[41.39491,2.16194],[41.39495,2.16191],[41.39497,2.16189],[41.39498,2.16188],[41.39501,2.16184],[41.39504,2.1618],[41.39505,2.16178],[41.39522,2.16158],[41.39505,2.16178],[41.39504,2.1618],[41.39501,2.16184],[41.39498,2.16188],[41.39497,2.16189],[41.39495,2.16191],[41.39491,2.16194],[41.39445,2.16252],[41.3942,2.16284],[41.39417,2.16288],[41.39413,2.16294],[41.3941,2.16297],[41.39407,2.163],[41.39401,2.16306],[41.39333,2.1639],[41.39329,2.16397],[41.39327,2.16401],[41.39324,2.16404],[41.39319,2.16411],[41.39316,2.16409],[41.39313,2.16406],[41.39311,2.16404],[41.393,2.16389],[41.39288,2.16374],[41.39282,2.16367],[41.39231,2.16429],[41.39216,2.16448],[41.39209,2.16457],[41.39202,2.16465],[41.39197,2.16472],[41.39195,2.16475],[41.39193,2.16478],[41.39189,2.16483],[41.39183,2.16491],[41.39166,2.16513],[41.39122,2.16567],[41.39114,2.16577],[41.39106,2.16587],[41.39034,2.16672],[41.39029,2.16677],[41.39027,2.1668],[41.39024,2.16684],[41.39019,2.16689],[41.39017,2.16697],[41.3895,2.16777],[41.38938,2.16781],[41.38935,2.16783],[41.38934,2.16784],[41.38932,2.16786],[41.38929,2.16789],[41.38927,2.16791],[41.38924,2.16794],[41.38917,2.16804],[41.38915,2.16807],[41.38911,2.16811],[41.38908,2.16816],[41.38906,2.16817],[41.38905,2.16819],[41.38902,2.1684],[41.3884,2.16918],[41.38824,2.16937],[41.38806,2.16959],[41.38795,2.16973],[41.38791,2.16975],[41.38786,2.16979],[41.3878,2.16984],[41.38776,2.16987],[41.38767,2.1701],[41.38748,2.17008],[41.38742,2.17008],[41.38728,2.17006],[41.38725,2.17006],[41.38701,2.17004],[41.38703,2.17008],[41.38701,2.17004],[41.38698,2.17004],[41.38676,2.17],[41.38673,2.17],[41.38659,2.16995],[41.38652,2.16993],[41.38651,2.16992],[41.38649,2.16991],[41.38629,2.1698],[41.38597,2.17006],[41.38596,2.17003],[41.38594,2.16998],[41.38591,2.16992],[41.38586,2.1698],[41.38572,2.16992],[41.38567,2.16996],[41.38563,2.17],[41.38551,2.1701],[41.3854,2.17017],[41.38531,2.17023],[41.38462,2.17065],[41.38452,2.17071],[41.3838,2.17118],[41.38375,2.17122],[41.38368,2.17126],[41.38302,2.17171],[41.38264,2.17201],[41.3821,2.17246],[41.38202,2.17253],[41.38197,2.17258],[41.3818,2.17272],[41.38167,2.17283],[41.38133,2.17313],[41.38126,2.17319],[41.38114,2.17329],[41.38108,2.17334],[41.38104,2.17326],[41.38103,2.17324],[41.38102,2.17325],[41.38096,2.17324],[41.38036,2.17377],[41.38096,2.17324],[41.38102,2.17325],[41.38103,2.17324],[41.38104,2.17326],[41.38108,2.17334],[41.38114,2.17329],[41.38116,2.17328],[41.38126,2.17319],[41.38133,2.17313],[41.38167,2.17283],[41.38164,2.17276],[41.38163,2.17272],[41.38162,2.17266],[41.38173,2.17255],[41.38172,2.17254],[41.38167,2.1724],[41.38167,2.17234],[41.38167,2.17232],[41.38193,2.17208],[41.38222,2.17183],[41.38223,2.17183],[41.3821,2.17154],[41.38207,2.17147],[41.38202,2.17137],[41.38207,2.17147],[41.3821,2.17154],[41.38223,2.17183],[41.38222,2.17183],[41.38193,2.17208],[41.38202,2.17228],[41.38203,2.17229],[41.38206,2.17236],[41.38207,2.17239],[41.3821,2.17246],[41.38202,2.17253],[41.38197,2.17258],[41.3818,2.17272],[41.38183,2.1728],[41.38183,2.17284],[41.38183,2.17288],[41.38183,2.17291],[41.38183,2.17299],[41.38184,2.17328],[41.38185,2.17342],[41.38192,2.17344],[41.38197,2.17347],[41.38223,2.17366],[41.38224,2.17366],[41.38239,2.17377],[41.38242,2.17389],[41.3824,2.17393],[41.38229,2.17423],[41.38238,2.17442],[41.38254,2.17474],[41.38277,2.17461],[41.38281,2.1748],[41.38289,2.17506],[41.38289,2.17511],[41.38302,2.17528],[41.38309,2.17538],[41.38318,2.17551],[41.3833,2.17565],[41.38349,2.17589],[41.38357,2.17598],[41.38358,2.176],[41.38343,2.1762],[41.38369,2.17651],[41.38369,2.17651],[41.38369,2.17651],[41.38343,2.1762],[41.38358,2.176],[41.38373,2.17578],[41.38385,2.17563],[41.38387,2.1756],[41.38398,2.17546],[41.384,2.17543],[41.38402,2.17545],[41.38398,2.1755],[41.38398,2.1755],[41.38398,2.1755],[41.38402,2.17545],[41.384,2.17543],[41.38398,2.17546],[41.38387,2.1756],[41.38385,2.17563],[41.38373,2.17578],[41.38358,2.176],[41.38343,2.1762],[41.3833,2.17641],[41.38326,2.17648],[41.3832,2.17655],[41.38326,2.17648],[41.3833,2.17641],[41.38343,2.1762],[41.38369,2.17651],[41.38359,2.17666],[41.38359,2.17689],[41.38383,2.17717],[41.38391,2.17706],[41.38393,2.17708],[41.38398,2.17715],[41.38404,2.17723],[41.3841,2.1773],[41.3841,2.1773],[41.38404,2.17723],[41.38398,2.17715],[41.38393,2.17708],[41.38391,2.17706],[41.38383,2.17717],[41.38359,2.17689],[41.38347,2.17703],[41.38338,2.17713],[41.38347,2.17703],[41.38359,2.17689],[41.38359,2.17666],[41.38369,2.17651],[41.38343,2.1762],[41.38358,2.176],[41.38373,2.17578],[41.38372,2.17576],[41.38366,2.17567],[41.38356,2.17552],[41.38358,2.17542],[41.38358,2.1754],[41.38355,2.17532],[41.38353,2.17519],[41.38352,2.17513],[41.38349,2.17511],[41.38346,2.17511],[41.38342,2.1751],[41.38339,2.17511],[41.38339,2.17511],[41.38337,2.17511],[41.38334,2.17513],[41.38332,2.17514],[41.3833,2.17516],[41.38309,2.17538],[41.38302,2.17528],[41.38294,2.17539],[41.38293,2.1754],[41.38277,2.17562],[41.3826,2.17588],[41.38259,2.17591],[41.38233,2.17626],[41.3823,2.17629],[41.38227,2.17631],[41.38215,2.17647],[41.38204,2.17664],[41.38205,2.17668],[41.38203,2.17671],[41.38199,2.17677],[41.38197,2.1768],[41.38177,2.1771],[41.38155,2.17742],[41.38145,2.17759],[41.38132,2.17778],[41.38108,2.17831],[41.38061,2.17803],[41.38037,2.1789],[41.38025,2.17924],[41.38007,2.17965],[41.38006,2.17967],[41.37984,2.18011],[41.37983,2.18013],[41.37967,2.18045],[41.37964,2.18049],[41.37961,2.18055],[41.3796,2.18059],[41.37958,2.18063],[41.37955,2.18068],[41.37955,2.1807],[41.37954,2.18072],[41.37953,2.18074],[41.37951,2.18077],[41.3795,2.1808],[41.37949,2.18082],[41.37947,2.18084],[41.37946,2.18086],[41.37944,2.1809],[41.37942,2.18094],[41.37941,2.18097],[41.3794,2.181],[41.37939,2.18102],[41.37934,2.18112],[41.37965,2.18136],[41.37968,2.18139],[41.37966,2.18143],[41.37963,2.18151],[41.37957,2.18164],[41.37956,2.18168],[41.37956,2.18172],[41.37956,2.18176],[41.37957,2.18179],[41.37959,2.18182],[41.37961,2.18183],[41.37964,2.18183],[41.37966,2.18182],[41.37968,2.18178],[41.37967,2.18175],[41.37966,2.18172],[41.37964,2.1817],[41.37962,2.18169],[41.37959,2.1817],[41.37957,2.1817],[41.37953,2.18172],[41.3795,2.18175],[41.37948,2.1818],[41.37942,2.18194],[41.37938,2.18203],[41.37937,2.18205],[41.3792,2.18193],[41.37919,2.18197],[41.37878,2.18164],[41.37919,2.18197],[41.37961,2.18231],[41.38024,2.18282],[41.38059,2.18311],[41.38068,2.18286],[41.3807,2.18285],[41.38073,2.18283],[41.38078,2.18281],[41.38084,2.18279],[41.38085,2.1828],[41.38092,2.18284],[41.38098,2.18288],[41.38103,2.18292],[41.38107,2.18278],[41.38111,2.18271],[41.38116,2.18266],[41.38121,2.18253],[41.38122,2.1825],[41.38124,2.18246],[41.38127,2.18245],[41.38129,2.18245],[41.38131,2.18245],[41.38136,2.1825],[41.38139,2.18248],[41.38142,2.18244],[41.38144,2.18242],[41.38146,2.1824],[41.38149,2.18238],[41.38151,2.18236],[41.38153,2.18234],[41.38156,2.18231],[41.38159,2.18228],[41.38159,2.18228],[41.3816,2.18227],[41.38161,2.18225],[41.38157,2.1822],[41.38157,2.18215],[41.38164,2.18201],[41.38179,2.18181],[41.38181,2.18175],[41.38186,2.18179],[41.38188,2.18181],[41.38205,2.18195],[41.38235,2.1822],[41.38239,2.18211],[41.38248,2.18218],[41.38254,2.18221],[41.38258,2.18221],[41.38259,2.18218],[41.38261,2.18213],[41.3827,2.18219],[41.38287,2.18232],[41.38302,2.18208],[41.38312,2.18192],[41.38319,2.18184],[41.38325,2.18189],[41.38335,2.18192],[41.38341,2.18203],[41.38343,2.18198],[41.38343,2.18197],[41.38344,2.18195],[41.38345,2.18193],[41.38347,2.18188],[41.38349,2.18185],[41.38347,2.18188],[41.38345,2.18193],[41.38344,2.18195],[41.38343,2.18197],[41.38343,2.18198],[41.38341,2.18203],[41.38343,2.18205],[41.38321,2.18252],[41.38355,2.18275],[41.38355,2.18271],[41.38361,2.18257],[41.38361,2.18257],[41.38355,2.18271],[41.38355,2.18275],[41.38373,2.18288],[41.38366,2.18309],[41.38368,2.18309],[41.38394,2.18324],[41.38396,2.18326],[41.38408,2.18334],[41.38425,2.18343],[41.38441,2.18351],[41.38454,2.1836],[41.38473,2.18372],[41.38475,2.18375],[41.38475,2.18376],[41.38502,2.18407],[41.38504,2.18422],[41.38518,2.1844],[41.38522,2.18445],[41.38526,2.1845],[41.38533,2.18461],[41.38538,2.18467],[41.38541,2.18471],[41.38549,2.18481],[41.38554,2.18488],[41.38559,2.18495],[41.38565,2.18502],[41.38569,2.18509],[41.38578,2.1852],[41.38581,2.18525],[41.38562,2.18551],[41.38566,2.18555],[41.38574,2.18566],[41.38578,2.18571],[41.38579,2.18572],[41.38582,2.18576],[41.38585,2.18577],[41.38588,2.1858],[41.3859,2.1858],[41.38595,2.18585],[41.38608,2.18604],[41.38622,2.18623],[41.38625,2.18627],[41.38637,2.18611],[41.38639,2.18614],[41.38656,2.18637],[41.38658,2.18638],[41.38659,2.1864],[41.38664,2.18647],[41.38669,2.18653],[41.38671,2.18656],[41.38673,2.18659],[41.38692,2.18685],[41.38697,2.18679],[41.387,2.18675],[41.38702,2.18676],[41.38705,2.18684],[41.3871,2.18679],[41.38711,2.1868],[41.38739,2.18657],[41.38771,2.18726],[41.38773,2.1873],[41.38786,2.18719],[41.38789,2.18718],[41.38791,2.18719],[41.38794,2.18721],[41.38797,2.18725],[41.3881,2.18753],[41.38816,2.18764],[41.38817,2.18763],[41.3882,2.1876],[41.38823,2.18767],[41.38824,2.18766],[41.38838,2.18755],[41.38841,2.18748],[41.38851,2.18749],[41.38857,2.18749],[41.38858,2.18749],[41.38868,2.18747],[41.38874,2.18742],[41.38877,2.18737],[41.38885,2.18723],[41.38889,2.18716],[41.38892,2.18713],[41.38897,2.18708],[41.38901,2.18706],[41.38903,2.18704],[41.38904,2.18699],[41.38905,2.18685],[41.38906,2.18682],[41.38906,2.18681],[41.38908,2.18677],[41.38916,2.18673],[41.38949,2.187],[41.38954,2.18698],[41.38967,2.18698],[41.38967,2.18685],[41.3897,2.18683],[41.3899,2.18683],[41.38998,2.18674],[41.39001,2.18667],[41.39002,2.1866],[41.39002,2.18659],[41.39002,2.1866],[41.39001,2.18667],[41.38998,2.18674],[41.3899,2.18683],[41.3897,2.18683],[41.38967,2.18685],[41.38967,2.18698],[41.38954,2.18698],[41.38949,2.187],[41.38916,2.18673],[41.38908,2.18677],[41.38906,2.18681],[41.38906,2.18682],[41.38908,2.18683],[41.38906,2.18689],[41.38906,2.18697],[41.38903,2.18705],[41.38901,2.18707],[41.38903,2.18705],[41.38906,2.18697],[41.38906,2.18689],[41.38908,2.18683],[41.38906,2.18682],[41.38906,2.18681],[41.38908,2.18677],[41.38916,2.18673],[41.38931,2.18643],[41.38931,2.18619],[41.3893,2.18594],[41.38935,2.18585],[41.38946,2.1856],[41.38948,2.18559],[41.3895,2.18555],[41.3896,2.1854],[41.38962,2.18538],[41.38975,2.18521],[41.38977,2.18518],[41.3898,2.18514],[41.38983,2.18511],[41.38983,2.1851],[41.38991,2.185],[41.38977,2.1848],[41.38979,2.18478],[41.38982,2.18473],[41.38987,2.18466],[41.38989,2.18464],[41.3899,2.18461],[41.38995,2.18455],[41.38997,2.18453],[41.38992,2.18446],[41.38988,2.18441],[41.38985,2.18437],[41.38984,2.18435],[41.38993,2.18424],[41.3904,2.18359],[41.39041,2.18358],[41.39041,2.18332],[41.39046,2.18326],[41.3905,2.18319],[41.3902,2.18277],[41.39016,2.18272],[41.39016,2.18269],[41.39017,2.18268],[41.39026,2.18256],[41.39051,2.18224],[41.39047,2.18218],[41.39044,2.18215],[41.39044,2.18213],[41.39041,2.18206],[41.39039,2.18204],[41.39019,2.18177],[41.39051,2.18136],[41.39057,2.18128],[41.39069,2.18112],[41.391,2.18071],[41.39101,2.18068],[41.39107,2.18061],[41.39111,2.18056],[41.39112,2.18055],[41.39124,2.18039],[41.39128,2.18034],[41.39131,2.18031],[41.39133,2.18029],[41.39136,2.18025],[41.39138,2.18022],[41.3914,2.18023],[41.39143,2.18024],[41.39145,2.18024],[41.39148,2.18022],[41.3915,2.1802],[41.39152,2.18016],[41.39154,2.18011],[41.39157,2.18012],[41.39157,2.1801],[41.39157,2.18005],[41.39157,2.18],[41.39157,2.17998],[41.39158,2.17993],[41.3916,2.1799],[41.39158,2.17993],[41.39157,2.17998],[41.39157,2.18],[41.39157,2.18005],[41.39157,2.1801],[41.39157,2.18012],[41.3916,2.18012],[41.3916,2.18017],[41.39167,2.18017],[41.39165,2.1803],[41.39166,2.18042],[41.39171,2.18049],[41.3918,2.18061],[41.39204,2.18093],[41.39217,2.18112],[41.39221,2.18116],[41.39224,2.18117],[41.39226,2.18116],[41.39228,2.18113],[41.39236,2.18115],[41.39239,2.18117],[41.39241,2.18117],[41.39243,2.18115],[41.39246,2.18116],[41.39247,2.18114],[41.39267,2.1812],[41.39302,2.18131],[41.39359,2.18146],[41.39371,2.1815],[41.39374,2.1815],[41.3938,2.18152],[41.39399,2.18157],[41.39405,2.1816],[41.39408,2.18161],[41.39415,2.18163],[41.39424,2.18166],[41.39427,2.18167],[41.39431,2.18163],[41.39521,2.1819],[41.39528,2.18192],[41.39618,2.18219],[41.3962,2.1822],[41.39623,2.18221],[41.3963,2.18223],[41.39638,2.18225],[41.39638,2.18225],[41.39655,2.1823],[41.39656,2.1823],[41.39659,2.18231],[41.39664,2.18233],[41.39669,2.18234],[41.3967,2.18233],[41.39672,2.18229],[41.39675,2.18231],[41.39776,2.18261],[41.39784,2.18264],[41.39797,2.18247],[41.39803,2.18238],[41.39808,2.18231],[41.39812,2.18227],[41.39819,2.18216],[41.39843,2.18183],[41.39861,2.18161],[41.39878,2.18139],[41.39887,2.18128],[41.39889,2.18125],[41.3989,2.18124],[41.39891,2.18123],[41.39892,2.18122],[41.39895,2.18118],[41.39898,2.18114],[41.39902,2.18108],[41.39908,2.18101],[41.39912,2.18096],[41.39914,2.18093],[41.39915,2.18092],[41.39916,2.1809],[41.39917,2.18089],[41.39918,2.18089],[41.39923,2.18081],[41.39927,2.18076],[41.39987,2.17999],[41.39994,2.1799],[41.39993,2.17988],[41.39994,2.17987],[41.39997,2.17983],[41.4,2.1798],[41.4,2.17979],[41.40002,2.17978],[41.40003,2.17978],[41.4001,2.17969],[41.40015,2.17961],[41.40029,2.1794],[41.40058,2.17902],[41.40065,2.17892],[41.40078,2.17875],[41.4008,2.17874],[41.40081,2.17873],[41.40084,2.17869],[41.40087,2.17866],[41.40089,2.17863],[41.40092,2.17861],[41.40108,2.17847],[41.4011,2.17844],[41.40118,2.17839],[41.40125,2.17831],[41.4013,2.17826],[41.40133,2.17823],[41.40138,2.17817],[41.40141,2.17812],[41.40151,2.17788],[41.40156,2.17786],[41.40161,2.17781],[41.40169,2.1777],[41.40172,2.17765],[41.40174,2.17762],[41.4018,2.17755],[41.40183,2.17757],[41.40201,2.17757],[41.40227,2.17722],[41.40255,2.17685],[41.40258,2.17689],[41.4026,2.17691],[41.40275,2.17672],[41.40279,2.17666],[41.40292,2.1765],[41.40346,2.17581],[41.4036,2.17563],[41.40362,2.1756],[41.40367,2.17554],[41.40371,2.17549],[41.40376,2.17542],[41.40379,2.17539],[41.40379,2.17539],[41.40383,2.17535],[41.40398,2.1752],[41.40396,2.17509],[41.40396,2.17506],[41.40392,2.17495],[41.40392,2.17495],[41.40393,2.17491],[41.40388,2.17481],[41.40385,2.17477],[41.40382,2.17465]]
+ }
+}
