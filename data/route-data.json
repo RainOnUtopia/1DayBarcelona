@@ -3222,6 +3222,43 @@
    "on_the_way": [
     {
      "kind": "historia",
+     "title": "El espejo de la Sagrada Família",
+     "where": "Plaça de Gaudí, cruzando el carrer de la Marina",
+     "text": "Antes de iros, cruzad la calle. En este jardín hay un estanque donde se refleja el templo: es una de las mejores fotos de la ruta. Lo diseñó Nicolau Maria Rubió i Tudurí y se inauguró en 1981.",
+     "source": {
+      "title": "Plaça de Gaudí",
+      "author": "Viquipèdia",
+      "url": "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_Gaud%C3%AD"
+     },
+     "lat": 41.40446,
+     "lon": 2.17566
+    },
+    {
+     "kind": "misterio",
+     "title": "El arpa que era un dolmen",
+     "where": "Camp de l'Arpa, al llegar a Dos de Maig",
+     "text": "Entráis en el Camp de l'Arpa, aunque lo del arpa parece un malentendido. Un documento de 1037 menciona un «arca» en esta zona, probablemente un dolmen prehistórico. Con los siglos, arca habría acabado en arpa. Fijaos en las calles: dejan de ser tan rectas, porque el barrio no siguió el plan de Cerdà.",
+     "source": {
+      "title": "El Camp de l'Arpa del Clot",
+      "author": "Viquipèdia",
+      "url": "https://ca.wikipedia.org/wiki/El_Camp_de_l%27Arpa_del_Clot"
+     },
+     "lat": 41.407555,
+     "lon": 2.181266
+    },
+    {
+     "kind": "historia",
+     "title": "La avenida que ayudó a medir el mundo",
+     "where": "Avinguda Meridiana, junto a la estación",
+     "text": "¿Cuánto mide un metro? Para decidirlo, a finales del siglo XVIII dos astrónomos midieron el meridiano entre Dunkerque y Barcelona. Pierre Méchain vino a hacer su parte en 1792. Cerdà trazó después esta avenida siguiendo esa línea, y de ahí su nombre.",
+     "source": {
+      "title": "L'escultura del Meridià, traslladada a la Meridiana",
+      "author": "betevé",
+      "url": "https://beteve.cat/mobilitat/glories-meridiana-meridia-dunkerque-escultura-monuments-enderroc-obres/"
+     }
+    },
+    {
+     "kind": "historia",
      "title": "El hoyo de la miel",
      "where": "Barrio del Clot, junto a la estación",
      "text": "Vais a coger el tren en un barrio más viejo de lo que parece. En la Edad Media se llamaba Clotum Melis, el Clot de la Mel: el hoyo de la miel. Era tierra baja, con huertas y molinos junto al Rec Comtal. De aquí salía parte de la comida de Barcelona.",
@@ -3240,7 +3277,9 @@
       "title": "El Parc del Clot amaga un passat molt lligat al tren",
       "author": "betevé",
       "url": "https://beteve.cat/general/el-parc-del-clot-amaga-un-passat-molt-lligat-al-tren/"
-     }
+     },
+     "lat": 41.40806,
+     "lon": 2.19056
     }
    ]
   }

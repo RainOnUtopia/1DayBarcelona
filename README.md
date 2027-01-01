@@ -2,7 +2,7 @@
 
 # Barcelona, paso a paso
 
-Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 20 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
+Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 23 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
 
 **Abrir la audioguía:** https://rainonutopia.github.io/1DayBarcelona/ (disponible cuando GitHub Pages esté activado)
 

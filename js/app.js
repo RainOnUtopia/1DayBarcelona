@@ -17,10 +17,10 @@ const TABS = [['mapa', 'Mapa'], ['paradas', 'Paradas'], ['progreso', 'Progreso']
 let data, base, mapaRuta, M, me = null, installEvent = null, filtro = { q: '', kind: 'todas' }, illustrated = false;
 const TIPO = { historia: 'Historia', leyenda: 'Leyenda', misterio: 'Misterio' };
 // Lo que viene después de una parada: la siguiente o, tras la última, la estación de vuelta
-const destino = p => data.places[p.order] || data.end;
+const haciaDonde = p => data.places[p.order]?.name || data.end.name.replace('Estación', 'la estación');
 // «De camino» se escucha como una pista propia: su id es «camino:» y la parada de la que se sale.
 const stop = id => data.places.find(p => p.id === id);
-const P = id => { if (!id?.startsWith('camino:')) return stop(id); const p = stop(id.slice(7)); return { id, base: p.id, name: 'De camino a ' + destino(p).name, narration: p.on_the_way.map(x => `${x.title}. ${x.text}`) }; };
+const P = id => { if (!id?.startsWith('camino:')) return stop(id); const p = stop(id.slice(7)); return { id, base: p.id, name: 'De camino a ' + haciaDonde(p), narration: p.on_the_way.map(x => `${x.title}. ${x.text}`) }; };
 const conLeyenda = p => p.legends.length || p.on_the_way.some(x => x.kind === 'leyenda');
 const zoneName = z => data.zones.find(x => x.id === z).name;
 // Continúa después de la última parada vista, para no volver a las que se han saltado; si no queda ninguna delante, la primera pendiente
@@ -83,7 +83,7 @@ function vParadas() {
 }
 const capa = (c, i, t, xs) => xs.length ? `<div class="capa ${c}"><h3>${ico(i)}${t}</h3><ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
 // Historias cortas entre una parada y la siguiente
-const camino = p => p.on_the_way.length ? `<section class="camino"><h2>De camino a ${esc(destino(p).name)}</h2><p>${p.on_the_way.length === 1 ? 'Una historia que os queda' : p.on_the_way.length + ' historias que os quedan'} de paso.</p><button class="btn alt" type="button" data-play="camino:${p.id}"></button>
+const camino = p => p.on_the_way.length ? `<section class="camino"><h2>De camino a ${esc(haciaDonde(p))}</h2><p>${p.on_the_way.length === 1 ? 'Una historia que os queda' : p.on_the_way.length + ' historias que os quedan'} de paso.</p><button class="btn alt" type="button" data-play="camino:${p.id}"></button>
   <div class="leer" data-leer="camino:${p.id}">${p.on_the_way.map((x, k) => `<article class="paso ${x.kind}" data-para="${k}"><p class="tipo">${ico(x.kind)}${TIPO[x.kind]}</p><h3>${esc(x.title)}</h3><p class="donde">${esc(x.where)}</p><p>${esc(x.text)}</p><p class="fte"><a href="${esc(x.source.url)}" target="_blank" rel="noopener">${esc(x.source.title)}</a>, ${esc(x.source.author)}</p></article>`).join('')}</div></section>` : '';
 const leyendas = p => p.legends.length ? `<section>${capa('l', 'leyenda', p.legends.length > 1 ? 'Leyendas' : 'Leyenda', p.legends)}</section>` : '';
 const leer = p => `<div class="leer" data-leer="${p.id}">${p.narration.map((t, k) => `<p data-para="${k}">${esc(t)}</p>`).join('')}</div>`;
