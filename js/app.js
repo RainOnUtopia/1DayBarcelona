@@ -85,7 +85,7 @@ function vFicha(p) {
   const v = store.has('visited', p.id), f = store.has('fav', p.id), prev = data.places[p.order - 2], next = data.places[p.order], n = nav(p), near = data.extras.filter(x => x.near === p.id);
   return `<article class="ficha" data-z="${p.zone}"><header class="cab">${p.photo ? `<button class="ver" type="button" data-foto="-1" aria-label="Ver la foto completa de ${esc(p.name)}">${img(p, true, 'Foto de ' + p.name)}</button><p class="cred">${credito(p.photo)}</p>` : dibujo(p)}<div class="cab-t"><a class="volver" href="#paradas">${ico('ant')}Paradas</a><h1>${esc(p.name)}</h1><p class="tag">${esc(p.tagline)}</p>
     <ul class="meta"><li>${ico('ruta')}Parada ${p.order} de ${data.places.length}</li><li>${ico(p.kind)}${data.kinds[p.kind]}</li><li>${ico('reloj')}${p.visit_minutes} min de visita</li></ul></div></header>
-  <div class="cuerpo"><div class="acciones"><button class="btn" type="button" data-play="${p.id}"></button><button class="btn sol" type="button" data-modoleer="${p.id}">${ico('leer')}Leer</button>
+  <div class="cuerpo"><div class="acciones"><button class="btn ancho" type="button" data-play="${p.id}"></button>
     <button class="btn alt${v ? ' hecho' : ''}" type="button" data-visit="${p.id}" aria-pressed="${v}">${ico('check')}${v ? 'Visitada' : 'Marcar visitada'}</button>
     <button class="btn alt" type="button" data-fav="${p.id}" aria-pressed="${f}">${ico(f ? 'favon' : 'fav')}${f ? 'En favoritas' : 'Guardar'}</button></div>
   <p class="intro">${esc(p.intro)}</p>
@@ -106,9 +106,8 @@ const MAGIC = [1, 14, 14, 4, 11, 7, 6, 9, 8, 10, 10, 5, 13, 2, 3, 15];
 const cuadro = () => `<section><h2>Juego: sumar 33</h2><p>Estos son los números de la fachada de la Pasión. Toca casillas y busca combinaciones que sumen 33. Hay muchas más que las filas y las columnas.</p><div class="cuadro" role="group" aria-label="Cuadrado de números">${MAGIC.map((n, i) => `<button class="celda" type="button" data-cell="${i}" aria-pressed="false">${n}</button>`).join('')}</div><p class="suma" role="status">Suma: 0</p></section>`;
 function vAudio() {
   const p = current(), next = data.places[p.order], prev = data.places[p.order - 2];
-  const oir = store.get('modo') !== 'leer';
-  return `<div class="page guia${oir ? '' : ' lectura'}" data-z="${p.zone}"><h1 class="oculto">Guía</h1><div class="modo" role="group" aria-label="Cómo seguir la guía"><button type="button" data-modo="escuchar" aria-pressed="${oir}">${ico('audioguia')}Escuchar</button><button type="button" data-modo="leer" aria-pressed="${!oir}">${ico('leer')}Leer</button></div><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
-    ${oir ? `<div class="trans"><button class="redondo" type="button" data-skip="-1" aria-label="Párrafo anterior">${ico('ant')}</button><button class="redondo pp" type="button" data-play="${p.id}" data-solo></button><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button></div>` : ''}</div></div>
+  return `<div class="page guia" data-z="${p.zone}"><h1>Guía</h1><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
+    <div class="trans"><button class="redondo" type="button" data-skip="-1" aria-label="Párrafo anterior">${ico('ant')}</button><button class="redondo pp" type="button" data-play="${p.id}" data-solo></button><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button></div></div></div>
   <div class="row" style="margin:16px 0 22px"><a class="btn alt" href="${nav(p).google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><a class="btn alt" href="#${slug(p.id)}">Ver la ficha</a>${prev ? `<button class="btn alt" type="button" data-go="${prev.id}">${ico('ant')}Anterior</button>` : ''}</div>
   <p class="intro">${esc(p.intro)}</p>${leer(p)}${leyendas(p)}${camino(p)}
   <div style="margin-top:26px">${next ? `<p><b>Siguiente parada:</b> ${esc(next.name)}, a ${km(p.next_leg_m)} (${mins(Math.max(1, p.next_leg_m / 70))} caminando).</p>` : '<p><b>Última parada.</b> Habéis llegado al final de la ruta.</p>'}<button class="btn" style="width:100%" type="button" data-done="${p.id}">${ico('check')}${next ? 'Hecho, ir a la siguiente' : 'Terminar la ruta'}</button></div></div>`;
@@ -183,8 +182,6 @@ document.addEventListener('click', ev => {
   else if ('stop' in s) audio.stop();
   else if (s.skip) audio.skip(+s.skip);
   else if (s.para) { if (t.parentElement.classList.contains('suena') && !getSelection()?.toString()) audio.play(audio.place, +s.para); }
-  else if (s.modoleer) { store.set('current', s.modoleer); store.set('modo', 'leer'); go('audioguia'); }
-  else if (s.modo) { if (s.modo === 'leer') audio.stop(); store.set('modo', s.modo); route(); }
   else if (s.visit) { const on = store.toggle('visited', s.visit); rerender(); toast(on ? 'Parada marcada como visitada' : 'Parada pendiente de nuevo'); }
   else if (s.fav) { const on = store.toggle('fav', s.fav); rerender(); toast(on ? 'Guardada en favoritas' : 'Quitada de favoritas'); }
   else if (s.go) { audio.stop(); store.set('current', s.go); route(); }

@@ -39,9 +39,8 @@ with sync_playwright() as p:
     g.click("[data-stop]"); ok("detiene", not g.locator(".player").is_visible())
     g.click("[data-visit]"); g.click("[data-fav]"); g.reload(); g.wait_for_selector("[data-visit]"); ok("guarda visitadas y favoritas", g.get_attribute("[data-visit]", "aria-pressed") == "true" and g.get_attribute("[data-fav]", "aria-pressed") == "true")
     g.goto(URL + "#audioguia"); g.wait_for_selector("[data-done]"); a = g.inner_text(".grande h2"); g.click("[data-done]"); ok("avanza a la siguiente parada", g.inner_text(".grande h2") != a)
-    g.goto(URL + "#parada-miro-mosaic"); g.click("[data-modoleer]"); g.wait_for_selector(".lectura"); ok("modo lectura", g.locator(".trans").count() == 0 and g.locator(".paso").count() == 4 and "Miró" in g.inner_text(".grande h2"))
+    g.goto(URL + "#parada-miro-mosaic"); g.click(".acciones [data-play]"); g.click("[data-stop]"); g.goto(URL + "#audioguia"); g.wait_for_selector(".trans"); ok("texto bajo el reproductor", g.locator(".leer p").count() > 3 and g.locator(".paso").count() == 4 and "Miró" in g.inner_text(".grande h2"))
     g.click("[data-play^='camino:']"); g.wait_for_timeout(500); ok("escucha el camino", "De camino" in g.inner_text(".player b") and g.locator(".paso.on").count() == 1); g.click("[data-stop]")
-    g.click("[data-modo=escuchar]"); ok("vuelve a escuchar", g.locator(".trans").count() == 1)
     g.click("#btn-ajustes"); g.click("[data-set=size][data-v='1.3']"); ok("tamaño de letra", g.evaluate("getComputedStyle(document.documentElement).fontSize") == "20.8px"); g.click("[data-cerrar]")
     ok("sin desbordes con letra muy grande", not g.evaluate("document.documentElement.scrollWidth>innerWidth"))
     # Sin conexión

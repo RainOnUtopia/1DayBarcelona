@@ -49,7 +49,7 @@ Después abre http://localhost:8000
 Las teselas de OpenStreetMap no se guardan a propósito: su política de uso prohíbe la descarga masiva. Si quisieras un callejero completo sin conexión, una alternativa legal es generar un archivo PMTiles de Barcelona con Protomaps y alojarlo junto a la aplicación. No está incluido.
 
 ## Leer o escuchar
-En la pestaña «Guía» se elige entre «Escuchar» y «Leer». El texto es el mismo: alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
+En la pestaña «Guía» el texto aparece debajo del reproductor, así que se puede leer, escuchar o las dos cosas. Es alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
 
 ## La voz
 Usa la voz del propio dispositivo (Web Speech API). En «Ajustes» se cambian la voz y la velocidad. Si el móvil bloquea la pantalla, muchos navegadores cortan la lectura, así que la aplicación pide mantenerla encendida mientras suena. Se pausa por frases: al continuar, repite la frase en la que estaba.
