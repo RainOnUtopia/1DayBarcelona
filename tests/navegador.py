@@ -38,9 +38,11 @@ with sync_playwright() as p:
     g.click(".leer p:nth-child(3)"); g.wait_for_timeout(200); ok("salta a un párrafo", "3 de" in g.inner_text(".player small"))
     g.click("[data-stop]"); ok("detiene", not g.locator(".player").is_visible())
     g.click("[data-visit]"); g.click("[data-fav]"); g.reload(); g.wait_for_selector("[data-visit]"); ok("guarda visitadas y favoritas", g.get_attribute("[data-visit]", "aria-pressed") == "true" and g.get_attribute("[data-fav]", "aria-pressed") == "true")
-    g.goto(URL + "#audioguia"); g.wait_for_selector("[data-done]"); a = g.inner_text(".grande h2"); g.click("[data-done]"); ok("avanza a la siguiente parada", g.inner_text(".grande h2") != a)
-    g.goto(URL + "#parada-miro-mosaic"); g.click(".acciones [data-play]"); g.click("[data-stop]"); g.goto(URL + "#audioguia"); g.wait_for_selector(".trans"); ok("texto bajo el reproductor", g.locator(".leer p").count() > 3 and g.locator(".paso").count() == 4 and "Miró" in g.inner_text(".grande h2"))
+    a = g.inner_text(".ficha h1"); g.click("[data-done]"); g.wait_for_timeout(200); ok("avanza a la siguiente parada", g.inner_text(".ficha h1") != a)
+    g.goto(URL + "#audioguia"); g.wait_for_selector(".ficha"); ok("el enlace antiguo a la guía lleva a la ficha", g.locator(".tabs a").count() == 3)
+    g.goto(URL + "#parada-miro-mosaic"); g.wait_for_selector(".paso"); ok("historias de camino en la ficha", g.locator(".paso").count() == 4)
     g.click("[data-play^='camino:']"); g.wait_for_timeout(500); ok("escucha el camino", "De camino" in g.inner_text(".player b") and g.locator(".paso.on").count() == 1); g.click("[data-stop]")
+    g.evaluate("localStorage.setItem('bcn-paso-a-paso-v1',JSON.stringify({visited:['passeig_gracia','casa_batllo']}))"); g.goto(URL + "#paradas"); g.reload(); g.wait_for_selector(".seguir-en"); ok("seguir no vuelve a una parada saltada", "Amatller" in g.inner_text(".seguir-en"))
     g.click("#btn-ajustes"); g.click("[data-set=size][data-v='1.3']"); ok("tamaño de letra", g.evaluate("getComputedStyle(document.documentElement).fontSize") == "20.8px"); g.click("[data-cerrar]")
     ok("sin desbordes con letra muy grande", not g.evaluate("document.documentElement.scrollWidth>innerWidth"))
     # Sin conexión

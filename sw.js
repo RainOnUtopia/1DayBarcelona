@@ -1,6 +1,6 @@
 // Guarda la aplicación y los textos para usarlos sin conexión.
 // Las teselas de OpenStreetMap NO se guardan: su política de uso no permite descargas masivas.
-const V = 'bcn-v5';
+const V = 'bcn-v6';
 const CORE = ['./', 'index.html', 'css/styles.css', 'js/app.js', 'js/audio.js', 'js/icons.js', 'js/illustrations.js', 'js/map.js', 'js/motion.js', 'js/store.js', 'js/voz.js', 'data/route-data.json', 'data/base-map.json',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'fonts/federo.woff2', 'fonts/atkinson.woff2', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil((async () => {

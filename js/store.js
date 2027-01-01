@@ -1,6 +1,6 @@
 // Progreso y ajustes. Se guardan solo en este dispositivo.
 const KEY = 'bcn-paso-a-paso-v1';
-const base = { visited: [], fav: [], found: [], current: 'passeig_gracia', size: 1, rate: 1, voice: '' };
+const base = { visited: [], fav: [], found: [], size: 1, rate: 1, voice: '' };
 let data = { ...base };
 try { data = { ...base, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* sin almacenamiento: se usa la memoria */ }
 for (const k of ['visited', 'fav', 'found']) if (!Array.isArray(data[k])) data[k] = [];

@@ -49,7 +49,7 @@ Después abre http://localhost:8000
 Las teselas de OpenStreetMap no se guardan a propósito: su política de uso prohíbe la descarga masiva. Si quisieras un callejero completo sin conexión, una alternativa legal es generar un archivo PMTiles de Barcelona con Protomaps y alojarlo junto a la aplicación. No está incluido.
 
 ## Leer o escuchar
-En la pestaña «Guía» el texto aparece debajo del reproductor, así que se puede leer, escuchar o las dos cosas. Es alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
+Cada parada tiene el audio arriba y el texto debajo, así que se puede leer, escuchar o las dos cosas. Es alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
 
 ## Animaciones
 Están en `js/motion.js` y al final de `css/styles.css`. Usan funciones del propio navegador (View Transitions, animaciones CSS y Web Animations), sin librerías. En navegadores antiguos la aplicación funciona igual, sin el movimiento. Si el dispositivo tiene activado «reducir movimiento», se desactivan. En los lugares de memoria no hay celebraciones al completar la parada.
