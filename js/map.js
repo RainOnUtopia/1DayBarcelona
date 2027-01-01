@@ -12,11 +12,10 @@ export function createMap(data, base, onPick) {
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   // Fondo esquemático (va debajo de las teselas)
   const pane = map.createPane('base'); pane.style.zIndex = 150; const renderer = L.canvas({ pane: 'base', padding: .6 });
-  const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
-  const col = dark ? { land: '#1B2927', a: '#253936', b: '#2B413D', g: '#245240' } : { land: '#FFFFFF', a: '#E9E6F3', b: '#F0EEF8', g: '#CDE6D2' };
+  const colores = () => { const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark'; return dark ? { land: '#1B2927', a: '#253936', b: '#2B413D', g: '#245240' } : { land: '#FFFFFF', a: '#E9E6F3', b: '#F0EEF8', g: '#CDE6D2' }; }, fondo = [], capa = (ps, tono) => { const l = L.polygon(ps, { renderer, pane: 'base', stroke: false, fillColor: colores()[tono], fillOpacity: 1, interactive: false }).addTo(map); fondo.push([l, tono]); };
   const park = ['ciutadella', 'cascada'].map(id => data.places.find(p => p.id === id)).map(p => [p.lat, p.lon]);
-  L.polygon(base.land, { renderer, pane: 'base', stroke: false, fillColor: col.land, fillOpacity: 1, interactive: false }).addTo(map);
-  base.blocks.forEach((b, i) => L.polygon(b, { renderer, pane: 'base', stroke: false, fillColor: park.some(p => inside(p, b)) ? col.g : i % 3 ? col.a : col.b, fillOpacity: 1, interactive: false }).addTo(map));
+  capa(base.land, 'land');
+  base.blocks.forEach((b, i) => capa(b, park.some(p => inside(p, b)) ? 'g' : i % 3 ? 'a' : 'b'));
   map.attributionControl.addAttribution('Fondo: Ajuntament de Barcelona (CC BY)').addAttribution('Ruta: OSRM');
   // Teselas
   const note = document.querySelector('.map-note'); let ok = 0, bad = 0, drawn = false;
@@ -53,7 +52,7 @@ export function createMap(data, base, onPick) {
   fitRoute(); spread();
   let me = null;
   return {
-    map, fitRoute, refresh: () => { draw(); spread(); },
+    map, tema() { const c = colores(); fondo.forEach(([l, t]) => l.setStyle({ fillColor: c[t] })); }, fitRoute, refresh: () => { draw(); spread(); },
     resize() { map.invalidateSize({ animate: false }); if (!drawn && map.getSize().x) { drawn = true; fitRoute(); spread(); } },
     filter(ids) { shown = new Set(ids); draw(); spread(); },
     zone(z) { const b = data.places.filter(p => p.zone === z).map(p => [p.lat, p.lon]); map.fitBounds(L.latLngBounds(b), { padding: [60, 70], maxZoom: 17, animate: false }); },

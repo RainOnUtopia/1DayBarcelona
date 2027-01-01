@@ -8,6 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#DAD3F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#2B2547" media="(prefers-color-scheme: dark)">
+<script>try { const t = JSON.parse(localStorage.getItem('bcn-paso-a-paso-v1')).tema; if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch { /* sin ajustes guardados */ }</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -19,7 +20,7 @@
 <header class="top">
   <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 1h14l8 8v14l-8 8H9l-8-8V9z" fill="#0F3F3B"/><path d="M8 25V15l3-6 3 6v10zM14 25V11l2-8 2 8v14zM18 25V15l3-6 3 6v10z" fill="#DAD3F6"/></svg><span>Barcelona, paso a paso</span></a>
   <nav class="tabs" aria-label="Secciones"></nav>
-  <button class="icon-btn" id="btn-ajustes" type="button" aria-label="Ajustes de lectura y voz"></button>
+  <button class="icon-btn" id="btn-ajustes" type="button" aria-label="Ajustes"></button>
 </header>
 <main id="contenido" tabindex="-1"><p class="loading">Cargando la ruta…</p></main>
 <section class="map-pane" aria-label="Mapa de la ruta">

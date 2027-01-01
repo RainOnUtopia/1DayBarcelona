@@ -55,7 +55,7 @@ Cada parada tiene el audio arriba y el texto debajo, así que se puede leer, esc
 Están en `js/motion.js` y al final de `css/styles.css`. Usan funciones del propio navegador (View Transitions, animaciones CSS y Web Animations), sin librerías. En navegadores antiguos la aplicación funciona igual, sin el movimiento. Si el dispositivo tiene activado «reducir movimiento», se desactivan. En los lugares de memoria no hay celebraciones al completar la parada.
 
 ## La voz
-Usa la voz del propio dispositivo (Web Speech API). En «Ajustes» se cambian la voz y la velocidad. Si el móvil bloquea la pantalla, muchos navegadores cortan la lectura, así que la aplicación pide mantenerla encendida mientras suena. Se pausa por frases: al continuar, repite la frase en la que estaba.
+Usa la voz del propio dispositivo (Web Speech API). En «Ajustes» se cambian la voz, la velocidad, el tamaño del texto y el aspecto (claro, oscuro o el del sistema). Si el móvil bloquea la pantalla, muchos navegadores cortan la lectura, así que la aplicación pide mantenerla encendida mientras suena. Se pausa por frases: al continuar, repite la frase en la que estaba.
 
 ## Cambiar el contenido
 Todo está en `data/route-data.json`. Cada parada tiene `intro`, `narration`, `history` (hechos), `interpretations`, `legends`, `doubts`, `look_for`, `practical`, `sources`, `photo` y `on_the_way` (historias de camino). Las cifras y los números romanos se escriben normales: `js/voz.js` los prepara para la voz. Si una parada se queda sin `photo`, la aplicación muestra una ilustración.

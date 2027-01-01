@@ -43,7 +43,9 @@ with sync_playwright() as p:
     g.goto(URL + "#parada-miro-mosaic"); g.wait_for_selector(".paso"); ok("historias de camino en la ficha", g.locator(".paso").count() == 4)
     g.click("[data-play^='camino:']"); g.wait_for_timeout(500); ok("escucha el camino", "De camino" in g.inner_text(".player b") and g.locator(".paso.on").count() == 1); g.click("[data-stop]")
     g.evaluate("localStorage.setItem('bcn-paso-a-paso-v1',JSON.stringify({visited:['passeig_gracia','casa_batllo']}))"); g.goto(URL + "#paradas"); g.reload(); g.wait_for_selector(".seguir-en"); ok("seguir no vuelve a una parada saltada", "Amatller" in g.inner_text(".seguir-en"))
-    g.click("#btn-ajustes"); g.click("[data-set=size][data-v='1.3']"); ok("tamaño de letra", g.evaluate("getComputedStyle(document.documentElement).fontSize") == "20.8px"); g.click("[data-cerrar]")
+    g.click("#btn-ajustes"); g.click("[data-set=size][data-v='1.3']"); fondo = "getComputedStyle(document.body).backgroundColor"; claro = g.evaluate(fondo); g.click("[data-v=dark]"); osc = g.evaluate(fondo); g.reload(); g.wait_for_selector("[data-kind]"); ok("modo oscuro y se recuerda", osc != claro and g.evaluate(fondo) == osc)
+    g.emulate_media(color_scheme="dark"); g.click("#btn-ajustes"); g.click("[data-v=light]"); ok("claro aunque el sistema sea oscuro", g.evaluate(fondo) == claro); g.click("[data-v=sistema]"); ok("sigue al sistema", g.evaluate(fondo) == osc); g.emulate_media(color_scheme="light", reduced_motion="reduce"); ok("cambia con el sistema", g.evaluate(fondo) == claro)
+    ok("tamaño de letra", g.evaluate("getComputedStyle(document.documentElement).fontSize") == "20.8px"); g.click("[data-cerrar]")
     ok("sin desbordes con letra muy grande", not g.evaluate("document.documentElement.scrollWidth>innerWidth"))
     # Sin conexión
     g.goto(URL); g.evaluate("navigator.serviceWorker.ready.then(()=>1)"); g.wait_for_timeout(1500); c.set_offline(True); g.reload(); g.wait_for_selector(".hero h1", timeout=9000); ok("abre sin conexión", True)

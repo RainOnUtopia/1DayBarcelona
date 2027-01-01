@@ -195,8 +195,8 @@ async function locate() {
 
 /* ---------- Ajustes ---------- */
 function ajustes() {
-  const d = $('#dlg-ajustes'), vs = audio.voices(), seg = (id, cur, xs) => `<div class="row" role="group">${xs.map(([v, t]) => `<button class="chip" type="button" data-set="${id}" data-v="${v}" aria-pressed="${+cur === v}">${t}</button>`).join('')}</div>`;
-  d.innerHTML = `<h2 id="aj-t">Lectura y voz</h2><div class="campo"><b>Tamaño del texto</b>${seg('size', store.get('size'), [[1, 'Normal'], [1.15, 'Grande'], [1.3, 'Muy grande']])}</div>
+  const d = $('#dlg-ajustes'), vs = audio.voices(), seg = (id, cur, xs) => `<div class="row" role="group">${xs.map(([v, t]) => `<button class="chip" type="button" data-set="${id}" data-v="${v}" aria-pressed="${String(cur) === String(v)}">${t}</button>`).join('')}</div>`;
+  d.innerHTML = `<h2 id="aj-t">Ajustes</h2><div class="campo"><b>Aspecto</b>${seg('tema', store.get('tema'), [['light', 'Claro'], ['dark', 'Oscuro'], ['sistema', 'Del sistema']])}</div><div class="campo"><b>Tamaño del texto</b>${seg('size', store.get('size'), [[1, 'Normal'], [1.15, 'Grande'], [1.3, 'Muy grande']])}</div>
   <div class="campo"><b>Velocidad de la voz</b>${seg('rate', store.get('rate'), [[.8, 'Lenta'], [1, 'Normal'], [1.2, 'Rápida'], [1.4, 'Muy rápida']])}</div>
   <div class="campo"><label for="voz">Voz</label>${vs.length ? `<select id="voz">${vs.map(v => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === store.get('voice') ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})${v.localService ? '' : ', necesita conexión'}</option>`).join('')}</select>` : '<p style="margin:0">No se ha encontrado ninguna voz en español en este dispositivo. Puedes instalar una en los ajustes del móvil, en «Texto a voz» o «Contenido leído».</p>'}<small>Las voces las pone tu dispositivo. Algunas solo funcionan con internet.</small></div>
   <div class="row"><button class="btn" type="button" data-cerrar>Listo</button>${vs.length ? '<button class="btn alt" type="button" id="probar">Probar la voz</button>' : ''}</div>`;
@@ -207,6 +207,13 @@ async function compartir(p) {
   try { if (navigator.share) await navigator.share({ title: p.name, text: `${p.name}: ${p.tagline}`, url }); else { await navigator.clipboard.writeText(url); toast('Enlace copiado'); } }
   catch (e) { if (e.name !== 'AbortError') toast('No se ha podido compartir desde aquí'); }
 }
+// Claro, oscuro o el del sistema: cambia los colores, el mapa y la barra del navegador
+const oscuro = matchMedia('(prefers-color-scheme: dark)'), metas = [...document.querySelectorAll('meta[name=theme-color]')];
+function applyTema() {
+  const t = store.get('tema'), r = document.documentElement; t === 'sistema' ? delete r.dataset.theme : r.dataset.theme = t;
+  const d = t === 'dark' || t === 'sistema' && oscuro.matches; metas.forEach(m => { m.content = d ? '#2B2547' : '#DAD3F6'; }); M?.tema();
+}
+oscuro.addEventListener('change', applyTema);
 const applySize = () => document.documentElement.style.setProperty('--escala', store.get('size'));
 
 /* ---------- Eventos ---------- */
@@ -225,7 +232,7 @@ document.addEventListener('click', ev => {
   else if (s.onmap) { const p = P(s.onmap); if (!matchMedia('(min-width:960px)').matches) go('mapa'); setTimeout(() => { M.resize(); M.select(p.id); card(p); }, 60); }
   else if (s.kind) { filtro.kind = s.kind; document.querySelectorAll('[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.kind === s.kind)); $('#lista').innerHTML = listado(); M.filter(filtered().map(p => p.id)); }
   else if (s.cell) { t.setAttribute('aria-pressed', t.getAttribute('aria-pressed') !== 'true'); const sel = [...document.querySelectorAll('.celda[aria-pressed=true]')], n = sel.reduce((a, c) => a + MAGIC[+c.dataset.cell], 0); if (n === 33) trencadis($('.cuadro')); $('.suma').textContent = n === 33 ? `¡33! Con ${sel.length} números. Prueba otra combinación.` : `Suma: ${n}${n > 33 ? '. Te has pasado.' : ''}`; }
-  else if (s.set) { store.set(s.set, +s.v); applySize(); if (s.set === 'rate') audio.refresh(); ajustes(); }
+  else if (s.set) { store.set(s.set, s.set === 'tema' ? s.v : +s.v); applySize(); if (s.set === 'tema') applyTema(); if (s.set === 'rate') audio.refresh(); ajustes(); $(`[data-set="${s.set}"][data-v="${s.v}"]`)?.focus(); }
   else if ('close' in s) { card(null); M.select(null); }
   else if ('cerrar' in s) t.closest('dialog').close();
   else if (t.id === 'btn-ajustes') ajustes();
@@ -244,7 +251,7 @@ matchMedia('(min-width:960px)').addEventListener('change', () => data && route()
 
 /* ---------- Arranque ---------- */
 (async () => {
-  applySize(); $('#btn-ajustes').innerHTML = ico('ajustes'); $('.tabs').innerHTML = TABS.map(([h, t]) => `<a href="#${h}">${ico(h)}${t}</a>`).join('');
+  applySize(); if (store.get('tema') !== 'sistema') applyTema(); $('#btn-ajustes').innerHTML = ico('ajustes'); $('.tabs').innerHTML = TABS.map(([h, t]) => `<a href="#${h}">${ico(h)}${t}</a>`).join('');
   $('#btn-ubicacion').innerHTML = ico('yo') + 'Mi ubicación'; $('#btn-ruta').innerHTML = ico('ruta') + 'Toda la ruta'; $('#btn-estilo').innerHTML = ico('capas') + 'Ver plano ilustrado';
   try {
     const [d, b] = await Promise.all([json('data/route-data.json'), json('data/base-map.json')]); data = d; base = b; mapaRuta = plano(d, b);
