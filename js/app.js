@@ -16,9 +16,11 @@ const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u
 const TABS = [['mapa', 'Mapa'], ['paradas', 'Paradas'], ['progreso', 'Progreso']];
 let data, base, mapaRuta, M, me = null, installEvent = null, filtro = { q: '', kind: 'todas' }, illustrated = false;
 const TIPO = { historia: 'Historia', leyenda: 'Leyenda', misterio: 'Misterio' };
+// Lo que viene después de una parada: la siguiente o, tras la última, la estación de vuelta
+const destino = p => data.places[p.order] || data.end;
 // «De camino» se escucha como una pista propia: su id es «camino:» y la parada de la que se sale.
 const stop = id => data.places.find(p => p.id === id);
-const P = id => { if (!id?.startsWith('camino:')) return stop(id); const p = stop(id.slice(7)); return { id, base: p.id, name: 'De camino a ' + data.places[p.order].name, narration: p.on_the_way.map(x => `${x.title}. ${x.text}`) }; };
+const P = id => { if (!id?.startsWith('camino:')) return stop(id); const p = stop(id.slice(7)); return { id, base: p.id, name: 'De camino a ' + destino(p).name, narration: p.on_the_way.map(x => `${x.title}. ${x.text}`) }; };
 const conLeyenda = p => p.legends.length || p.on_the_way.some(x => x.kind === 'leyenda');
 const zoneName = z => data.zones.find(x => x.id === z).name;
 // Continúa después de la última parada vista, para no volver a las que se han saltado; si no queda ninguna delante, la primera pendiente
@@ -47,7 +49,7 @@ function vInicio() {
     <div class="tramos" tabindex="-1">${data.zones.map(z => { const ps = data.places.filter(p => p.zone === z.id), v = ps.filter(p => store.has('visited', p.id)).length, d = ps.reduce((a, p) => a + (p.next_leg_m || 0), 0), t = ps.reduce((a, p) => a + p.visit_minutes, 0) + d / 70;
       return `<a class="tramo" data-z="${z.id}" href="#${slug(ps[0].id)}">${img(stop({ eixample: 'casa_batllo', rambla: 'boqueria', gotic: 'catedral', mar: 'port_vell', ciutadella: 'arc_triomphe', final: 'sagrada_familia' }[z.id]))}<div><h3>${z.name}</h3><span>${ps.length} paradas, ${km(d)}</span><span>Unos ${mins(Math.round(t / 5) * 5)}</span><span>${v ? `${v} de ${ps.length} visitadas` : 'Empieza en ' + esc(ps[0].name)}</span><div class="barra" aria-hidden="true" style="padding:0;display:block"><i style="width:${v / ps.length * 100}%"></i></div></div></a>`; }).join('')}</div></section>
   <section class="avisos"><div class="band"><h2>Antes de salir</h2><ul>
-    <li>${ico('ruta')}<p><b>Bajad en Passeig de Gràcia</b>La ruta empieza en la salida de la estación, frente a la Casa Batlló. Al acabar, el metro L2 os devuelve allí desde Sagrada Família.</p></li>
+    <li>${ico('ruta')}<p><b>De tren a tren</b>La ruta empieza al bajar en Passeig de Gràcia, frente a la Casa Batlló, y acaba en la estación El Clot-Aragó. Desde la Sagrada Família son 20 minutos a pie o dos paradas de metro (L2, hasta Clot).</p></li>
     <li>${ico('duda')}<p><b>Parad para mirar el móvil</b>Buscad un sitio seguro, lejos del tráfico y del carril bici.</p></li>
     <li>${ico('memoria')}<p><b>Bajad la voz</b>Iglesias y memoriales forman parte de la ruta. Hay lugares donde murió gente.</p></li>
     <li>${ico('reloj')}<p><b>Comprobad los horarios</b>En invierno anochece pronto y los interiores suelen pedir reserva. Cada ficha enlaza con la web oficial.</p></li>
@@ -81,7 +83,7 @@ function vParadas() {
 }
 const capa = (c, i, t, xs) => xs.length ? `<div class="capa ${c}"><h3>${ico(i)}${t}</h3><ul>${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
 // Historias cortas entre una parada y la siguiente
-const camino = p => p.on_the_way.length ? `<section class="camino"><h2>De camino a ${esc(data.places[p.order].name)}</h2><p>${p.on_the_way.length === 1 ? 'Una historia que os queda' : p.on_the_way.length + ' historias que os quedan'} de paso.</p><button class="btn alt" type="button" data-play="camino:${p.id}"></button>
+const camino = p => p.on_the_way.length ? `<section class="camino"><h2>De camino a ${esc(destino(p).name)}</h2><p>${p.on_the_way.length === 1 ? 'Una historia que os queda' : p.on_the_way.length + ' historias que os quedan'} de paso.</p><button class="btn alt" type="button" data-play="camino:${p.id}"></button>
   <div class="leer" data-leer="camino:${p.id}">${p.on_the_way.map((x, k) => `<article class="paso ${x.kind}" data-para="${k}"><p class="tipo">${ico(x.kind)}${TIPO[x.kind]}</p><h3>${esc(x.title)}</h3><p class="donde">${esc(x.where)}</p><p>${esc(x.text)}</p><p class="fte"><a href="${esc(x.source.url)}" target="_blank" rel="noopener">${esc(x.source.title)}</a>, ${esc(x.source.author)}</p></article>`).join('')}</div></section>` : '';
 const leyendas = p => p.legends.length ? `<section>${capa('l', 'leyenda', p.legends.length > 1 ? 'Leyendas' : 'Leyenda', p.legends)}</section>` : '';
 const leer = p => `<div class="leer" data-leer="${p.id}">${p.narration.map((t, k) => `<p data-para="${k}">${esc(t)}</p>`).join('')}</div>`;
@@ -105,7 +107,8 @@ function vFicha(p) {
   ${near.length ? `<section><h2>A un paso</h2><ul class="curio">${near.map(x => `<li><b>${esc(x.name)}.</b> ${esc(x.text)} <a href="${nav(x).google}" target="_blank" rel="noopener">Cómo llegar</a></li>`).join('')}</ul></section>` : ''}
   <section><h2>Para la visita</h2><div class="practica"><p>${esc(p.address)}. ${away(p)}</p><p>${esc(p.practical.access)}</p><p>${esc(p.practical.hours)}${p.practical.url ? ` <a href="${p.practical.url}" target="_blank" rel="noopener">Web oficial</a>` : ''}</p><p>Última comprobación: 1 de enero de 2027.</p></div>
     <div class="row" style="margin-top:12px"><a class="btn" href="${n.google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><button class="btn alt" type="button" data-onmap="${p.id}">${ico('mapa')}Ver en el mapa</button></div><p class="otras">Abrir en <a href="${n.apple}" target="_blank" rel="noopener">Apple Maps</a> o <a href="${n.osm}" target="_blank" rel="noopener">OpenStreetMap</a></p></section>
-  <section class="seguir"><h2>${next ? 'Siguiente parada' : 'Última parada'}</h2><p>${next ? `${esc(next.name)}, a ${km(p.next_leg_m)} (${mins(Math.max(1, p.next_leg_m / 70))} caminando).` : 'Habéis llegado al final de la ruta.'}</p>
+  <section class="seguir"><h2>${next ? 'Siguiente parada' : 'De vuelta al tren'}</h2><p>${next ? `${esc(next.name)}, a ${km(p.next_leg_m)} (${mins(Math.max(1, p.next_leg_m / 70))} caminando).` : `${esc(data.end.name)}, a ${km(p.next_leg_m)} (${mins(p.next_leg_m / 70)} caminando). También llega el metro L2: dos paradas, hasta Clot.`}</p>${next ? '' : `
+    <a class="btn alt" style="margin-bottom:10px" href="${nav(data.end).google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar a la estación</a>`}
     <button class="btn" type="button" data-done="${p.id}">${ico('check')}${next ? 'Hecho, ir a la siguiente' : 'Terminar la ruta'}</button>
     <nav class="pn" aria-label="Otras paradas">${prev ? `<a href="#${slug(prev.id)}">${ico('ant')}Anterior</a>` : '<span></span>'}${next ? `<a href="#${slug(next.id)}">Saltar esta${ico('sig')}</a>` : ''}</nav></section></div></article>`;
 }

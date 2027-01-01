@@ -28,9 +28,11 @@ export function createMap(data, base, onPick) {
   const line = data.route.line, legs = data.places.map(p => p.next_leg_m).filter(x => x != null), cuts = [[line[0]]]; let acc = 0, k = 0, lim = legs[0];
   for (let i = 1; i < line.length; i++) { acc += metres(line[i - 1], line[i]); cuts[k].push(line[i]); if (acc >= lim - 1 && k < legs.length - 1) { k++; lim += legs[k]; cuts[k] = [line[i]]; } }
   L.polyline(line, { color: '#fff', weight: 9, opacity: .95, interactive: false }).addTo(map);
-  cuts.map((c, i) => [c, i]).reverse().forEach(([c, i]) => L.polyline(c, { color: css('--' + data.places[i + 1].zone), weight: 5, interactive: false }).addTo(map));
+  cuts.map((c, i) => [c, i]).reverse().forEach(([c, i]) => L.polyline(c, { color: css('--' + (data.places[i + 1] || data.places[i]).zone), weight: 5, interactive: false }).addTo(map));
   // Puntos cercanos
   [...data.extras, ...data.places.flatMap(p => p.on_the_way).filter(x => x.lat)].forEach(x => L.marker([x.lat, x.lon], { icon: L.divIcon({ className: 'extra', iconSize: [30, 30] }), title: x.name || x.title, alt: x.name || x.title, zIndexOffset: -500 }).addTo(map).on('click', () => onPick(null, x)));
+  // Estación de vuelta
+  L.marker([data.end.lat, data.end.lon], { icon: L.divIcon({ className: 'fin', iconSize: [40, 40], html: ico('tren') }), title: data.end.name, alt: data.end.name }).addTo(map).on('click', () => onPick(null, data.end));
   // Paradas
   const pins = data.places.map(p => {
     const m = L.marker([p.lat, p.lon], { title: `${p.order}. ${p.name}`, alt: `Parada ${p.order}: ${p.name}`, keyboard: true }).on('click', () => onPick(p)); m.place = p; m.tie = L.polyline([], { color: '#14211F', weight: 2, interactive: false }).addTo(map); return m;
@@ -48,7 +50,7 @@ export function createMap(data, base, onPick) {
     pts.forEach(({ m, t, x, y }) => { const q = map.layerPointToLatLng([x, y]), far = Math.hypot(x - t.x, y - t.y) > 5; m.setLatLng(far ? q : [m.place.lat, m.place.lon]); m.tie.setLatLngs(far ? [[m.place.lat, m.place.lon], q] : []); });
   };
   map.on('zoomend', spread); draw();
-  const fitRoute = () => map.fitBounds(L.latLngBounds(data.places.map(p => [p.lat, p.lon])), { paddingTopLeft: [24, 30], paddingBottomRight: [24, 40], animate: false });
+  const fitRoute = () => map.fitBounds(L.latLngBounds([...data.places, data.end].map(p => [p.lat, p.lon])), { paddingTopLeft: [24, map.getSize().y > 640 ? 180 : 30], paddingBottomRight: [24, 30], animate: false });
   fitRoute(); spread();
   let me = null;
   return {

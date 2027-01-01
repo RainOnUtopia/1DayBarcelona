@@ -1,6 +1,6 @@
 # Barcelona, paso a paso
 
-Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 18 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
+Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 20 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
 
 **Abrir la audioguía:** https://rainonutopia.github.io/1DayBarcelona/ (disponible cuando GitHub Pages esté activado)
 
@@ -64,8 +64,8 @@ Después de un cambio, sube el número de `V` en `sw.js` para que los móviles r
 
 ## Ruta y coordenadas
 - **Coordenadas:** de los artículos de Viquipèdia (API de Wikimedia), comprobadas por su cercanía a la línea de ruta. Passeig de Gràcia, la fachada de la catedral y Moll de la Fusta son puntos sobre la calle según OpenStreetMap. Cada parada indica su origen.
-- **Línea de ruta:** itinerario a pie calculado una sola vez con OSRM el 1 de enero de 2027, guardado en el archivo. Son 9,3 km por calles reales. No tiene en cuenta obras ni cortes.
-- **Orden:** empieza en la salida de la estación de Passeig de Gràcia (Aragó). Se calcularon las distancias a pie entre todas las paradas y el orden óptimo exacto: 9.294 m. El orden elegido suma 9.306 m, porque mantiene juntas las tres casas de la «manzana de la discordia». El orden anterior sumaba 10,6 km desde la estación.
+- **Línea de ruta:** itinerario a pie calculado una sola vez con OSRM el 1 de enero de 2027, guardado en el archivo. Son 10,7 km por calles reales, de la estación de Passeig de Gràcia a la de El Clot-Aragó (los últimos 1,4 km, desde la Sagrada Família, se pueden hacer en metro). No tiene en cuenta obras ni cortes.
+- **Orden:** empieza en la salida de la estación de Passeig de Gràcia (Aragó). Se calcularon las distancias a pie entre todas las paradas y el orden óptimo exacto: 10.715 m. El orden elegido suma 10.728 m, porque mantiene juntas las tres casas de la «manzana de la discordia».
 - **Atajos:** saltarse La Pedrera o el Port Vell ahorra 1 km en cada caso.
 - La aplicación no consulta ningún servicio de rutas.
 
@@ -75,7 +75,7 @@ Después de un cambio, sube el número de `V` en `sw.js` para que los móviles r
 - **Catedral:** no hay acuerdo sobre el número de gárgolas, así que no se da una cifra. El elefante y el unicornio sí están confirmados.
 - **Sagrada Família:** las tortugas están confirmadas en fuentes oficiales; los camaleones, no.
 - **Cascada:** es de Josep Fontserè. Gaudí fue ayudante.
-- **Distancia:** 9,3 km.
+- **Distancia:** 10,7 km, estaciones incluidas.
 
 ## Comprobaciones
     node --test tests/datos.test.mjs

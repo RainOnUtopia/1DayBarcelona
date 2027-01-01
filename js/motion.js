@@ -33,8 +33,8 @@ export function plano(data, base) {
   const corte = {}; let acc = 0; data.places.forEach(p => { corte[p.zone] ??= acc; acc += p.next_leg_m || 0; });
   const zs = data.zones.map(z => z.id), seg = Object.fromEntries(zs.map(z => [z, []])); acc = 0; let i = 0;
   line.forEach((p, j) => { if (j) acc += largo(line[j - 1], p); seg[zs[i]].push(p); if (i < zs.length - 1 && acc >= corte[zs[i + 1]]) { i++; seg[zs[i]].push(p); } });
-  return `<svg class="plano" viewBox="0 0 ${W} ${H}" role="img" aria-label="Plano del recorrido: del Eixample baja por La Rambla al Barri Gòtic y al puerto, y sube por la Ciutadella hasta la Sagrada Família">
+  return `<svg class="plano" viewBox="0 0 ${W} ${H}" role="img" aria-label="Plano del recorrido: del Eixample baja por La Rambla al Barri Gòtic y al puerto, sube por la Ciutadella hasta la Sagrada Família y termina en la estación del Clot">
     <path class="calles" d="${base.blocks.filter(dentro).map(b => d(b) + 'Z').join('')}"/><path class="guia-l" d="${d(line)}"/>
     ${zs.map((z, j) => `<path class="tr" data-tr="${z}" style="--i:${j}" pathLength="1" d="${d(seg[z])}"/>`).join('')}
-    ${data.places.map(p => { const [x, y] = xy([p.lat, p.lon]); return `<circle class="pt" data-tr="${p.zone}" style="--i:${zs.indexOf(p.zone)}" cx="${x}" cy="${y}" r="6"/>`; }).join('')}</svg>`;
+    ${data.places.map(p => { const [x, y] = xy([p.lat, p.lon]); return `<circle class="pt" data-tr="${p.zone}" style="--i:${zs.indexOf(p.zone)}" cx="${x}" cy="${y}" r="6"/>`; }).join('')}${(([x, y]) => `<rect class="pt" data-tr="final" style="--i:${zs.length - 1}" x="${x - 7}" y="${y - 7}" width="14" height="14"/>`)(xy([data.end.lat, data.end.lon]))}</svg>`;
 }
