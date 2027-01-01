@@ -1,3 +1,5 @@
+<img src="icons/icon.svg" alt="Logo: el recorrido de la ruta visto desde arriba" width="120">
+
 # Barcelona, paso a paso
 
 Guía a pie por Barcelona, para leer o escuchar: 25 paradas, de Passeig de Gràcia a la Sagrada Família, y 20 historias y leyendas entre una parada y otra. Es una aplicación web instalable (PWA), gratuita, sin cuentas ni claves, hecha con HTML, CSS y JavaScript, sin proceso de compilación.
