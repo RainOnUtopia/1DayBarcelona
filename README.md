@@ -51,6 +51,9 @@ Las teselas de OpenStreetMap no se guardan a propósito: su política de uso pro
 ## Leer o escuchar
 En la pestaña «Guía» el texto aparece debajo del reproductor, así que se puede leer, escuchar o las dos cosas. Es alrededor de un minuto por parada. «De camino» reúne las historias que quedan entre una parada y la siguiente, marcadas como historia, leyenda o misterio, con su fuente.
 
+## Animaciones
+Están en `js/motion.js` y al final de `css/styles.css`. Usan funciones del propio navegador (View Transitions, animaciones CSS y Web Animations), sin librerías. En navegadores antiguos la aplicación funciona igual, sin el movimiento. Si el dispositivo tiene activado «reducir movimiento», se desactivan. En los lugares de memoria no hay celebraciones al completar la parada.
+
 ## La voz
 Usa la voz del propio dispositivo (Web Speech API). En «Ajustes» se cambian la voz y la velocidad. Si el móvil bloquea la pantalla, muchos navegadores cortan la lectura, así que la aplicación pide mantenerla encendida mientras suena. Se pausa por frases: al continuar, repite la frase en la que estaba.
 

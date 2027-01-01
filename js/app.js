@@ -3,17 +3,18 @@ import { ico } from './icons.js';
 import { store } from './store.js';
 import { audio } from './audio.js';
 import { createMap, metres } from './map.js';
+import { cambiar, trencadis, plano, quieto } from './motion.js';
 
 const $ = (s, r = document) => r.querySelector(s), main = $('main');
 const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const km = m => m >= 1000 ? (m / 1000).toFixed(1).replace('.', ',') + ' km' : Math.round(m / 10) * 10 + ' m';
-const mins = m => m < 60 ? `${Math.round(m)} min` : `${Math.floor(m / 60)} h${Math.round(m % 60) ? ' ' + Math.round(m % 60) + ' min' : ''}`;
+const km = m => m >= 1000 ? (m / 1000).toFixed(1).replace('.', ',') + '\u00a0km' : Math.round(m / 10) * 10 + '\u00a0m';
+const mins = m => m < 60 ? `${Math.round(m)}\u00a0min` : `${Math.floor(m / 60)}\u00a0h${Math.round(m % 60) ? '\u00a0' + Math.round(m % 60) + '\u00a0min' : ''}`;
 const num = n => String(n).replace('.', ',');
 const slug = id => 'parada-' + id.replace(/_/g, '-');
 const plain = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.json(); };
 const TABS = [['mapa', 'Mapa'], ['paradas', 'Paradas'], ['audioguia', 'Guía'], ['progreso', 'Progreso']];
-let data, M, me = null, installEvent = null, filtro = { q: '', kind: 'todas' }, illustrated = false;
+let data, base, mapaRuta, M, me = null, installEvent = null, filtro = { q: '', kind: 'todas' }, illustrated = false;
 const TIPO = { historia: 'Historia', leyenda: 'Leyenda', misterio: 'Misterio' };
 // «De camino» se escucha como una pista propia: su id es «camino:» y la parada de la que se sale.
 const stop = id => data.places.find(p => p.id === id);
@@ -23,7 +24,10 @@ const zoneName = z => data.zones.find(x => x.id === z).name;
 const nextPending = () => data.places.find(p => !store.has('visited', p.id));
 const current = () => P(store.get('current')) || data.places[0];
 
-function toast(t) { const el = $('.toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 3400); }
+function toast(t, accion) {
+  const el = $('.toast'); el.innerHTML = `<span>${esc(t)}</span>${accion ? `<button type="button" data-play="${accion.play}" class="t-btn">${esc(accion.texto)}</button>` : ''}`;
+  el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), accion ? 9000 : 3400);
+}
 const nav = p => ({ google: `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`, apple: `https://maps.apple.com/?daddr=${p.lat},${p.lon}&dirflg=w`, osm: `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}` });
 const away = p => me ? `A unos ${km(metres(me, [p.lat, p.lon]))} en línea recta de tu última ubicación. ` : '';
 
@@ -39,9 +43,9 @@ function vInicio() {
     <p>Una guía para leer o escuchar en familia: historias cortas, leyendas y rincones que casi nadie mira, de Passeig de Gràcia a la Sagrada Família.</p>
     <a class="btn sol" href="#${n ? 'audioguia' : 'progreso'}" data-start="${n ? n.id : ''}">${ico('play')}${!n ? 'Ver la ruta completada' : started ? 'Seguir en ' + esc(n.name) : 'Empezar ruta'}</a>
     <ul class="datos"><li><b>${data.places.length}</b>paradas</li><li><b>${num((data.total_distance_m / 1000).toFixed(1))}</b>km a pie</li><li><b>${data.places.reduce((a, p) => a + p.on_the_way.length, 0)}</b>historias de camino</li><li><b>7</b>horas con calma</li></ul></div><div class="mosaico" aria-hidden="true">${['sagrada_familia', 'casa_batllo', 'arc_triomphe', 'la_pedrera', 'catedral', 'boqueria', 'santa_maria_mar', 'cascada', 'casa_amatller', 'pont_bisbe', 'fossar_moreres'].map((id, i) => `<a tabindex="-1" href="#${slug(id)}">${img(P(id), !i)}</a>`).join('')}</div></section>
-  <section class="band"><h2>Seis tramos, a vuestro ritmo</h2><p class="lead">La ruta entera ocupa un día. También podéis hacer un tramo cada tarde: el progreso se guarda en este móvil.</p>
-    <div class="tramos">${data.zones.map(z => { const ps = data.places.filter(p => p.zone === z.id), v = ps.filter(p => store.has('visited', p.id)).length, d = ps.reduce((a, p) => a + (p.next_leg_m || 0), 0), t = ps.reduce((a, p) => a + p.visit_minutes, 0) + d / 70;
-      return `<a class="tramo" data-z="${z.id}" href="#${slug(ps[0].id)}">${img(stop({ eixample: 'casa_batllo', rambla: 'boqueria', gotic: 'catedral', mar: 'port_vell', ciutadella: 'arc_triomphe', final: 'sagrada_familia' }[z.id]))}<div><h3>${z.name}</h3><span>${ps.length} paradas, ${km(d)}, unos ${mins(Math.round(t / 5) * 5)}</span><span>${v ? `${v} de ${ps.length} visitadas` : 'Empieza en ' + esc(ps[0].name)}</span><div class="barra" aria-hidden="true" style="padding:0;display:block"><i style="width:${v / ps.length * 100}%"></i></div></div></a>`; }).join('')}</div></section>
+  <section class="recorrido"><div class="rec-t"><h2>Seis tramos, a vuestro ritmo</h2><p>La ruta entera ocupa un día. También podéis hacer un tramo cada tarde: el progreso se guarda en este móvil.</p></div>${mapaRuta}
+    <div class="tramos" tabindex="-1">${data.zones.map(z => { const ps = data.places.filter(p => p.zone === z.id), v = ps.filter(p => store.has('visited', p.id)).length, d = ps.reduce((a, p) => a + (p.next_leg_m || 0), 0), t = ps.reduce((a, p) => a + p.visit_minutes, 0) + d / 70;
+      return `<a class="tramo" data-z="${z.id}" href="#${slug(ps[0].id)}">${img(stop({ eixample: 'casa_batllo', rambla: 'boqueria', gotic: 'catedral', mar: 'port_vell', ciutadella: 'arc_triomphe', final: 'sagrada_familia' }[z.id]))}<div><h3>${z.name}</h3><span>${ps.length} paradas, ${km(d)}</span><span>Unos ${mins(Math.round(t / 5) * 5)}</span><span>${v ? `${v} de ${ps.length} visitadas` : 'Empieza en ' + esc(ps[0].name)}</span><div class="barra" aria-hidden="true" style="padding:0;display:block"><i style="width:${v / ps.length * 100}%"></i></div></div></a>`; }).join('')}</div></section>
   <section class="avisos"><div class="band"><h2>Antes de salir</h2><ul>
     <li>${ico('ruta')}<p><b>Bajad en Passeig de Gràcia</b>La ruta empieza en la salida de la estación, frente a la Casa Batlló. Al acabar, el metro L2 os devuelve allí desde Sagrada Família.</p></li>
     <li>${ico('duda')}<p><b>Parad para mirar el móvil</b>Buscad un sitio seguro, lejos del tráfico y del carril bici.</p></li>
@@ -83,11 +87,12 @@ const leyendas = p => p.legends.length ? `<section>${capa('l', 'leyenda', p.lege
 const leer = p => `<div class="leer" data-leer="${p.id}">${p.narration.map((t, k) => `<p data-para="${k}">${esc(t)}</p>`).join('')}</div>`;
 function vFicha(p) {
   const v = store.has('visited', p.id), f = store.has('fav', p.id), prev = data.places[p.order - 2], next = data.places[p.order], n = nav(p), near = data.extras.filter(x => x.near === p.id);
-  return `<article class="ficha" data-z="${p.zone}"><header class="cab">${p.photo ? `<button class="ver" type="button" data-foto="-1" aria-label="Ver la foto completa de ${esc(p.name)}">${img(p, true, 'Foto de ' + p.name)}</button><p class="cred">${credito(p.photo)}</p>` : dibujo(p)}<div class="cab-t"><a class="volver" href="#paradas">${ico('ant')}Paradas</a><h1>${esc(p.name)}</h1><p class="tag">${esc(p.tagline)}</p>
-    <ul class="meta"><li>${ico('ruta')}Parada ${p.order} de ${data.places.length}</li><li>${ico(p.kind)}${data.kinds[p.kind]}</li><li>${ico('reloj')}${p.visit_minutes} min de visita</li></ul></div></header>
+  return `<article class="ficha" data-z="${p.zone}"><header class="cab">${p.photo ? `<button class="ver" type="button" data-foto="-1" aria-label="Ver la foto completa de ${esc(p.name)}">${img(p, true, 'Foto de ' + p.name)}</button>` : dibujo(p)}<div class="cab-t"><a class="volver" href="#paradas">${ico('ant')}Paradas</a><h1>${esc(p.name)}</h1><p class="tag">${esc(p.tagline)}</p>
+    <ul class="meta"><li>${ico('ruta')}Parada ${p.order} de ${data.places.length}</li><li>${ico(p.kind)}${data.kinds[p.kind]}</li><li>${ico('reloj')}${p.visit_minutes} min de visita</li></ul>${p.photo ? `<p class="cred">${credito(p.photo)}</p>` : ''}</div></header>
   <div class="cuerpo"><div class="acciones"><button class="btn ancho" type="button" data-play="${p.id}"></button>
-    <button class="btn alt${v ? ' hecho' : ''}" type="button" data-visit="${p.id}" aria-pressed="${v}">${ico('check')}${v ? 'Visitada' : 'Marcar visitada'}</button>
-    <button class="btn alt" type="button" data-fav="${p.id}" aria-pressed="${f}">${ico(f ? 'favon' : 'fav')}${f ? 'En favoritas' : 'Guardar'}</button></div>
+    <button class="btn alt${v ? ' hecho' : ''}" type="button" data-visit="${p.id}" aria-pressed="${v}">${ico('check')}${v ? 'Vista' : 'Marcar vista'}</button>
+    <button class="btn alt" type="button" data-fav="${p.id}" aria-pressed="${f}">${ico(f ? 'favon' : 'fav')}${f ? 'Guardada' : 'Guardar'}</button>
+    <button class="btn alt" type="button" data-compartir="${p.id}">${ico('compartir')}Compartir</button></div>
   <p class="intro">${esc(p.intro)}</p>
   ${leer(p)}${leyendas(p)}
   <section><h2>Curiosidades</h2><ul class="curio">${p.curiosities.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
@@ -99,14 +104,14 @@ function vFicha(p) {
   <details><summary>Fuentes</summary><ul class="fuentes">${p.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><span>${esc(s.author)}. Consulta: 1 de enero de 2027</span></li>`).join('')}</ul></details></section>
   ${near.length ? `<section><h2>A un paso</h2><ul class="curio">${near.map(x => `<li><b>${esc(x.name)}.</b> ${esc(x.text)} <a href="${nav(x).google}" target="_blank" rel="noopener">Cómo llegar</a></li>`).join('')}</ul></section>` : ''}
   <section><h2>Para la visita</h2><div class="practica"><p>${esc(p.address)}. ${away(p)}</p><p>${esc(p.practical.access)}</p><p>${esc(p.practical.hours)}${p.practical.url ? ` <a href="${p.practical.url}" target="_blank" rel="noopener">Web oficial</a>` : ''}</p><p>Última comprobación: 1 de enero de 2027.</p></div>
-    <div class="row" style="margin-top:12px"><a class="btn" href="${n.google}" target="_blank" rel="noopener">${ico('ir')}Google Maps</a><a class="btn alt" href="${n.apple}" target="_blank" rel="noopener">Apple Maps</a><a class="btn alt" href="${n.osm}" target="_blank" rel="noopener">OpenStreetMap</a><button class="btn alt" type="button" data-onmap="${p.id}">${ico('mapa')}Ver en el mapa</button></div></section>
+    <div class="row" style="margin-top:12px"><a class="btn" href="${n.google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><button class="btn alt" type="button" data-onmap="${p.id}">${ico('mapa')}Ver en el mapa</button></div><p class="otras">Abrir en <a href="${n.apple}" target="_blank" rel="noopener">Apple Maps</a> o <a href="${n.osm}" target="_blank" rel="noopener">OpenStreetMap</a></p></section>
   <nav class="pn" aria-label="Otras paradas">${prev ? `<a href="#${slug(prev.id)}"><small>Anterior</small>${esc(prev.name)}</a>` : '<span></span>'}${next ? `<a href="#${slug(next.id)}"><small>Siguiente, a ${km(p.next_leg_m)}</small>${esc(next.name)}</a>` : '<a href="#progreso"><small>Fin de la ruta</small>Ver tu progreso</a>'}</nav></div></article>`;
 }
 const MAGIC = [1, 14, 14, 4, 11, 7, 6, 9, 8, 10, 10, 5, 13, 2, 3, 15];
 const cuadro = () => `<section><h2>Juego: sumar 33</h2><p>Estos son los números de la fachada de la Pasión. Toca casillas y busca combinaciones que sumen 33. Hay muchas más que las filas y las columnas.</p><div class="cuadro" role="group" aria-label="Cuadrado de números">${MAGIC.map((n, i) => `<button class="celda" type="button" data-cell="${i}" aria-pressed="false">${n}</button>`).join('')}</div><p class="suma" role="status">Suma: 0</p></section>`;
 function vAudio() {
   const p = current(), next = data.places[p.order], prev = data.places[p.order - 2];
-  return `<div class="page guia" data-z="${p.zone}"><h1>Guía</h1><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
+  return `<div class="page guia" data-z="${p.zone}"><h1>Guía</h1><div class="tira" aria-hidden="true">${data.places.map(x => `<i data-z="${x.zone}" class="${x.id === p.id ? 'aqui' : store.has('visited', x.id) ? 'v' : ''}"></i>`).join('')}</div><div class="grande">${img(p, true, 'Foto de ' + p.name)}<div><p style="margin:0">Parada ${p.order} de ${data.places.length}, ${zoneName(p.zone)}</p><h2>${esc(p.name)}</h2><p>${esc(p.address)}. ${away(p)}</p>
     <div class="trans"><button class="redondo" type="button" data-skip="-1" aria-label="Párrafo anterior">${ico('ant')}</button><button class="redondo pp" type="button" data-play="${p.id}" data-solo></button><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button></div></div></div>
   <div class="row" style="margin:16px 0 22px"><a class="btn alt" href="${nav(p).google}" target="_blank" rel="noopener">${ico('ir')}Cómo llegar</a><a class="btn alt" href="#${slug(p.id)}">Ver la ficha</a>${prev ? `<button class="btn alt" type="button" data-go="${prev.id}">${ico('ant')}Anterior</button>` : ''}</div>
   <p class="intro">${esc(p.intro)}</p>${leer(p)}${leyendas(p)}${camino(p)}
@@ -115,40 +120,71 @@ function vAudio() {
 function vProgreso() {
   const v = store.get('visited').filter(P), d = data.places.reduce((a, p) => a + (store.has('visited', p.id) ? p.next_leg_m || 0 : 0), 0), fav = data.places.filter(p => store.has('fav', p.id)), tot = data.places.reduce((a, p) => a + p.look_for.length, 0), n = nextPending();
   return `<div class="page"><h1>Tu Eixample</h1><p>Cada parada es una manzana. Se llena de color cuando la visitas.</p>
-  <div class="manzanas">${data.places.map(p => { const s = store.has('visited', p.id); return `<a class="manzana${s ? ' v' : ''}" data-z="${p.zone}" href="#${slug(p.id)}" aria-label="${p.order}. ${esc(p.name)}${s ? ', visitada' : ''}">${s ? ico(p.kind) : p.order}</a>`; }).join('')}</div>
+  <div class="manzanas">${data.places.map((p, i) => { const s = store.has('visited', p.id); return `<a class="manzana${s ? ' v' : ''}" style="--i:${i}" data-z="${p.zone}" href="#${slug(p.id)}" aria-label="${p.order}. ${esc(p.name)}${s ? ', visitada' : ''}">${s ? ico(p.kind) : p.order}</a>`; }).join('')}</div>
   <ul class="cifras"><li><b>${v.length}</b>de ${data.places.length} paradas</li><li><b>${num((d / 1000).toFixed(1))}</b>km recorridos</li><li><b>${store.get('found').length}</b>de ${tot} detalles encontrados</li></ul>
+  ${n ? `<p>Os quedan ${data.places.length - v.length} paradas y ${km(data.total_distance_m - d)}, unas ${mins(Math.round(data.places.reduce((a, p) => a + (store.has('visited', p.id) ? 0 : p.visit_minutes + (p.next_leg_m || 0) / 70), 0) / 15) * 15)} con calma.</p>` : ''}
   ${n ? `<a class="btn" style="margin:12px 0 30px" href="#audioguia" data-start="${n.id}">${ico('play')}${v.length ? 'Seguir' : 'Empezar'} en ${esc(n.name)}</a>` : '<div class="vacio" style="margin:12px 0 30px"><h3>Ruta completada</h3><p>Habéis recorrido Barcelona de punta a punta. Enhorabuena.</p></div>'}
   <h2 style="margin-bottom:8px">Favoritas</h2>${fav.length ? `<ul>${fav.map(item).join('')}</ul>` : '<div class="vacio"><p>Todavía no hay ninguna. Abre una ficha y toca «Guardar».</p></div>'}
   <div style="margin-top:34px"><button class="btn alt" type="button" id="btn-borrar">Borrar el progreso</button></div></div>`;
 }
 
 /* ---------- Navegación ---------- */
+let antes = null, listaY = 0;
+// Cambio de pantalla: la foto de la lista se convierte en la foto de la ficha, y al volver, al revés.
 function route() {
   const h = location.hash.slice(1) || 'inicio'; if (h === 'contenido') return;
+  if (antes === null) { render(); antes = h; return; }
+  const de = antes; if (de === 'paradas') listaY = scrollY; antes = h;
+  const mini = h => [...main.querySelectorAll('a.parada,a.tramo,.mosaico a')].find(a => a.hash === '#' + h)?.querySelector('.scene');
+  if (h.startsWith('parada-') && !de.startsWith('parada-')) { const m = mini(h); if (m) m.style.viewTransitionName = 'foto'; }
+  let vuelta;
+  cambiar(() => { render(); if (h === 'paradas' && de.startsWith('parada-')) scrollTo(0, listaY); if (h === 'paradas' || h === 'inicio') { vuelta = mini(de); if (vuelta) vuelta.style.viewTransitionName = 'foto'; } main.focus({ preventScroll: true }); }, () => { if (vuelta) vuelta.style.viewTransitionName = ''; });
+}
+function render() {
+  const h = location.hash.slice(1) || 'inicio';
   const p = h.startsWith('parada-') && data.places.find(x => slug(x.id) === h), view = p ? 'ficha' : ['mapa', 'paradas', 'audioguia', 'progreso'].includes(h) ? h : 'inicio', wide = matchMedia('(min-width:960px)').matches;
   document.body.dataset.view = view;
   main.innerHTML = p ? vFicha(p) : view === 'paradas' || view === 'mapa' ? vParadas() : view === 'audioguia' ? vAudio() : view === 'progreso' ? vProgreso() : vInicio();
   if (view === 'mapa' && !wide) main.innerHTML = '';
   document.title = (p ? p.name + ' | ' : view !== 'inicio' ? TABS.find(t => t[0] === view)[1] + ' | ' : '') + 'Barcelona, paso a paso';
   document.querySelectorAll('.tabs a').forEach(a => { const on = a.hash === '#' + (p ? 'paradas' : view); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  scrollTo(0, 0); paintAudio();
+  scrollTo({ top: 0, behavior: 'instant' }); paintAudio(); if (view === 'inicio') tramos();
   if (view !== 'inicio') requestAnimationFrame(() => { M.resize(); const s = p || (view === 'audioguia' && current()); if (s && wide) { M.select(s.id); card(null); } });
 }
 const go = h => { location.hash === '#' + h ? route() : location.hash = h; };
-function rerender() { const y = scrollY; route(); scrollTo(0, y); M.refresh(); }
+function rerender(foco) { const y = scrollY; render(); scrollTo({ top: y, behavior: 'instant' }); M.refresh(); if (foco) $(foco)?.focus({ preventScroll: true }); }
+// En la portada, el tramo que se mira (o se señala) se dibuja en el plano.
+function tramos() {
+  const caja = $('.tramos'), ruta = $('.plano'); if (!caja) return;
+  const ver = z => { ruta.dataset.on = z || ''; ruta.querySelectorAll('[data-tr]').forEach(e => e.classList.toggle('on', e.dataset.tr === z)); caja.querySelectorAll('.tramo').forEach(t => t.classList.toggle('on', t.dataset.z === z)); };
+  caja.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') ver(e.target.closest('.tramo')?.dataset.z); }); caja.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') ver(''); });
+  caja.addEventListener('focusin', e => ver(e.target.closest('.tramo')?.dataset.z));
+  const centro = () => { if (caja.scrollWidth <= caja.clientWidth + 4) return; const c = caja.getBoundingClientRect(), fin = caja.scrollLeft + caja.clientWidth > caja.scrollWidth - 8, ts = [...caja.children]; ver((fin ? ts.at(-1) : ts.find(t => t.getBoundingClientRect().left > c.left - 60)).dataset.z); };
+  let q = 0; caja.addEventListener('scroll', () => { cancelAnimationFrame(q); q = requestAnimationFrame(centro); }, { passive: true });
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ruta.classList.add('dibuja'); o.disconnect(); setTimeout(centro, quieto() ? 0 : 1900); } }, { threshold: .35 }).observe(ruta);
+}
 
 /* ---------- Audio ---------- */
 function paintAudio() {
-  const a = audio, on = a.place && a.state !== 'stopped', bar = $('.player');
+  const a = audio, on = a.place && a.state !== 'stopped', bar = $('.player'), suena = a.state === 'playing';
   document.querySelectorAll('[data-play]').forEach(b => { const mine = on && a.place.id === b.dataset.play, pl = mine && a.state === 'playing'; const t = pl ? 'Pausar' : mine ? 'Continuar' : 'Escuchar'; b.innerHTML = ico(pl ? 'pause' : 'play') + ('solo' in b.dataset || b.closest('.map-card') && !t ? '' : t); b.setAttribute('aria-label', t); });
   document.querySelectorAll('[data-skip]').forEach(b => { b.disabled = !on; });
   document.querySelectorAll('[data-para]').forEach(el => el.classList.toggle('on', !!on && el.parentElement.dataset.leer === a.place.id && +el.dataset.para === a.para));
   document.querySelectorAll('[data-leer]').forEach(el => el.classList.toggle('suena', !!on && el.dataset.leer === a.place.id)); document.body.classList.toggle('playing', !!on); bar.hidden = !on;
-  if (on) bar.innerHTML = `<div class="barra"><i style="width:${a.progress * 100}%"></i></div><button class="redondo pp" type="button" data-toggle aria-label="${a.state === 'playing' ? 'Pausar' : 'Continuar'}">${ico(a.state === 'playing' ? 'pause' : 'play')}</button><a class="t" href="#${slug(a.place.base || a.place.id)}"><b>${esc(a.place.name)}</b><small>${a.state === 'playing' ? 'Párrafo' : 'En pausa, párrafo'} ${a.para + 1} de ${a.place.narration.length}</small></a><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button><button class="redondo" type="button" data-stop aria-label="Detener">${ico('stop')}</button>`;
+  // El reproductor se crea una vez y luego solo se actualiza: así no pierde el foco ni parpadea
+  if (!bar.firstChild) bar.innerHTML = `<div class="barra"><i></i></div><button class="redondo pp" type="button" data-toggle></button><a class="t"><b></b><small></small></a><button class="redondo" type="button" data-skip="1" aria-label="Párrafo siguiente">${ico('sig')}</button><button class="redondo" type="button" data-stop aria-label="Detener">${ico('stop')}</button>`;
+  if (!on) { paintAudio.p = null; return; }
+  const b = $('[data-toggle]', bar), t = suena ? 'Pausar' : 'Continuar'; if (b.getAttribute('aria-label') !== t) { b.setAttribute('aria-label', t); b.innerHTML = ico(suena ? 'pause' : 'play'); }
+  $('.barra i', bar).style.transform = `scaleX(${a.progress})`; $('.t', bar).href = '#' + slug(a.place.base || a.place.id); $('.t b', bar).textContent = a.place.name;
+  $('.t small', bar).innerHTML = `<span class="ondas${suena ? '' : ' quietas'}" aria-hidden="true"><i></i><i></i><i></i></span>${suena ? 'Párrafo' : 'En pausa, párrafo'} ${a.para + 1} de ${a.place.narration.length}`; $('[data-skip]', bar).disabled = false;
+  // Lleva el párrafo que suena a la vista, salvo que la persona acabe de desplazarse
+  const clave = a.place.id + a.para; if (suena && paintAudio.p !== clave) { paintAudio.p = clave; const el = $('[data-para].on'), r = el?.getBoundingClientRect(); if (r && Date.now() - tocado > 5000 && (r.top < 70 || r.bottom > innerHeight - 160)) el.scrollIntoView({ block: 'center', behavior: quieto() ? 'auto' : 'smooth' }); }
+;
 }
+let tocado = 0; for (const e of ['wheel', 'touchmove']) addEventListener(e, () => { tocado = Date.now(); }, { passive: true });
 audio.onchange = paintAudio;
 audio.onerror = () => toast('Este dispositivo no ha podido leer el texto en voz alta. Puedes seguir la guía leyendo: el texto es el mismo.');
-audio.onfinish = p => toast(!p.base && p.on_the_way.length ? `Ahora, de camino: ${p.on_the_way[0].title}` : 'Fin de la narración');
+audio.onfinish = p => !p.base && p.on_the_way.length ? toast(`De camino: ${p.on_the_way[0].title}`, { play: 'camino:' + p.id, texto: 'Escuchar' }) : toast('Fin de la narración');
 
 /* ---------- Mapa ---------- */
 function card(p, x) {
@@ -171,6 +207,11 @@ function ajustes() {
   <div class="row"><button class="btn" type="button" data-cerrar>Listo</button>${vs.length ? '<button class="btn alt" type="button" id="probar">Probar la voz</button>' : ''}</div>`;
   if (!d.open) d.showModal();
 }
+async function compartir(p) {
+  const url = location.href.split('#')[0] + '#' + slug(p.id);
+  try { if (navigator.share) await navigator.share({ title: p.name, text: `${p.name}: ${p.tagline}`, url }); else { await navigator.clipboard.writeText(url); toast('Enlace copiado'); } }
+  catch (e) { if (e.name !== 'AbortError') toast('No se ha podido compartir desde aquí'); }
+}
 const applySize = () => document.documentElement.style.setProperty('--escala', store.get('size'));
 
 /* ---------- Eventos ---------- */
@@ -182,14 +223,15 @@ document.addEventListener('click', ev => {
   else if ('stop' in s) audio.stop();
   else if (s.skip) audio.skip(+s.skip);
   else if (s.para) { if (t.parentElement.classList.contains('suena') && !getSelection()?.toString()) audio.play(audio.place, +s.para); }
-  else if (s.visit) { const on = store.toggle('visited', s.visit); rerender(); toast(on ? 'Parada marcada como visitada' : 'Parada pendiente de nuevo'); }
-  else if (s.fav) { const on = store.toggle('fav', s.fav); rerender(); toast(on ? 'Guardada en favoritas' : 'Quitada de favoritas'); }
+  else if (s.visit) { const on = store.toggle('visited', s.visit); rerender('[data-visit]'); toast(on ? 'Parada marcada como vista' : 'Parada pendiente de nuevo'); if (on && P(s.visit).kind !== 'memoria') trencadis($('[data-visit]')); }
+  else if (s.fav) { const on = store.toggle('fav', s.fav); rerender('[data-fav]'); toast(on ? 'Guardada en favoritas' : 'Quitada de favoritas'); }
   else if (s.go) { audio.stop(); store.set('current', s.go); route(); }
-  else if (s.done) { store.toggle('visited', s.done, true); audio.stop(); const n = data.places[P(s.done).order]; M.refresh(); if (n) { store.set('current', n.id); route(); toast(`Siguiente parada: ${n.name}`); } else go('progreso'); }
+  else if (s.compartir) compartir(P(s.compartir));
+  else if (s.done) { if (P(s.done).kind !== 'memoria') trencadis(t); store.toggle('visited', s.done, true); audio.stop(); const n = data.places[P(s.done).order]; M.refresh(); if (n) { store.set('current', n.id); route(); toast(`Siguiente parada: ${n.name}`); } else { go('progreso'); setTimeout(() => trencadis($('.manzanas'), 60), 700); } }
   else if (s.foto) { const p = data.places.find(x => '#' + slug(x.id) === location.hash), f = +s.foto < 0 ? p.photo : p.detail_photos[+s.foto], d = $('#dlg-foto'); d.innerHTML = `<img src="${f.file}" alt="${esc(f.caption || 'Foto de ' + p.name)}"><p>${credito(f)}</p><button class="btn sol" type="button" data-cerrar>Cerrar</button>`; d.showModal(); }
   else if (s.onmap) { const p = P(s.onmap); if (!matchMedia('(min-width:960px)').matches) go('mapa'); setTimeout(() => { M.resize(); M.select(p.id); card(p); }, 60); }
   else if (s.kind) { filtro.kind = s.kind; document.querySelectorAll('[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.kind === s.kind)); $('#lista').innerHTML = listado(); M.filter(filtered().map(p => p.id)); }
-  else if (s.cell) { t.setAttribute('aria-pressed', t.getAttribute('aria-pressed') !== 'true'); const sel = [...document.querySelectorAll('.celda[aria-pressed=true]')], n = sel.reduce((a, c) => a + MAGIC[+c.dataset.cell], 0); $('.suma').textContent = n === 33 ? `¡33! Con ${sel.length} números. Prueba otra combinación.` : `Suma: ${n}${n > 33 ? '. Te has pasado.' : ''}`; }
+  else if (s.cell) { t.setAttribute('aria-pressed', t.getAttribute('aria-pressed') !== 'true'); const sel = [...document.querySelectorAll('.celda[aria-pressed=true]')], n = sel.reduce((a, c) => a + MAGIC[+c.dataset.cell], 0); if (n === 33) trencadis($('.cuadro')); $('.suma').textContent = n === 33 ? `¡33! Con ${sel.length} números. Prueba otra combinación.` : `Suma: ${n}${n > 33 ? '. Te has pasado.' : ''}`; }
   else if (s.set) { store.set(s.set, +s.v); applySize(); if (s.set === 'rate') audio.refresh(); ajustes(); }
   else if ('close' in s) { card(null); M.select(null); }
   else if ('cerrar' in s) t.closest('dialog').close();
@@ -202,7 +244,7 @@ document.addEventListener('click', ev => {
   else if (t.id === 'btn-borrar') { const d = $('#dlg-aviso'); d.innerHTML = '<h2>¿Borrar el progreso?</h2><p>Se perderán las paradas visitadas, las favoritas y los detalles encontrados de este dispositivo.</p><div class="row"><button class="btn" type="button" id="borrar-si">Borrar</button><button class="btn alt" type="button" data-cerrar>Cancelar</button></div>'; d.showModal(); }
   else if (t.id === 'borrar-si') { store.reset(); $('#dlg-aviso').close(); rerender(); toast('Progreso borrado'); }
 });
-document.addEventListener('change', ev => { const s = ev.target.dataset; if (s.found) { store.toggle('found', s.found, ev.target.checked); if (ev.target.checked && P(s.found.split(':')[0]).look_for.every((_, k) => store.has('found', s.found.split(':')[0] + ':' + k))) toast('¡Habéis encontrado todos los detalles de esta parada!'); } if (ev.target.id === 'voz') { store.set('voice', ev.target.value); audio.refresh(); } });
+document.addEventListener('change', ev => { const s = ev.target.dataset; if (s.found) { store.toggle('found', s.found, ev.target.checked); if (ev.target.checked && P(s.found.split(':')[0]).look_for.every((_, k) => store.has('found', s.found.split(':')[0] + ':' + k))) { toast('¡Habéis encontrado todos los detalles de esta parada!'); if (P(s.found.split(':')[0]).kind !== 'memoria') trencadis(ev.target, 24); } } if (ev.target.id === 'voz') { store.set('voice', ev.target.value); audio.refresh(); } });
 document.addEventListener('input', ev => { if (ev.target.id === 'q') { filtro.q = ev.target.value.trim(); $('#lista').innerHTML = listado(); M.filter(filtered().map(p => p.id)); } });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; const b = $('#btn-instalar'); if (b) b.hidden = false; });
 matchMedia('(min-width:960px)').addEventListener('change', () => data && route());
@@ -212,7 +254,7 @@ matchMedia('(min-width:960px)').addEventListener('change', () => data && route()
   applySize(); $('#btn-ajustes').innerHTML = ico('ajustes'); $('.tabs').innerHTML = TABS.map(([h, t]) => `<a href="#${h}">${ico(h)}${t}</a>`).join('');
   $('#btn-ubicacion').innerHTML = ico('yo') + 'Mi ubicación'; $('#btn-ruta').innerHTML = ico('ruta') + 'Toda la ruta'; $('#btn-estilo').innerHTML = ico('capas') + 'Ver plano ilustrado';
   try {
-    const [d, b] = await Promise.all([json('data/route-data.json'), json('data/base-map.json')]); data = d;
+    const [d, b] = await Promise.all([json('data/route-data.json'), json('data/base-map.json')]); data = d; base = b; mapaRuta = plano(d, b);
     M = createMap(d, b, (p, x) => { if (p) { M.select(p.id, false); card(p); M.reveal(p.id); } else { M.select(null); card(null, x); } });
   } catch (e) { console.error(e); main.innerHTML = '<div class="page"><h1>No se ha podido cargar la ruta</h1><p>Comprueba la conexión y vuelve a abrir la página. Si la has abierto haciendo doble clic en el archivo, sigue los pasos del README: necesita un pequeño servidor local.</p></div>'; return; }
   addEventListener('hashchange', route); route();

@@ -9,7 +9,7 @@ VOZ = """(()=>{const S={q:[],speaking:false,getVoices:()=>[{name:'Prueba',lang:'
 Object.defineProperty(window,'speechSynthesis',{value:S});window.SpeechSynthesisUtterance=class{constructor(t){this.text=t}}})()"""
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=os.environ.get("CHROME"), args=["--no-sandbox"])
-    c = b.new_context(viewport={"width": 360, "height": 740}, geolocation={"latitude": 41.3839, "longitude": 2.1764}, permissions=["geolocation"])
+    c = b.new_context(viewport={"width": 360, "height": 740}, geolocation={"latitude": 41.3839, "longitude": 2.1764}, permissions=["geolocation"], reduced_motion="reduce")
     c.add_init_script(VOZ); g = c.new_page(); errores = []
     g.on("pageerror", lambda e: errores.append(str(e)))
     ok = lambda n, x: print(("OK   " if x else "FALLO ") + n) or errores.extend([] if x else [n])
@@ -46,4 +46,10 @@ with sync_playwright() as p:
     # Sin conexión
     g.goto(URL); g.evaluate("navigator.serviceWorker.ready.then(()=>1)"); g.wait_for_timeout(1500); c.set_offline(True); g.reload(); g.wait_for_selector(".hero h1", timeout=9000); ok("abre sin conexión", True)
     g.goto(URL + "#parada-mamut"); g.wait_for_selector(".leer p"); ok("textos sin conexión", "dinosaurio" in g.inner_text(".leer"))
+    c.set_offline(False)
+    # Con animaciones: cambiar de pantalla y volver conserva la posición de la lista
+    k = b.new_context(viewport={"width": 390, "height": 800}); k.add_init_script(VOZ); h = k.new_page(); h.on("pageerror", lambda e: errores.append(str(e)))
+    h.goto(URL + "#paradas"); h.wait_for_selector(".parada"); h.evaluate("scrollTo(0,1200)"); h.wait_for_timeout(200); y = h.evaluate("scrollY")
+    h.locator(".parada").nth(14).click(); h.wait_for_selector(".ficha"); h.wait_for_timeout(700); h.click(".volver"); h.wait_for_selector(".parada"); h.wait_for_timeout(700); ok("la lista vuelve a su posición", abs(h.evaluate("scrollY") - y) < 250)
+    h.goto(URL); h.wait_for_selector(".plano"); h.locator(".tramos").scroll_into_view_if_needed(); h.wait_for_timeout(2600); h.evaluate("document.querySelector('.tramos').scrollLeft=99999"); h.wait_for_timeout(500); ok("el plano señala el tramo", h.get_attribute(".plano", "data-on") == "final")
     ok("sin errores de JavaScript " + str([e for e in errores if "FALLO" not in e][:3]), not errores); b.close()

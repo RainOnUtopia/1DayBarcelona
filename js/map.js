@@ -1,6 +1,7 @@
 // Mapa: Leaflet + teselas de OpenStreetMap, con un fondo esquemático propio que funciona sin conexión.
 import { ico } from './icons.js';
 import { store } from './store.js';
+import { quieto } from './motion.js';
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const inside = (pt, poly) => { let o = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const [a, b] = poly[i], [c, d] = poly[j]; if ((b > pt[1]) !== (d > pt[1]) && pt[0] < (c - a) * (pt[1] - b) / (d - b) + a) o = !o; } return o; };
 export const metres = (a, b) => L.latLng(a).distanceTo(L.latLng(b));
@@ -56,8 +57,8 @@ export function createMap(data, base, onPick) {
     resize() { map.invalidateSize({ animate: false }); if (!drawn && map.getSize().x) { drawn = true; fitRoute(); spread(); } },
     filter(ids) { shown = new Set(ids); draw(); spread(); },
     zone(z) { const b = data.places.filter(p => p.zone === z).map(p => [p.lat, p.lon]); map.fitBounds(L.latLngBounds(b), { padding: [60, 70], maxZoom: 17, animate: false }); },
-    select(id, move = true) { active = id; draw(); const p = data.places.find(x => x.id === id); if (p && move && map.getSize().x) map.setView([p.lat, p.lon], Math.max(map.getZoom(), 17), { animate: false }); },
-    reveal(id) { const p = data.places.find(x => x.id === id), y = map.latLngToContainerPoint([p.lat, p.lon]).y, h = map.getSize().y; if (y > h - 260) map.panBy([0, y - h * .4], { animate: false }); },
+    select(id, move = true) { active = id; draw(); const p = data.places.find(x => x.id === id); if (p && move && map.getSize().x) quieto() ? map.setView([p.lat, p.lon], Math.max(map.getZoom(), 17), { animate: false }) : map.flyTo([p.lat, p.lon], Math.max(map.getZoom(), 17), { duration: .9 }); },
+    reveal(id) { const p = data.places.find(x => x.id === id), y = map.latLngToContainerPoint([p.lat, p.lon]).y, h = map.getSize().y; if (y > h - 260) map.panBy([0, y - h * .4], { animate: !quieto() }); },
     illustrated(on) { on ? tiles.remove() : tiles.addTo(map); if (on) say(''); },
     locate: () => new Promise((res, rej) => { if (!navigator.geolocation) return rej({ code: 2 }); navigator.geolocation.getCurrentPosition(g => { const q = [g.coords.latitude, g.coords.longitude]; me?.remove(); me = L.marker(q, { icon: L.divIcon({ className: 'yo', iconSize: [34, 34] }), title: 'Tu ubicación', alt: 'Tu ubicación', zIndexOffset: 1500 }).addTo(map); const near = metres(q, [41.39, 2.17]) < 6000; if (near) map.setView(q, 17, { animate: false }); res({ pos: q, near }); }, rej, { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 }); })
   };
